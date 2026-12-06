@@ -3,8 +3,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Review } from '@/lib/supabase';
-import { addReview, getRandomReviews } from '@/lib/database/reviews';
+import type { Review } from '@/lib/supabase';
 
 interface TestimonialItem {
     id: number;
@@ -131,6 +130,7 @@ const TestimonialsSectionComponent = () => {
         // Defer database review enrichment until after main thread is completely idle
         const timer = setTimeout(async () => {
             try {
+                const { getRandomReviews } = await import('@/lib/database/reviews');
                 const { data, error } = await getRandomReviews(8);
                 if (data && data.length > 0 && !error) {
                     const formatted: TestimonialItem[] = data.map((item: Review, idx: number) => {
@@ -215,6 +215,7 @@ const TestimonialsSectionComponent = () => {
                 rating: form.rating,
             };
 
+            const { addReview } = await import('@/lib/database/reviews');
             await addReview(reviewData);
 
             // Optimistic update

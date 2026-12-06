@@ -13,13 +13,10 @@ import {
   ArrowRight, 
   Clock, 
   Lock, 
-  Star, 
   MessageSquare, 
-  PhoneCall, 
   Calculator,
   Compass
 } from 'lucide-react';
-import { addQuery } from '@/lib/database/queries';
 
 const serviceOptions = [
   { id: 'mutual-funds', label: 'Mutual Funds SIP', icon: TrendingUp, href: '/services/mutual-funds' },
@@ -56,6 +53,7 @@ export default function ConsultationHeroSection() {
 
     setSubmitting(true);
     try {
+      const { addQuery } = await import('@/lib/database/queries');
       const { error } = await addQuery({
         name: name.trim(),
         phone: phone.trim(),
