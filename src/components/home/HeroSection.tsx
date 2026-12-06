@@ -15,8 +15,14 @@ export default function HeroSection() {
       {/* Subtle Background Lighting */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10" aria-hidden="true">
         <div className="absolute inset-0 bg-[#011413]" />
-        <div className="absolute top-[-80px] left-[10%] w-[500px] h-[500px] bg-stockstrail-green-light/10 rounded-full blur-[140px]" />
-        <div className="absolute bottom-[-80px] right-[10%] w-[600px] h-[600px] bg-teal-500/8 rounded-full blur-[160px]" />
+        <div
+          className="absolute top-[-80px] left-[10%] w-[500px] h-[500px] rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(0,255,151,0.10) 0%, transparent 70%)" }}
+        />
+        <div
+          className="absolute bottom-[-80px] right-[10%] w-[600px] h-[600px] rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(20,184,166,0.08) 0%, transparent 70%)" }}
+        />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">

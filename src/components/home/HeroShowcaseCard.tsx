@@ -89,7 +89,7 @@ export default function HeroShowcaseCard() {
       <div className="absolute -bottom-10 -left-10 w-72 h-72 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* INTERACTIVE WEALTH COMPASS CARD */}
-      <div className="relative rounded-3xl border border-white/20 bg-gradient-to-b from-[#032320]/95 via-[#021a18]/90 to-[#011413]/95 backdrop-blur-2xl shadow-[0_25px_60px_rgba(0,0,0,0.8),0_0_40px_rgba(0,255,151,0.08)] p-5 sm:p-7 space-y-5 overflow-hidden">
+      <div className="relative rounded-3xl border border-white/20 bg-gradient-to-b from-[#032320]/95 via-[#021a18]/90 to-[#011413]/95 shadow-[0_25px_60px_rgba(0,0,0,0.8),0_0_40px_rgba(0,255,151,0.08)] p-5 sm:p-7 space-y-5 overflow-hidden">
         
         {/* CARD HEADER: GOAL SWITCHER */}
         <div className="space-y-3 pb-4 border-b border-white/10">
