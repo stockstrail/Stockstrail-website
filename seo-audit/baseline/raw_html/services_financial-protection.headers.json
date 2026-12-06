@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "ttfbMs": 536,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "784906",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-length": "254768",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 13:34:43 GMT",
+    "etag": "\"9b8b88ecb3d3a43cc9f94b7f13f5f114\"",
+    "link": "</llms.txt>; rel=\"llms-txt\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/services/financial-protection",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::5xvlx-1796477683141-25a5e9c1a295",
+    "connection": "close"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "ttfbMs": 682,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "793116",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-length": "167287",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 13:34:44 GMT",
+    "etag": "\"83deb5377fc9fe1c236caa8e8a61a398\"",
+    "link": "</llms.txt>; rel=\"llms-txt\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/nse-holidays",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::gj7fz-1796477684356-99c419863c46",
+    "connection": "close"
+  }
+}

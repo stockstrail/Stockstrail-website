@@ -1,0 +1,3510 @@
+{
+  "timestamp": "2026-12-05T13:35:16.975Z",
+  "canonicalResults": [
+    {
+      "path": "/",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 416,
+          "totalMs": 651,
+          "bodyLength": 416267,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Mutual Fund SIP in India",
+          "desc": "Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term &amp; health insurance, fixed deposits, and loans. Book a free consultation.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "Stockstrail – Smart Investing for Your Family. Clear, Honest Guidance."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebSite",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 962,
+          "totalMs": 1623,
+          "bodyLength": 416267,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Mutual Fund SIP in India",
+          "desc": "Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term &amp; health insurance, fixed deposits, and loans. Book a free consultation.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "Stockstrail – Smart Investing for Your Family. Clear, Honest Guidance."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebSite",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 400,
+          "totalMs": 626,
+          "bodyLength": 416267,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Mutual Fund SIP in India",
+          "desc": "Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term &amp; health insurance, fixed deposits, and loans. Book a free consultation.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "Stockstrail – Smart Investing for Your Family. Clear, Honest Guidance."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebSite",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/about",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 307,
+          "totalMs": 431,
+          "bodyLength": 183127,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "About Stockstrail | Vikrant Bhardwaj, AMFI ARN-284122",
+          "desc": "Meet Vikrant Bhardwaj, founder of Stockstrail, an AMFI-registered mutual fund distributor (ARN-284122) in Himachal Pradesh serving 200+ clients across India.",
+          "canonical": "https://www.stockstrail.in/about",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/about",
+          "h1Count": 1,
+          "h1s": [
+            "Grow your family&#x27;s wealth. With advice you can finally trust."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "Person",
+            [
+              "AboutPage",
+              [
+                "FinancialService",
+                "Organization"
+              ],
+              "FAQPage"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 817,
+          "totalMs": 911,
+          "bodyLength": 183127,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "About Stockstrail | Vikrant Bhardwaj, AMFI ARN-284122",
+          "desc": "Meet Vikrant Bhardwaj, founder of Stockstrail, an AMFI-registered mutual fund distributor (ARN-284122) in Himachal Pradesh serving 200+ clients across India.",
+          "canonical": "https://www.stockstrail.in/about",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/about",
+          "h1Count": 1,
+          "h1s": [
+            "Grow your family&#x27;s wealth. With advice you can finally trust."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "Person",
+            [
+              "AboutPage",
+              [
+                "FinancialService",
+                "Organization"
+              ],
+              "FAQPage"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 657,
+          "totalMs": 840,
+          "bodyLength": 183127,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "About Stockstrail | Vikrant Bhardwaj, AMFI ARN-284122",
+          "desc": "Meet Vikrant Bhardwaj, founder of Stockstrail, an AMFI-registered mutual fund distributor (ARN-284122) in Himachal Pradesh serving 200+ clients across India.",
+          "canonical": "https://www.stockstrail.in/about",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/about",
+          "h1Count": 1,
+          "h1s": [
+            "Grow your family&#x27;s wealth. With advice you can finally trust."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "Person",
+            [
+              "AboutPage",
+              [
+                "FinancialService",
+                "Organization"
+              ],
+              "FAQPage"
+            ]
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 529,
+          "totalMs": 645,
+          "bodyLength": 179031,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Funds, Insurance, FD &amp; Loan Services | Stockstrail",
+          "desc": "Explore Stockstrail&#x27;s services: mutual fund SIPs, term &amp; health insurance, fixed deposits, loan against mutual funds and Demat accounts. AMFI ARN-284122.",
+          "canonical": "https://www.stockstrail.in/services",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services",
+          "h1Count": 1,
+          "h1s": [
+            "Our Services"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FinancialService",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 856,
+          "totalMs": 1248,
+          "bodyLength": 179031,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Funds, Insurance, FD &amp; Loan Services | Stockstrail",
+          "desc": "Explore Stockstrail&#x27;s services: mutual fund SIPs, term &amp; health insurance, fixed deposits, loan against mutual funds and Demat accounts. AMFI ARN-284122.",
+          "canonical": "https://www.stockstrail.in/services",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services",
+          "h1Count": 1,
+          "h1s": [
+            "Our Services"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FinancialService",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 878,
+          "totalMs": 1067,
+          "bodyLength": 179031,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Funds, Insurance, FD &amp; Loan Services | Stockstrail",
+          "desc": "Explore Stockstrail&#x27;s services: mutual fund SIPs, term &amp; health insurance, fixed deposits, loan against mutual funds and Demat accounts. AMFI ARN-284122.",
+          "canonical": "https://www.stockstrail.in/services",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services",
+          "h1Count": 1,
+          "h1s": [
+            "Our Services"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FinancialService",
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/mutual-funds",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 255,
+          "totalMs": 384,
+          "bodyLength": 207915,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Mutual Fund SIP &amp; Lumpsum Investment in India | Stockstrail",
+          "desc": "Start a mutual fund SIP or lumpsum with Stockstrail (AMFI ARN-284122). Compare equity, debt and hybrid funds, check your risk profile and book a free call.",
+          "canonical": "https://www.stockstrail.in/services/mutual-funds",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/mutual-funds",
+          "h1Count": 1,
+          "h1s": [
+            "Mutual Funds. Built Around Your Goals."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 697,
+          "totalMs": 832,
+          "bodyLength": 207915,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Mutual Fund SIP &amp; Lumpsum Investment in India | Stockstrail",
+          "desc": "Start a mutual fund SIP or lumpsum with Stockstrail (AMFI ARN-284122). Compare equity, debt and hybrid funds, check your risk profile and book a free call.",
+          "canonical": "https://www.stockstrail.in/services/mutual-funds",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/mutual-funds",
+          "h1Count": 1,
+          "h1s": [
+            "Mutual Funds. Built Around Your Goals."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 397,
+          "totalMs": 558,
+          "bodyLength": 207915,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Mutual Fund SIP &amp; Lumpsum Investment in India | Stockstrail",
+          "desc": "Start a mutual fund SIP or lumpsum with Stockstrail (AMFI ARN-284122). Compare equity, debt and hybrid funds, check your risk profile and book a free call.",
+          "canonical": "https://www.stockstrail.in/services/mutual-funds",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/mutual-funds",
+          "h1Count": 1,
+          "h1s": [
+            "Mutual Funds. Built Around Your Goals."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/insurance",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 287,
+          "totalMs": 459,
+          "bodyLength": 191490,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Compare Term &amp; Health Insurance in India | Stockstrail",
+          "desc": "Compare term life and health insurance in India: claim settlement ratio, cover amount, cashless hospitals and riders. Get a free policy review from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/insurance",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/insurance",
+          "h1Count": 1,
+          "h1s": [
+            "Insurance Isn&#x27;t for Later. It&#x27;s for What Matters Now."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 632,
+          "totalMs": 883,
+          "bodyLength": 191490,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Compare Term &amp; Health Insurance in India | Stockstrail",
+          "desc": "Compare term life and health insurance in India: claim settlement ratio, cover amount, cashless hospitals and riders. Get a free policy review from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/insurance",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/insurance",
+          "h1Count": 1,
+          "h1s": [
+            "Insurance Isn&#x27;t for Later. It&#x27;s for What Matters Now."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 642,
+          "totalMs": 772,
+          "bodyLength": 191490,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Compare Term &amp; Health Insurance in India | Stockstrail",
+          "desc": "Compare term life and health insurance in India: claim settlement ratio, cover amount, cashless hospitals and riders. Get a free policy review from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/insurance",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/insurance",
+          "h1Count": 1,
+          "h1s": [
+            "Insurance Isn&#x27;t for Later. It&#x27;s for What Matters Now."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/fixed-deposit",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 219,
+          "totalMs": 376,
+          "bodyLength": 189356,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Fixed Deposit Guide 2026: Types, Rates &amp; Tax | Stockstrail",
+          "desc": "Understand fixed deposits in India: bank vs corporate FDs, senior citizen rates, TDS, tax rules and FD laddering. Calculate returns, then talk to Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/fixed-deposit",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/fixed-deposit",
+          "h1Count": 1,
+          "h1s": [
+            "Fixed Deposits Are Stable. But Are They Right for You?"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 382,
+          "totalMs": 610,
+          "bodyLength": 189356,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Fixed Deposit Guide 2026: Types, Rates &amp; Tax | Stockstrail",
+          "desc": "Understand fixed deposits in India: bank vs corporate FDs, senior citizen rates, TDS, tax rules and FD laddering. Calculate returns, then talk to Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/fixed-deposit",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/fixed-deposit",
+          "h1Count": 1,
+          "h1s": [
+            "Fixed Deposits Are Stable. But Are They Right for You?"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 752,
+          "totalMs": 971,
+          "bodyLength": 189356,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Fixed Deposit Guide 2026: Types, Rates &amp; Tax | Stockstrail",
+          "desc": "Understand fixed deposits in India: bank vs corporate FDs, senior citizen rates, TDS, tax rules and FD laddering. Calculate returns, then talk to Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/fixed-deposit",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/fixed-deposit",
+          "h1Count": 1,
+          "h1s": [
+            "Fixed Deposits Are Stable. But Are They Right for You?"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/open-demat",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 433,
+          "totalMs": 680,
+          "bodyLength": 197520,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Open Demat &amp; Trading Account Online in India | Stockstrail",
+          "desc": "Open a paperless Demat and trading account online with leading brokers. Learn the KYC steps, documents and charges, then get step-by-step help from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/open-demat",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/open-demat",
+          "h1Count": 1,
+          "h1s": [
+            "Open Your Demat Account"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 357,
+          "totalMs": 486,
+          "bodyLength": 197520,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Open Demat &amp; Trading Account Online in India | Stockstrail",
+          "desc": "Open a paperless Demat and trading account online with leading brokers. Learn the KYC steps, documents and charges, then get step-by-step help from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/open-demat",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/open-demat",
+          "h1Count": 1,
+          "h1s": [
+            "Open Your Demat Account"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 401,
+          "totalMs": 608,
+          "bodyLength": 197520,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Open Demat &amp; Trading Account Online in India | Stockstrail",
+          "desc": "Open a paperless Demat and trading account online with leading brokers. Learn the KYC steps, documents and charges, then get step-by-step help from Stockstrail.",
+          "canonical": "https://www.stockstrail.in/services/open-demat",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/open-demat",
+          "h1Count": 1,
+          "h1s": [
+            "Open Your Demat Account"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/loan",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 411,
+          "totalMs": 643,
+          "bodyLength": 188816,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Loan Against Mutual Funds (LAMF) Rates &amp; Apply | Stockstrail",
+          "desc": "Borrow against your mutual funds without selling them. Check LAMF interest rates, loan-to-value, eligibility and how to apply with Stockstrail (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/services/loan",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/loan",
+          "h1Count": 1,
+          "h1s": [
+            "FIND THE RIGHT LOAN FOR YOUR FINANCIAL NEEDS"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 466,
+          "totalMs": 675,
+          "bodyLength": 188816,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Loan Against Mutual Funds (LAMF) Rates &amp; Apply | Stockstrail",
+          "desc": "Borrow against your mutual funds without selling them. Check LAMF interest rates, loan-to-value, eligibility and how to apply with Stockstrail (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/services/loan",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/loan",
+          "h1Count": 1,
+          "h1s": [
+            "FIND THE RIGHT LOAN FOR YOUR FINANCIAL NEEDS"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 355,
+          "totalMs": 499,
+          "bodyLength": 188816,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Loan Against Mutual Funds (LAMF) Rates &amp; Apply | Stockstrail",
+          "desc": "Borrow against your mutual funds without selling them. Check LAMF interest rates, loan-to-value, eligibility and how to apply with Stockstrail (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/services/loan",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/loan",
+          "h1Count": 1,
+          "h1s": [
+            "FIND THE RIGHT LOAN FOR YOUR FINANCIAL NEEDS"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "WebPage",
+            "FinancialService",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/services/financial-protection",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 475,
+          "totalMs": 667,
+          "bodyLength": 254768,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Financial Protection Planning for Families | Stockstrail",
+          "desc": "Build a family safety net: term and health insurance, emergency fund, motor and travel cover and tax-filing support. Start with a free Stockstrail review.",
+          "canonical": "https://www.stockstrail.in/services/financial-protection",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/financial-protection",
+          "h1Count": 1,
+          "h1s": [
+            "Financial Protection for the Things That Matter Most"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 536,
+          "totalMs": 714,
+          "bodyLength": 254768,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Financial Protection Planning for Families | Stockstrail",
+          "desc": "Build a family safety net: term and health insurance, emergency fund, motor and travel cover and tax-filing support. Start with a free Stockstrail review.",
+          "canonical": "https://www.stockstrail.in/services/financial-protection",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/financial-protection",
+          "h1Count": 1,
+          "h1s": [
+            "Financial Protection for the Things That Matter Most"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 351,
+          "totalMs": 497,
+          "bodyLength": 254768,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Financial Protection Planning for Families | Stockstrail",
+          "desc": "Build a family safety net: term and health insurance, emergency fund, motor and travel cover and tax-filing support. Start with a free Stockstrail review.",
+          "canonical": "https://www.stockstrail.in/services/financial-protection",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/services/financial-protection",
+          "h1Count": 1,
+          "h1s": [
+            "Financial Protection for the Things That Matter Most"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/calculators",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 754,
+          "totalMs": 1392,
+          "bodyLength": 209748,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Free Financial Calculators: SIP, FD, EMI &amp; Tax | Stockstrail",
+          "desc": "Use Stockstrail&#x27;s free calculators for SIP, lumpsum, FD, RD, loan EMI and income tax FY 2026-27. Instant results, no login. Plan goals with realistic numbers.",
+          "canonical": "https://www.stockstrail.in/calculators",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators",
+          "h1Count": 1,
+          "h1s": [
+            "See How Much Your Money Can Grow Over Time."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 653,
+          "totalMs": 1075,
+          "bodyLength": 209748,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Free Financial Calculators: SIP, FD, EMI &amp; Tax | Stockstrail",
+          "desc": "Use Stockstrail&#x27;s free calculators for SIP, lumpsum, FD, RD, loan EMI and income tax FY 2026-27. Instant results, no login. Plan goals with realistic numbers.",
+          "canonical": "https://www.stockstrail.in/calculators",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators",
+          "h1Count": 1,
+          "h1s": [
+            "See How Much Your Money Can Grow Over Time."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 662,
+          "totalMs": 791,
+          "bodyLength": 209748,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Free Financial Calculators: SIP, FD, EMI &amp; Tax | Stockstrail",
+          "desc": "Use Stockstrail&#x27;s free calculators for SIP, lumpsum, FD, RD, loan EMI and income tax FY 2026-27. Instant results, no login. Plan goals with realistic numbers.",
+          "canonical": "https://www.stockstrail.in/calculators",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators",
+          "h1Count": 1,
+          "h1s": [
+            "See How Much Your Money Can Grow Over Time."
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/calculators/sip",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 373,
+          "totalMs": 829,
+          "bodyLength": 225297,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "SIP Calculator with Step-Up: Estimate Returns | Stockstrail",
+          "desc": "Free SIP calculator with step-up option. See how a monthly mutual fund SIP could grow with compounding, view the year-wise schedule and plan goals. No login.",
+          "canonical": "https://www.stockstrail.in/calculators/sip",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators/sip",
+          "h1Count": 1,
+          "h1s": [
+            "SIP CALCULATOR"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 503,
+          "totalMs": 685,
+          "bodyLength": 225297,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "SIP Calculator with Step-Up: Estimate Returns | Stockstrail",
+          "desc": "Free SIP calculator with step-up option. See how a monthly mutual fund SIP could grow with compounding, view the year-wise schedule and plan goals. No login.",
+          "canonical": "https://www.stockstrail.in/calculators/sip",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators/sip",
+          "h1Count": 1,
+          "h1s": [
+            "SIP CALCULATOR"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 275,
+          "totalMs": 392,
+          "bodyLength": 225297,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "SIP Calculator with Step-Up: Estimate Returns | Stockstrail",
+          "desc": "Free SIP calculator with step-up option. See how a monthly mutual fund SIP could grow with compounding, view the year-wise schedule and plan goals. No login.",
+          "canonical": "https://www.stockstrail.in/calculators/sip",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/calculators/sip",
+          "h1Count": 1,
+          "h1s": [
+            "SIP CALCULATOR"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/lets-talk",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 386,
+          "totalMs": 611,
+          "bodyLength": 93597,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Contact Stockstrail | Book a Free Financial Planning Call",
+          "desc": "Talk to Stockstrail about SIPs, insurance, FDs or loans. Book a free strategy call or message us on WhatsApp, Mon-Sat 9 AM-8 PM IST. No sales pressure.",
+          "canonical": "https://www.stockstrail.in/lets-talk",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/lets-talk",
+          "h1Count": 1,
+          "h1s": [
+            "Let&#x27;s Build Your Family&#x27;s Financial Future Together"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "ContactPage",
+            "BreadcrumbList",
+            [
+              "LocalBusiness",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 535,
+          "totalMs": 590,
+          "bodyLength": 93597,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Contact Stockstrail | Book a Free Financial Planning Call",
+          "desc": "Talk to Stockstrail about SIPs, insurance, FDs or loans. Book a free strategy call or message us on WhatsApp, Mon-Sat 9 AM-8 PM IST. No sales pressure.",
+          "canonical": "https://www.stockstrail.in/lets-talk",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/lets-talk",
+          "h1Count": 1,
+          "h1s": [
+            "Let&#x27;s Build Your Family&#x27;s Financial Future Together"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "ContactPage",
+            "BreadcrumbList",
+            [
+              "LocalBusiness",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 263,
+          "totalMs": 336,
+          "bodyLength": 93597,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Contact Stockstrail | Book a Free Financial Planning Call",
+          "desc": "Talk to Stockstrail about SIPs, insurance, FDs or loans. Book a free strategy call or message us on WhatsApp, Mon-Sat 9 AM-8 PM IST. No sales pressure.",
+          "canonical": "https://www.stockstrail.in/lets-talk",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/lets-talk",
+          "h1Count": 1,
+          "h1s": [
+            "Let&#x27;s Build Your Family&#x27;s Financial Future Together"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "ContactPage",
+            "BreadcrumbList",
+            [
+              "LocalBusiness",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/nse-holidays",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 416,
+          "totalMs": 541,
+          "bodyLength": 167287,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "NSE Holidays 2026: Is Share Market Open Today? | Stockstrail",
+          "desc": "NSE and BSE holiday list 2026 with live market status: 15 trading holidays, Muhurat Trading on Sunday 8 Nov, MCX timings and upcoming market closures.",
+          "canonical": "https://www.stockstrail.in/nse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/nse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "NSE &amp; BSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 682,
+          "totalMs": 804,
+          "bodyLength": 167287,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "NSE Holidays 2026: Is Share Market Open Today? | Stockstrail",
+          "desc": "NSE and BSE holiday list 2026 with live market status: 15 trading holidays, Muhurat Trading on Sunday 8 Nov, MCX timings and upcoming market closures.",
+          "canonical": "https://www.stockstrail.in/nse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/nse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "NSE &amp; BSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 321,
+          "totalMs": 457,
+          "bodyLength": 167287,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "NSE Holidays 2026: Is Share Market Open Today? | Stockstrail",
+          "desc": "NSE and BSE holiday list 2026 with live market status: 15 trading holidays, Muhurat Trading on Sunday 8 Nov, MCX timings and upcoming market closures.",
+          "canonical": "https://www.stockstrail.in/nse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/nse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "NSE &amp; BSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/bse-holidays",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 354,
+          "totalMs": 462,
+          "bodyLength": 166291,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "BSE Holidays 2026: Stock Market Holiday List | Stockstrail",
+          "desc": "Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.",
+          "canonical": "https://www.stockstrail.in/bse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/bse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "BSE &amp; NSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 303,
+          "totalMs": 402,
+          "bodyLength": 166291,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "BSE Holidays 2026: Stock Market Holiday List | Stockstrail",
+          "desc": "Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.",
+          "canonical": "https://www.stockstrail.in/bse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/bse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "BSE &amp; NSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 442,
+          "totalMs": 570,
+          "bodyLength": 166291,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "BSE Holidays 2026: Stock Market Holiday List | Stockstrail",
+          "desc": "Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.",
+          "canonical": "https://www.stockstrail.in/bse-holidays",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/bse-holidays",
+          "h1Count": 1,
+          "h1s": [
+            "BSE &amp; NSE Holiday Calendar 2026"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "FAQPage",
+            "Dataset",
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/blog",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 2441,
+          "totalMs": 4376,
+          "bodyLength": 369815,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Fund, SIP &amp; Personal Finance Blog | Stockstrail",
+          "desc": "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Stockstrail&#x27;s AMFI-registered team (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/blog",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog",
+          "h1Count": 1,
+          "h1s": [
+            "Editorial Insights &amp; Market Intelligence"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 2833,
+          "totalMs": 4978,
+          "bodyLength": 369815,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Fund, SIP &amp; Personal Finance Blog | Stockstrail",
+          "desc": "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Stockstrail&#x27;s AMFI-registered team (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/blog",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog",
+          "h1Count": 1,
+          "h1s": [
+            "Editorial Insights &amp; Market Intelligence"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 2601,
+          "totalMs": 3509,
+          "bodyLength": 369815,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Mutual Fund, SIP &amp; Personal Finance Blog | Stockstrail",
+          "desc": "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Stockstrail&#x27;s AMFI-registered team (ARN-284122).",
+          "canonical": "https://www.stockstrail.in/blog",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog",
+          "h1Count": 1,
+          "h1s": [
+            "Editorial Insights &amp; Market Intelligence"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 2517,
+          "totalMs": 6217,
+          "bodyLength": 526516,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Jensen Huang Nvidia impact on India",
+          "desc": " Jensen Huang Nvidia impact on India: Nvidia plunged on 20 Nov. What it means for your SIPs, US funds and AI stocks. Free consultation.",
+          "canonical": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "h1Count": 1,
+          "h1s": [
+            "Jensen Huang Nvidia Impact on India: What to Do (2026)"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 2159,
+          "totalMs": 4464,
+          "bodyLength": 526516,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Jensen Huang Nvidia impact on India",
+          "desc": " Jensen Huang Nvidia impact on India: Nvidia plunged on 20 Nov. What it means for your SIPs, US funds and AI stocks. Free consultation.",
+          "canonical": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "h1Count": 1,
+          "h1s": [
+            "Jensen Huang Nvidia Impact on India: What to Do (2026)"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 1717,
+          "totalMs": 3064,
+          "bodyLength": 526516,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Jensen Huang Nvidia impact on India",
+          "desc": " Jensen Huang Nvidia impact on India: Nvidia plunged on 20 Nov. What it means for your SIPs, US funds and AI stocks. Free consultation.",
+          "canonical": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+          "h1Count": 1,
+          "h1s": [
+            "Jensen Huang Nvidia Impact on India: What to Do (2026)"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/blog/sebi-mutual-fund-nomination-rule-september-2026",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 2015,
+          "totalMs": 5989,
+          "bodyLength": 447101,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "SEBI Nomination Rules 2026: Add a Nominee | Stockstrail",
+          "desc": "SEBI&#x27;s revised nomination rules for mutual fund folios and demat accounts are now in effect (from 1 Sept 2026). See what changed, who must nominate and how.",
+          "canonical": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "h1Count": 1,
+          "h1s": [
+            "SEBI&#x27;s New Mutual Fund Nomination Rule 2026: What You Must Do Before September 1"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 1810,
+          "totalMs": 4428,
+          "bodyLength": 447101,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "SEBI Nomination Rules 2026: Add a Nominee | Stockstrail",
+          "desc": "SEBI&#x27;s revised nomination rules for mutual fund folios and demat accounts are now in effect (from 1 Sept 2026). See what changed, who must nominate and how.",
+          "canonical": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "h1Count": 1,
+          "h1s": [
+            "SEBI&#x27;s New Mutual Fund Nomination Rule 2026: What You Must Do Before September 1"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 1758,
+          "totalMs": 4039,
+          "bodyLength": 447101,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "SEBI Nomination Rules 2026: Add a Nominee | Stockstrail",
+          "desc": "SEBI&#x27;s revised nomination rules for mutual fund folios and demat accounts are now in effect (from 1 Sept 2026). See what changed, who must nominate and how.",
+          "canonical": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/sebi-mutual-fund-nomination-rule-september-2026",
+          "h1Count": 1,
+          "h1s": [
+            "SEBI&#x27;s New Mutual Fund Nomination Rule 2026: What You Must Do Before September 1"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 2165,
+          "totalMs": 5643,
+          "bodyLength": 675803,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude",
+          "desc": " Sensex, Nifty, Gift Nifty, crude, rupee, FII-DII flows, Q2 results and LTCG tax on 13 Nov 2026, explained simply for Himachal Pradesh investors.",
+          "canonical": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "h1Count": 1,
+          "h1s": [
+            "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 1442,
+          "totalMs": 7116,
+          "bodyLength": 675803,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude",
+          "desc": " Sensex, Nifty, Gift Nifty, crude, rupee, FII-DII flows, Q2 results and LTCG tax on 13 Nov 2026, explained simply for Himachal Pradesh investors.",
+          "canonical": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "h1Count": 1,
+          "h1s": [
+            "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 1678,
+          "totalMs": 3125,
+          "bodyLength": 675803,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+          "xVercelCache": "MISS",
+          "title": "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude",
+          "desc": " Sensex, Nifty, Gift Nifty, crude, rupee, FII-DII flows, Q2 results and LTCG tax on 13 Nov 2026, explained simply for Himachal Pradesh investors.",
+          "canonical": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "robots": "index, follow",
+          "ogUrl": "https://www.stockstrail.in/blog/stock-market-today-13-nov-2026-sensex-nifty-rupee-crude",
+          "h1Count": 1,
+          "h1s": [
+            "Stock Market Today 13 Nov 2026: Sensex, Nifty, Rupee, Crude"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ],
+            [
+              "Article",
+              "NewsArticle"
+            ],
+            "BreadcrumbList"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 580,
+          "totalMs": 580,
+          "bodyLength": 383,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 384,
+          "totalMs": 384,
+          "bodyLength": 383,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 216,
+          "totalMs": 216,
+          "bodyLength": 383,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/sitemap.xml",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 228,
+          "totalMs": 228,
+          "bodyLength": 9094,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 187,
+          "totalMs": 197,
+          "bodyLength": 9094,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 391,
+          "totalMs": 391,
+          "bodyLength": 9094,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/rss.xml",
+      "variants": {
+        "browser": {
+          "status": 200,
+          "ttfbMs": 224,
+          "totalMs": 589,
+          "bodyLength": 91694,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 200,
+          "ttfbMs": 211,
+          "totalMs": 350,
+          "bodyLength": 91694,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 200,
+          "ttfbMs": 395,
+          "totalMs": 883,
+          "bodyLength": 91694,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "error": null
+        }
+      }
+    },
+    {
+      "path": "/nonexistent-404-baseline-check",
+      "variants": {
+        "browser": {
+          "status": 404,
+          "ttfbMs": 381,
+          "totalMs": 536,
+          "bodyLength": 106073,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+          "desc": "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "noindex",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "404"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_desktop": {
+          "status": 404,
+          "ttfbMs": 755,
+          "totalMs": 920,
+          "bodyLength": 106073,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+          "desc": "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "noindex",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "404"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        },
+        "googlebot_mobile": {
+          "status": 404,
+          "ttfbMs": 463,
+          "totalMs": 688,
+          "bodyLength": 106073,
+          "location": null,
+          "xRobotsTag": null,
+          "cacheControl": "public, max-age=0, must-revalidate",
+          "xVercelCache": "HIT",
+          "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+          "desc": "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
+          "canonical": "https://www.stockstrail.in",
+          "robots": "noindex",
+          "ogUrl": "https://www.stockstrail.in",
+          "h1Count": 1,
+          "h1s": [
+            "404"
+          ],
+          "schemas": [
+            [
+              "Organization",
+              "FinancialService"
+            ]
+          ],
+          "error": null
+        }
+      }
+    }
+  ],
+  "hostResults": [
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 244,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 416267,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 470,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 416267,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 828,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 416267,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 715,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 179031,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 958,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 179031,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 791,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 179031,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 2259,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 369815,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 2675,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 369815,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 1539,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 369815,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 211,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 254,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 700,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 216,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 693,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 379,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 404,
+      "ttfbMs": 215,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 404,
+      "ttfbMs": 245,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 404,
+      "ttfbMs": 490,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 282,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 252,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 539,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 265,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 280,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 409,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 213,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 218,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 202,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 191,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 209,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 211,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 184,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 205,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 469,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 198,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 209,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 192,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 119,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 127,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 161,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 117,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 141,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 146,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 133,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 137,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 141,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 129,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 119,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 159,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 142,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 140,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 121,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 116,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 146,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://www.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 129,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 140,
+      "location": "https://stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 127,
+      "location": "https://stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 127,
+      "location": "https://stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 137,
+      "location": "https://stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 112,
+      "location": "https://stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 135,
+      "location": "https://stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 125,
+      "location": "https://stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 119,
+      "location": "https://stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 128,
+      "location": "https://stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 136,
+      "location": "https://stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 136,
+      "location": "https://stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 132,
+      "location": "https://stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 127,
+      "location": "https://stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 137,
+      "location": "https://stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 188,
+      "location": "https://stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 175,
+      "location": "https://stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 176,
+      "location": "https://stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "http://stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 176,
+      "location": "https://stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": null,
+      "bodyLength": 14,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 382,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 311,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 348,
+      "location": "https://www.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 141,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/services",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 2475,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 1980,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 324,
+      "location": "https://www.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 149,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 293,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 521,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 2149,
+      "location": "https://www.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 145,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 1528,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 308,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 572,
+      "location": "https://www.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 151,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 555,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 728,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 619,
+      "location": "https://www.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 152,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 301,
+      "ttfbMs": 279,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 301,
+      "ttfbMs": 1144,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "https://stockstrail-website.vercel.app",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 301,
+      "ttfbMs": 462,
+      "location": "https://www.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 162,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 2526,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 186906,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 2179,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 186906,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 1802,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "bodyLength": 186906,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 404,
+      "ttfbMs": 348,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 404,
+      "ttfbMs": 269,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 404,
+      "ttfbMs": 293,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 404,
+      "ttfbMs": 267,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 404,
+      "ttfbMs": 285,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 404,
+      "ttfbMs": 816,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 264,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 194,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 191,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 383,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 200,
+      "ttfbMs": 477,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 200,
+      "ttfbMs": 416,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 200,
+      "ttfbMs": 366,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 9094,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 404,
+      "ttfbMs": 301,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 404,
+      "ttfbMs": 469,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 404,
+      "ttfbMs": 1036,
+      "location": null,
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 106073,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 401,
+      "location": "https://learning.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 146,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 297,
+      "location": "https://learning.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 146,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 261,
+      "location": "https://learning.stockstrail.in/",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 146,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/services",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 245,
+      "location": "https://learning.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 154,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 200,
+      "location": "https://learning.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 154,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/services",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 216,
+      "location": "https://learning.stockstrail.in/services",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 154,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 255,
+      "location": "https://learning.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 150,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 622,
+      "location": "https://learning.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 150,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/blog",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 707,
+      "location": "https://learning.stockstrail.in/blog",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 150,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 245,
+      "location": "https://learning.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 156,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 419,
+      "location": "https://learning.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 156,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/robots.txt",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 556,
+      "location": "https://learning.stockstrail.in/robots.txt",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 156,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 226,
+      "location": "https://learning.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 157,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 284,
+      "location": "https://learning.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 157,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/sitemap.xml",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 217,
+      "location": "https://learning.stockstrail.in/sitemap.xml",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 157,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "browser",
+      "status": 308,
+      "ttfbMs": 305,
+      "location": "https://learning.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 167,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_desktop",
+      "status": 308,
+      "ttfbMs": 279,
+      "location": "https://learning.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 167,
+      "error": null
+    },
+    {
+      "host": "https://www.learning.stockstrail.in",
+      "path": "/nonexistent-404-check",
+      "ua": "googlebot_mobile",
+      "status": 308,
+      "ttfbMs": 183,
+      "location": "https://learning.stockstrail.in/nonexistent-404-check",
+      "xRobotsTag": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "bodyLength": 167,
+      "error": null
+    }
+  ],
+  "extraResults": [
+    {
+      "path": "/fixed-deposit",
+      "status": 404,
+      "ttfbMs": 305,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    },
+    {
+      "path": "/financial-protection",
+      "status": 404,
+      "ttfbMs": 464,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    },
+    {
+      "path": "/loan",
+      "status": 404,
+      "ttfbMs": 463,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    },
+    {
+      "path": "/mutual-funds",
+      "status": 404,
+      "ttfbMs": 260,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    },
+    {
+      "path": "/lets-talk?rwg_token=testtoken",
+      "status": 200,
+      "ttfbMs": 301,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in/lets-talk",
+      "robots": "index, follow",
+      "title": "Contact Stockstrail | Book a Free Financial Planning Call",
+      "h1Count": 1
+    },
+    {
+      "path": "/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+      "status": 200,
+      "ttfbMs": 288,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "index, follow",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Mutual Fund SIP in India",
+      "h1Count": 1
+    },
+    {
+      "path": "/calculators?tab=RD",
+      "status": 307,
+      "ttfbMs": 520,
+      "location": "/calculators/rd",
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in/calculators",
+      "robots": "index, follow",
+      "title": "Free Financial Calculators: SIP, FD, EMI &amp; Tax | Stockstrail",
+      "h1Count": 0
+    },
+    {
+      "path": "/nse-holidays/n",
+      "status": 404,
+      "ttfbMs": 353,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    },
+    {
+      "path": "/about/",
+      "status": 308,
+      "ttfbMs": 273,
+      "location": "/about",
+      "xRobotsTag": null,
+      "canonical": null,
+      "robots": null,
+      "title": null,
+      "h1Count": 1
+    },
+    {
+      "path": "/About",
+      "status": 301,
+      "ttfbMs": 302,
+      "location": "/about",
+      "xRobotsTag": null,
+      "canonical": null,
+      "robots": null,
+      "title": null,
+      "h1Count": 1
+    },
+    {
+      "path": "/index.html",
+      "status": 404,
+      "ttfbMs": 273,
+      "location": null,
+      "xRobotsTag": null,
+      "canonical": "https://www.stockstrail.in",
+      "robots": "noindex",
+      "title": "Stockstrail - Official Website | Financial Planning &amp; Investment Services",
+      "h1Count": 1
+    }
+  ]
+}

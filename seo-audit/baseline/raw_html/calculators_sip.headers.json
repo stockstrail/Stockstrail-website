@@ -1,0 +1,28 @@
+{
+  "status": 200,
+  "ttfbMs": 503,
+  "headers": {
+    "accept-ranges": "bytes",
+    "access-control-allow-origin": "*",
+    "age": "758280",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-disposition": "inline",
+    "content-length": "225297",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 13:34:44 GMT",
+    "etag": "\"6385f5f4a3333f7263eb41d56f25df8c\"",
+    "link": "</llms.txt>; rel=\"llms-txt\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/calculators/sip",
+    "x-nextjs-prerender": "1",
+    "x-nextjs-stale-time": "300",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::jmqqr-1796477684196-341b5debc6b6",
+    "connection": "close"
+  }
+}

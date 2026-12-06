@@ -1,0 +1,995 @@
+[
+  {
+    "url": "https://www.stockstrail.in/",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      0,
+      200
+    ],
+    "canonicalsCount": 2,
+    "titlesCount": 2,
+    "descsCount": 2,
+    "h1Counts": [
+      null,
+      1
+    ],
+    "robotsSet": [
+      null,
+      "index, follow"
+    ],
+    "lengthsCount": 2,
+    "minLen": 416267,
+    "maxLen": 416267,
+    "ttfbMin": 220,
+    "ttfbP50": 1376,
+    "ttfbP95": 29373637,
+    "ttfbMax": 29375112,
+    "errorCount": 15,
+    "errors": [
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10894617
+      },
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10894545
+      },
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10894445
+      }
+    ]
+  },
+  {
+    "url": "https://www.stockstrail.in/",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      0,
+      200
+    ],
+    "canonicalsCount": 2,
+    "titlesCount": 2,
+    "descsCount": 2,
+    "h1Counts": [
+      null,
+      1
+    ],
+    "robotsSet": [
+      null,
+      "index, follow"
+    ],
+    "lengthsCount": 2,
+    "minLen": 416267,
+    "maxLen": 416267,
+    "ttfbMin": 279,
+    "ttfbP50": 1567,
+    "ttfbP95": 14513,
+    "ttfbMax": 15215,
+    "errorCount": 32,
+    "errors": [
+      {
+        "status": 0,
+        "error": "getaddrinfo ENOTFOUND www.stockstrail.in",
+        "ttfbMs": 438
+      },
+      {
+        "status": 0,
+        "error": "getaddrinfo ENOTFOUND www.stockstrail.in",
+        "ttfbMs": 426
+      },
+      {
+        "status": 0,
+        "error": "getaddrinfo ENOTFOUND www.stockstrail.in",
+        "ttfbMs": 551
+      }
+    ]
+  },
+  {
+    "url": "https://www.stockstrail.in/",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      200
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      1
+    ],
+    "robotsSet": [
+      "index, follow"
+    ],
+    "lengthsCount": 1,
+    "minLen": 416267,
+    "maxLen": 416267,
+    "ttfbMin": 210,
+    "ttfbP50": 360,
+    "ttfbP95": 764,
+    "ttfbMax": 1277,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/about",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      200
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      1
+    ],
+    "robotsSet": [
+      "index, follow"
+    ],
+    "lengthsCount": 1,
+    "minLen": 183127,
+    "maxLen": 183127,
+    "ttfbMin": 229,
+    "ttfbP50": 329,
+    "ttfbP95": 978,
+    "ttfbMax": 1539,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/about",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 187,
+    "ttfbP50": 285,
+    "ttfbP95": 976,
+    "ttfbMax": 1473,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/about",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 8,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 186,
+    "ttfbP50": 282,
+    "ttfbP95": 709,
+    "ttfbMax": 747,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 7,
+    "minLen": 25158,
+    "maxLen": 25174,
+    "ttfbMin": 192,
+    "ttfbP50": 274,
+    "ttfbP95": 390,
+    "ttfbMax": 439,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 8,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 194,
+    "ttfbP50": 335,
+    "ttfbP95": 692,
+    "ttfbMax": 912,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 186,
+    "ttfbP50": 220,
+    "ttfbP95": 327,
+    "ttfbMax": 450,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services/mutual-funds",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 211,
+    "ttfbP50": 279,
+    "ttfbP95": 398,
+    "ttfbMax": 434,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services/mutual-funds",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 168,
+    "ttfbP50": 267,
+    "ttfbP95": 474,
+    "ttfbMax": 603,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/services/mutual-funds",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 182,
+    "ttfbP50": 266,
+    "ttfbP95": 477,
+    "ttfbMax": 816,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 187,
+    "ttfbP50": 234,
+    "ttfbP95": 270,
+    "ttfbMax": 273,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 171,
+    "ttfbP50": 235,
+    "ttfbP95": 406,
+    "ttfbMax": 521,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 168,
+    "ttfbP50": 240,
+    "ttfbP95": 394,
+    "ttfbMax": 441,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 188,
+    "ttfbP50": 226,
+    "ttfbP95": 258,
+    "ttfbMax": 282,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 207,
+    "ttfbP50": 438,
+    "ttfbP95": 898,
+    "ttfbMax": 947,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/blog/jensen-huang-nvidia-impact-on-india-what-to-do-2026",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 8,
+    "minLen": 25158,
+    "maxLen": 25174,
+    "ttfbMin": 166,
+    "ttfbP50": 217,
+    "ttfbP95": 469,
+    "ttfbMax": 675,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/calculators/sip",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 183,
+    "ttfbP50": 215,
+    "ttfbP95": 257,
+    "ttfbMax": 282,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/calculators/sip",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 163,
+    "ttfbP50": 207,
+    "ttfbP95": 750,
+    "ttfbMax": 972,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/calculators/sip",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 8,
+    "minLen": 25154,
+    "maxLen": 25169,
+    "ttfbMin": 173,
+    "ttfbP50": 225,
+    "ttfbP95": 281,
+    "ttfbMax": 361,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/nse-holidays",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 186,
+    "ttfbP50": 224,
+    "ttfbP95": 261,
+    "ttfbMax": 280,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/nse-holidays",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 180,
+    "ttfbP50": 213,
+    "ttfbP95": 239,
+    "ttfbMax": 428,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/nse-holidays",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 172,
+    "ttfbP50": 213,
+    "ttfbP95": 440,
+    "ttfbMax": 629,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/robots.txt",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 195,
+    "ttfbP50": 246,
+    "ttfbP95": 308,
+    "ttfbMax": 317,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/robots.txt",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 165,
+    "ttfbP50": 210,
+    "ttfbP95": 355,
+    "ttfbMax": 656,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/robots.txt",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 166,
+    "ttfbP50": 213,
+    "ttfbP95": 249,
+    "ttfbMax": 252,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/sitemap.xml",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 174,
+    "ttfbP50": 232,
+    "ttfbP95": 312,
+    "ttfbMax": 331,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/sitemap.xml",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 175,
+    "ttfbP50": 229,
+    "ttfbP95": 772,
+    "ttfbMax": 828,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/sitemap.xml",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 171,
+    "ttfbP50": 208,
+    "ttfbP95": 314,
+    "ttfbMax": 431,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://stockstrail.in/",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      301
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      1
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 1,
+    "minLen": 141,
+    "maxLen": 141,
+    "ttfbMin": 165,
+    "ttfbP50": 273,
+    "ttfbP95": 2828,
+    "ttfbMax": 2882,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://stockstrail.in/",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      301
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      1
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 1,
+    "minLen": 141,
+    "maxLen": 141,
+    "ttfbMin": 172,
+    "ttfbP50": 281,
+    "ttfbP95": 798,
+    "ttfbMax": 990,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://stockstrail.in/",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      301
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      1
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 1,
+    "minLen": 141,
+    "maxLen": 141,
+    "ttfbMin": 198,
+    "ttfbP50": 318,
+    "ttfbP95": 556,
+    "ttfbMax": 780,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/nonexistent-f1-test",
+    "ua": "browser",
+    "iterations": 50,
+    "statuses": [
+      0,
+      403
+    ],
+    "canonicalsCount": 2,
+    "titlesCount": 2,
+    "descsCount": 2,
+    "h1Counts": [
+      null,
+      0
+    ],
+    "robotsSet": [
+      null,
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25158,
+    "maxLen": 25174,
+    "ttfbMin": 274,
+    "ttfbP50": 314,
+    "ttfbP95": 10236,
+    "ttfbMax": 10248,
+    "errorCount": 10,
+    "errors": [
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10246
+      },
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10230
+      },
+      {
+        "status": 0,
+        "error": "TIMEOUT",
+        "ttfbMs": 10236
+      }
+    ]
+  },
+  {
+    "url": "https://www.stockstrail.in/nonexistent-f1-test",
+    "ua": "googlebot_desktop",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 9,
+    "minLen": 25154,
+    "maxLen": 25174,
+    "ttfbMin": 272,
+    "ttfbP50": 307,
+    "ttfbP95": 834,
+    "ttfbMax": 947,
+    "errorCount": 0,
+    "errors": []
+  },
+  {
+    "url": "https://www.stockstrail.in/nonexistent-f1-test",
+    "ua": "googlebot_mobile",
+    "iterations": 50,
+    "statuses": [
+      403
+    ],
+    "canonicalsCount": 1,
+    "titlesCount": 1,
+    "descsCount": 1,
+    "h1Counts": [
+      0
+    ],
+    "robotsSet": [
+      null
+    ],
+    "lengthsCount": 7,
+    "minLen": 25158,
+    "maxLen": 25174,
+    "ttfbMin": 272,
+    "ttfbP50": 300,
+    "ttfbP95": 354,
+    "ttfbMax": 369,
+    "errorCount": 0,
+    "errors": []
+  }
+]

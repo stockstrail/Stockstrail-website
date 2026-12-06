@@ -1,0 +1,22 @@
+{
+  "status": 200,
+  "ttfbMs": 211,
+  "headers": {
+    "age": "115",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "content-type": "application/xml; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 13:32:52 GMT",
+    "link": "</llms.txt>; rel=\"llms-txt\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/rss.xml",
+    "x-vercel-cache": "HIT",
+    "x-vercel-id": "bom1::iad1::lxs9x-1796477688170-0d2e751324bc",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "status": 200,
+  "ttfbMs": 856,
+  "headers": {
+    "age": "0",
+    "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Sat, 05 Dec 2026 13:34:40 GMT",
+    "link": "</llms.txt>; rel=\"llms-txt\", </_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Vercel",
+    "strict-transport-security": "max-age=63072000",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-matched-path": "/services",
+    "x-vercel-cache": "MISS",
+    "x-vercel-id": "bom1::iad1::4h9xm-1796477680326-ddec1384b788",
+    "connection": "close",
+    "transfer-encoding": "chunked"
+  }
+}
