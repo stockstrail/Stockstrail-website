@@ -25,6 +25,7 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 31536000,
   },
   experimental: {
+    inlineCss: true,
     optimizePackageImports: [
       "@radix-ui/react-accordion",
       "@radix-ui/react-alert-dialog",
@@ -37,6 +38,7 @@ const nextConfig: NextConfig = {
       "@radix-ui/react-navigation-menu",
       "@radix-ui/react-scroll-area",
       "lucide-react",
+      "framer-motion",
       "embla-carousel-react",
       "react-day-picker",
       "cmdk",

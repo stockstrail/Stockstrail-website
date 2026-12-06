@@ -1,0 +1,2226 @@
+{
+  "mobile": {
+    "median": {
+      "performance": 79,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 1386,
+      "cls": 0,
+      "tbtMs": 879,
+      "fcpMs": 1386,
+      "ttfbMs": 33
+    },
+    "runs": [
+      {
+        "scores": {
+          "performance": 74,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1420,
+          "lcpMs": 1420,
+          "tbtMs": 1457,
+          "cls": 0,
+          "siMs": 2154,
+          "ttfbMs": 49
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.15,
+            "displayValue": "1,460 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.1,
+            "displayValue": "480 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.79,
+            "displayValue": "4.8 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "6.2 s"
+          },
+          {
+            "id": "bootup-time",
+            "title": "Reduce JavaScript execution time",
+            "score": 0,
+            "displayValue": "1.6 s"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 160 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 260 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-NS7B14241Y",
+            "totalBytes": 180455,
+            "wastedBytes": 75825,
+            "wastedPercent": 42.01878449401464
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 40806,
+            "wastedPercent": 82.1440504531596
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25987,
+            "wastedPercent": 38.6295194807624
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21444,
+            "wastedPercent": 99.47069828281138
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 485
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 335
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 10042,
+                "bottom": 10057,
+                "left": 102,
+                "right": 310,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 8612,
+                      "bottom": 10105,
+                      "left": 0,
+                      "right": 412,
+                      "width": 412,
+                      "height": 1493
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 10105,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 10105
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 58.272
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 724.721
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 79,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1386,
+          "lcpMs": 1386,
+          "tbtMs": 879,
+          "cls": 0,
+          "siMs": 1931,
+          "ttfbMs": 32
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.32,
+            "displayValue": "880 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.12,
+            "displayValue": "450 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.8,
+            "displayValue": "4.7 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "4.8 s"
+          },
+          {
+            "id": "bootup-time",
+            "title": "Reduce JavaScript execution time",
+            "score": 0,
+            "displayValue": "1.3 s"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 87 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 420 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 41378,
+            "wastedPercent": 83.29522198554902
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25987,
+            "wastedPercent": 38.6295194807624
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21444,
+            "wastedPercent": 99.47069828281138
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 318
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 468
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 10042,
+                "bottom": 10057,
+                "left": 102,
+                "right": 310,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 8612,
+                      "bottom": 10105,
+                      "left": 0,
+                      "right": 412,
+                      "width": 412,
+                      "height": 1493
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 10105,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 10105
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 42.537
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 590.711
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 82,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1375,
+          "lcpMs": 1375,
+          "tbtMs": 710,
+          "cls": 0,
+          "siMs": 1375,
+          "ttfbMs": 33
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.42,
+            "displayValue": "710 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.26,
+            "displayValue": "340 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.82,
+            "displayValue": "4.6 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "4.3 s"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 87 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 70 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 41378,
+            "wastedPercent": 83.29522198554902
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25987,
+            "wastedPercent": 38.6295194807624
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21444,
+            "wastedPercent": 99.47069828281138
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 312
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 462
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 10042,
+                "bottom": 10057,
+                "left": 102,
+                "right": 310,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 8612,
+                      "bottom": 10105,
+                      "left": 0,
+                      "right": 412,
+                      "width": 412,
+                      "height": 1493
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 10105,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 10105
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 42.153999755859374
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 387.89500024414065
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      }
+    ]
+  },
+  "desktop": {
+    "median": {
+      "performance": 98,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 392,
+      "cls": 0,
+      "tbtMs": 96,
+      "fcpMs": 392,
+      "ttfbMs": 83
+    },
+    "runs": [
+      {
+        "scores": {
+          "performance": 98,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 601,
+          "lcpMs": 601,
+          "tbtMs": 64,
+          "cls": 0,
+          "siMs": 1430,
+          "ttfbMs": 68
+        },
+        "failedAudits": [
+          {
+            "id": "speed-index",
+            "title": "Speed Index",
+            "score": 0.86,
+            "displayValue": "1.4 s"
+          },
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0,
+            "displayValue": "Est savings of 160 KiB"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
+            "score": 0
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 80 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-NS7B14241Y",
+            "totalBytes": 180455,
+            "wastedBytes": 76382,
+            "wastedPercent": 42.327653364640824
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 40806,
+            "wastedPercent": 82.1440504531596
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25636,
+            "wastedPercent": 38.106728017507436
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21323,
+            "wastedPercent": 98.90945594475794
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 104
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 104
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Top function call"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": [
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                  "urlProvider": "network",
+                  "line": 1,
+                  "column": 7106
+                },
+                "reflowTime": 38.34
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": [
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/a10e84d1b6e3dfe1.js",
+                  "urlProvider": "network",
+                  "line": 0,
+                  "column": 1939
+                },
+                "reflowTime": 37.785
+              },
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/a10e84d1b6e3dfe1.js",
+                  "urlProvider": "network",
+                  "line": 0,
+                  "column": 14631
+                },
+                "reflowTime": 0.555
+              }
+            ]
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 7385,
+                "bottom": 7400,
+                "left": 1100,
+                "right": 1308,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 6796,
+                      "bottom": 7448,
+                      "left": 0,
+                      "right": 1340,
+                      "width": 1340,
+                      "height": 652
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-9-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 7448,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 7448
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 76.77099975585938
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 1600.5710002441406
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 99,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 374,
+          "lcpMs": 374,
+          "tbtMs": 96,
+          "cls": 0.0132,
+          "siMs": 885,
+          "ttfbMs": 155
+        },
+        "failedAudits": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 160 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-NS7B14241Y",
+            "totalBytes": 180455,
+            "wastedBytes": 76350,
+            "wastedPercent": 42.30991489190504
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 40806,
+            "wastedPercent": 82.1440504531596
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25843,
+            "wastedPercent": 38.41441744758057
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21323,
+            "wastedPercent": 98.90945594475794
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 101
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 101
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 7385,
+                "bottom": 7400,
+                "left": 1100,
+                "right": 1308,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 6796,
+                      "bottom": 7448,
+                      "left": 0,
+                      "right": 1340,
+                      "width": 1340,
+                      "height": 652
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 7448,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 7448
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 165.455
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 771.276
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 98,
+          "accessibility": 96,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 392,
+          "lcpMs": 392,
+          "tbtMs": 125,
+          "cls": 0,
+          "siMs": 1085,
+          "ttfbMs": 83
+        },
+        "failedAudits": [
+          {
+            "id": "color-contrast",
+            "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+            "score": 0
+          },
+          {
+            "id": "label-content-name-mismatch",
+            "title": "Elements with visible text labels do not have matching accessible names.",
+            "score": 0
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 86 KiB"
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
+            "score": 0
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 40806,
+            "wastedPercent": 82.1440504531596
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25843,
+            "wastedPercent": 38.41441744758057
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/7180c690c46da78a.js",
+            "totalBytes": 21558,
+            "wastedBytes": 21323,
+            "wastedPercent": 98.90945594475794
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/b361b6822dc6d302.css",
+            "totalBytes": 32406,
+            "wastedMs": 103
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/3a140c2cd5c46471.css",
+            "totalBytes": 1421,
+            "wastedMs": 103
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Top function call"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": [
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                  "urlProvider": "network",
+                  "line": 1,
+                  "column": 7106
+                },
+                "reflowTime": 45.563
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": [
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/a10e84d1b6e3dfe1.js",
+                  "urlProvider": "network",
+                  "line": 0,
+                  "column": 1939
+                },
+                "reflowTime": 44.726
+              },
+              {
+                "source": {
+                  "type": "source-location",
+                  "url": "http://127.0.0.1:3098/_next/static/chunks/a10e84d1b6e3dfe1.js",
+                  "urlProvider": "network",
+                  "line": 0,
+                  "column": 14631
+                },
+                "reflowTime": 0.837
+              }
+            ]
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [
+          {
+            "node": {
+              "type": "node",
+              "lhId": "1-0-P",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER,0,DIV,1,DIV,1,DIV,1,P",
+              "selector": "div.max-w-7xl > div.pt-8 > div.flex > p.text-white/40",
+              "boundingRect": {
+                "top": 7385,
+                "bottom": 7400,
+                "left": 1100,
+                "right": 1308,
+                "width": 208,
+                "height": 15
+              },
+              "snippet": "<p class=\"text-white/40\">",
+              "nodeLabel": "© 2026 Stockstrail. All Rights Reserved.",
+              "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.8 (foreground color: #677271, background color: #011413, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "relatedNode": {
+                    "type": "node",
+                    "lhId": "1-1-FOOTER",
+                    "path": "2,HTML,1,BODY,2,MAIN,0,DIV,3,FOOTER",
+                    "selector": "body.antialiased > main.relative > div.min-h-screen > footer.bg-[#011413]",
+                    "boundingRect": {
+                      "top": 6796,
+                      "bottom": 7448,
+                      "left": 0,
+                      "right": 1340,
+                      "width": 1340,
+                      "height": 652
+                    },
+                    "snippet": "<footer class=\"bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-f…\">",
+                    "nodeLabel": "Stocks\ntrail\n\nPersonalized financial planning and wealth guidance for Indian fa…"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1295
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-9-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 7448,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 7448
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 81
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 92.38399975585938
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 1141.7010002441407
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      }
+    ]
+  }
+}
