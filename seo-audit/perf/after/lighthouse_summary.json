@@ -1,0 +1,1718 @@
+{
+  "mobile": {
+    "median": {
+      "performance": 88,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 1390,
+      "elementRenderDelayMs": 359,
+      "cls": 0,
+      "tbtMs": 478,
+      "fcpMs": 1390,
+      "ttfbMs": 38
+    },
+    "runs": [
+      {
+        "scores": {
+          "performance": 94,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1392,
+          "lcpMs": 1392,
+          "elementRenderDelayMs": 272,
+          "tbtMs": 276,
+          "cls": 0,
+          "siMs": 1392,
+          "ttfbMs": 72
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.81,
+            "displayValue": "280 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.63,
+            "displayValue": "210 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.85,
+            "displayValue": "4.2 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "3.3 s"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 25 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 170 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25940,
+            "wastedPercent": 38.55984512653611
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 471
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 321
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1318
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 8986,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 8986
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 99
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 80.038
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 271.689
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 88,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1378,
+          "lcpMs": 1378,
+          "elementRenderDelayMs": 393,
+          "tbtMs": 478,
+          "cls": 0,
+          "siMs": 1583,
+          "ttfbMs": 27
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.6,
+            "displayValue": "480 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.31,
+            "displayValue": "320 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.86,
+            "displayValue": "4.2 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "3.4 s"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 25 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0,
+            "displayValue": "Est savings of 100 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25987,
+            "wastedPercent": 38.6295194807624
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 464
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 314
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1313
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 9225,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 9225
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 98
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 34.52799951171875
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 392.62900048828124
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 87,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 1390,
+          "lcpMs": 1390,
+          "elementRenderDelayMs": 359,
+          "tbtMs": 495,
+          "cls": 0,
+          "siMs": 1390,
+          "ttfbMs": 38
+        },
+        "failedAudits": [
+          {
+            "id": "total-blocking-time",
+            "title": "Total Blocking Time",
+            "score": 0.58,
+            "displayValue": "500 ms"
+          },
+          {
+            "id": "max-potential-fid",
+            "title": "Max Potential First Input Delay",
+            "score": 0.14,
+            "displayValue": "430 ms"
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "score": 0.85,
+            "displayValue": "4.2 s"
+          },
+          {
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
+            "score": 0,
+            "displayValue": "4.0 s"
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 25 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25987,
+            "wastedPercent": 38.6295194807624
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 465
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 315
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1313
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-12-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 2579,
+                "bottom": 2584,
+                "left": 56,
+                "right": 61,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-11-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 9225,
+                "left": 0,
+                "right": 412,
+                "width": 412,
+                "height": 9225
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 98
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 46.473
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 359.454
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 182,
+              "bottom": 384,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 202
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      }
+    ]
+  },
+  "desktop": {
+    "median": {
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 350,
+      "elementRenderDelayMs": 377,
+      "cls": 0,
+      "tbtMs": 26,
+      "fcpMs": 350,
+      "ttfbMs": 52
+    },
+    "runs": [
+      {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 349,
+          "lcpMs": 349,
+          "elementRenderDelayMs": 375,
+          "tbtMs": 26,
+          "cls": 0,
+          "siMs": 454,
+          "ttfbMs": 34
+        },
+        "failedAudits": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 66 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5,
+            "displayValue": "Est savings of 0 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 41378,
+            "wastedPercent": 83.29522198554902
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25843,
+            "wastedPercent": 38.41441744758057
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 94
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 94
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1313
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-9-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 8178,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 8178
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 98
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 42.752
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 375.368
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 374,
+          "lcpMs": 374,
+          "elementRenderDelayMs": 520,
+          "tbtMs": 105,
+          "cls": 0,
+          "siMs": 600,
+          "ttfbMs": 55
+        },
+        "failedAudits": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 66 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 41378,
+            "wastedPercent": 83.29522198554902
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25843,
+            "wastedPercent": 38.41441744758057
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 102
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 102
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1313
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-9-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 8178,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 8178
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 98
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 61.955
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 520.051
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      },
+      {
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 350,
+          "lcpMs": 350,
+          "elementRenderDelayMs": 377,
+          "tbtMs": 13,
+          "cls": 0,
+          "siMs": 552,
+          "ttfbMs": 52
+        },
+        "failedAudits": [
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 66 KiB"
+          },
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "score": 0.5,
+            "displayValue": "Est savings of 14 KiB"
+          },
+          {
+            "id": "network-dependency-tree-insight",
+            "title": "Network dependency tree",
+            "score": 0
+          },
+          {
+            "id": "render-blocking-insight",
+            "title": "Render-blocking requests",
+            "score": 0.5,
+            "displayValue": "Est savings of 0 ms"
+          }
+        ],
+        "unusedJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/82d562c85116adaf.js",
+            "totalBytes": 49676,
+            "wastedBytes": 41378,
+            "wastedPercent": 83.29522198554902
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "totalBytes": 67273,
+            "wastedBytes": 25843,
+            "wastedPercent": 38.41441744758057
+          }
+        ],
+        "renderBlocking": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/186a901a67a1e39a.css",
+            "totalBytes": 1422,
+            "wastedMs": 95
+          },
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/6a878e3b4604851b.css",
+            "totalBytes": 33789,
+            "wastedMs": 95
+          }
+        ],
+        "forcedReflow": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "source",
+                "valueType": "source-location",
+                "label": "Source"
+              },
+              {
+                "key": "reflowTime",
+                "valueType": "ms",
+                "granularity": 1,
+                "label": "Total reflow time"
+              }
+            ],
+            "items": []
+          }
+        ],
+        "legacyJs": [
+          {
+            "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+            "wastedBytes": 14012,
+            "subItems": {
+              "type": "subitems",
+              "items": [
+                {
+                  "signal": "Array.prototype.at",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5107
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flat",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4495
+                  }
+                },
+                {
+                  "signal": "Array.prototype.flatMap",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4608
+                  }
+                },
+                {
+                  "signal": "Object.fromEntries",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4984
+                  }
+                },
+                {
+                  "signal": "Object.hasOwn",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 5242
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimEnd",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4237
+                  }
+                },
+                {
+                  "signal": "String.prototype.trimStart",
+                  "location": {
+                    "type": "source-location",
+                    "url": "http://127.0.0.1:3098/_next/static/chunks/eaad74200afeb6e0.js",
+                    "urlProvider": "network",
+                    "line": 0,
+                    "column": 4152
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "colorContrast": [],
+        "domSize": [
+          {
+            "statistic": "Total elements",
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 1313
+            }
+          },
+          {
+            "statistic": "DOM depth",
+            "node": {
+              "type": "node",
+              "lhId": "page-10-path",
+              "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,1,SECTION,1,DIV,2,DIV,0,DIV,1,DIV,1,DIV,0,A,0,DIV,0,DIV,0,svg,0,path",
+              "selector": "div.flex > div.w-10 > svg.lucide > path",
+              "boundingRect": {
+                "top": 1773,
+                "bottom": 1778,
+                "left": 72,
+                "right": 77,
+                "width": 5,
+                "height": 5
+              },
+              "snippet": "<path d=\"M16 7h6v6\">",
+              "nodeLabel": "div.flex > div.w-10 > svg.lucide > path"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 16
+            }
+          },
+          {
+            "statistic": "Most children",
+            "node": {
+              "type": "node",
+              "lhId": "page-9-BODY",
+              "path": "2,HTML,1,BODY",
+              "selector": "body.antialiased",
+              "boundingRect": {
+                "top": 0,
+                "bottom": 8178,
+                "left": 0,
+                "right": 1340,
+                "width": 1340,
+                "height": 8178
+              },
+              "snippet": "<body class=\"antialiased\">",
+              "nodeLabel": "body.antialiased"
+            },
+            "value": {
+              "type": "numeric",
+              "granularity": 1,
+              "value": 98
+            }
+          }
+        ],
+        "lcpBreakdown": [
+          {
+            "type": "table",
+            "headings": [
+              {
+                "key": "label",
+                "valueType": "text",
+                "label": "Subpart"
+              },
+              {
+                "key": "duration",
+                "valueType": "ms",
+                "label": "Duration"
+              }
+            ],
+            "items": [
+              {
+                "subpart": "timeToFirstByte",
+                "label": "Time to first byte",
+                "duration": 61.012
+              },
+              {
+                "subpart": "elementRenderDelay",
+                "label": "Element render delay",
+                "duration": 377.159
+              }
+            ]
+          },
+          {
+            "type": "node",
+            "lhId": "page-0-H1",
+            "path": "2,HTML,1,BODY,2,MAIN,0,DIV,1,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,0,H1",
+            "selector": "div.grid > div.lg:col-span-6 > div.space-y-4 > h1.text-4xl",
+            "boundingRect": {
+              "top": 235,
+              "bottom": 538,
+              "left": 62,
+              "right": 638,
+              "width": 576,
+              "height": 302
+            },
+            "snippet": "<h1 class=\"text-4xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-white le…\" style=\"font-family:var(--font-product-sans)\">",
+            "nodeLabel": "Stockstrail – Smart Investing for Your Family.\nClear, Honest Guidance."
+          }
+        ]
+      }
+    ]
+  }
+}

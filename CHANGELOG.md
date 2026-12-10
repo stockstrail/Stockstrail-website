@@ -1,6 +1,35 @@
 # Changelog — Stockstrail.in Technical SEO Overhaul
 
-All notable changes made during the Technical SEO Recovery and Stability Overhaul.
+All notable changes made during the Technical SEO Recovery, Stability, and Performance Optimization efforts.
+
+## [Performance & Core Web Vitals Optimization (`perf-safe`)] - 2026-12-10
+
+### Added
+- **SERP Safety Lock Guard (`4e41433`)**: Added `scripts/serp-lock.js`, `"serp-lock"` script in `package.json`, and 46-URL baseline snapshot in `seo-audit/serp-lock/baseline.json`.
+- **Focused Client Leaf Components**:
+  - `src/components/home/ConsultationBookingForm.tsx` (`3a4c089`)
+  - `src/components/home/WelcomeModalDialog.tsx` (`7cd9610`)
+  - `src/components/home/TestimonialsClient.tsx` (`d7054ba`)
+- **Modern Browserslist Targets (`cec6390`)**: Configured `"browserslist"` in `package.json` for modern Chrome/Edge/Firefox/Safari/Android/Samsung browsers.
+- **Deliverable Reports**: `PERF_AUDIT.md`, `PERF_ACTION_LIST.md`, `PERF_RESULTS.md`, and `SERP_LOCK_REPORT.md`.
+
+### Changed & Optimized
+- **LCP & Paint Performance (`3a4c00e`, `d438090`, `c7e362b`)**:
+  - Mapped `.font-product-sans` cleanly to `var(--font-inter)` system stack in `src/app/globals.css`.
+  - Replaced heavy GPU Gaussian blur spheres (`blur-[140px]`, `blur-[160px]`, `blur-3xl`) in `HeroSection.tsx`, `HeroShowcaseCard.tsx`, `ConsultationHeroSection.tsx`, and `TestimonialsSection.tsx` with CSS radial gradients.
+  - Removed expensive viewport `backdrop-blur` passes from `HeroSection`, `HeroShowcaseCard`, `Header`, and `TestimonialsClient` cards, and added `defer-render` (`content-visibility: auto`) to `ConsultationHeroSection` and `Footer`.
+- **Bundle Size & Hydration Reduction (`ce0ded1`, `3a4c089`, `7cd9610`, `d7054ba`)**:
+  - Converted `ServicesSection`, `ConsultationHeroSection` wrapper, and `TestimonialsSection` static shell into Server Components.
+  - Added `"framer-motion"` to `experimental.optimizePackageImports` in `next.config.ts`.
+  - Moved `@supabase/supabase-js` and `Dialog` imports to lazy dynamic imports in `WelcomeModal.tsx` and `TestimonialsClient.tsx` (`IntersectionObserver`).
+  - Added `prefetch={false}` on `HeroSection` CTAs, `ConsultationHeroSection` links, and `TestimonialsClient` CTA links to eliminate eager route chunk prefetches during initial boot.
+  - Pushed analytics idle fallback (`src/app/layout.tsx`) from `4000/5000 ms` to `8000/9000 ms` while preserving immediate interaction loading on `pointerdown`, `keydown`, `scroll`, and `touchstart`.
+- **Accessibility (`0c6dd81`)**:
+  - Raised copyright text contrast in `Footer.tsx` (`text-white/40` -> `text-white/65`).
+  - Aligned `"Check Your Risk Score (Free)"` button `aria-label` in `HeroSection.tsx` to match visible label text (`Accessibility: 96 -> 100`).
+
+### Reverted
+- Tested `experimental.inlineCss: true` (`f48749e`) and reverted it in `c867927` after benchmarks proved HTML size bloated (`416 KB -> 984 KB`) and regressed mobile LCP (`1386 -> 2129 ms`) and TBT (`1902 ms`).
 
 ## [SEO Overhaul] - 2026-11-26
 
