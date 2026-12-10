@@ -63,7 +63,7 @@ const StockstrailLogo = () => (
 
 export default function Footer() {
   return (
-    <footer className="bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-full text-white/80">
+    <footer className="bg-[#011413] border-t border-white/10 pt-16 pb-12 px-4 sm:px-6 lg:px-8 w-full text-white/80 defer-render">
       <div className="max-w-7xl mx-auto space-y-12">
         
         {/* TOP MAIN 4 COLUMNS */}
