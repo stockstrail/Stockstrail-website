@@ -60,7 +60,7 @@ export default function ConsultationHeroSection() {
           
           <p className="text-base sm:text-lg text-white/80 max-w-2xl mx-auto leading-relaxed">
             Stop losing precious compound interest in low-yield savings. Speak 1-on-1 with certified financial expert{' '}
-            <Link href="/about" className="text-white font-semibold underline decoration-stockstrail-green-light/50 underline-offset-4 hover:text-stockstrail-green-light transition-colors">
+            <Link prefetch={false} href="/about" className="text-white font-semibold underline decoration-stockstrail-green-light/50 underline-offset-4 hover:text-stockstrail-green-light transition-colors">
               Vikrant Bhardwaj
             </Link>{' '}
             and walk away with a custom, high-clarity financial roadmap tailored to your family milestones.
@@ -97,6 +97,7 @@ export default function ConsultationHeroSection() {
                 
                 {/* Service 1: Mutual Funds */}
                 <Link 
+                  prefetch={false}
                   href="/services/mutual-funds"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -117,6 +118,7 @@ export default function ConsultationHeroSection() {
 
                 {/* Service 2: Insurance */}
                 <Link 
+                  prefetch={false}
                   href="/services/insurance"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -137,6 +139,7 @@ export default function ConsultationHeroSection() {
 
                 {/* Service 3: Fixed Deposits */}
                 <Link 
+                  prefetch={false}
                   href="/services/fixed-deposit"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -157,6 +160,7 @@ export default function ConsultationHeroSection() {
 
                 {/* Service 4: Loan Against Mutual Funds */}
                 <Link 
+                  prefetch={false}
                   href="/services/loan"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -177,6 +181,7 @@ export default function ConsultationHeroSection() {
 
                 {/* Service 5: Open Demat Account */}
                 <Link 
+                  prefetch={false}
                   href="/services/open-demat"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -197,6 +202,7 @@ export default function ConsultationHeroSection() {
 
                 {/* Service 6: Financial Protection & Health */}
                 <Link 
+                  prefetch={false}
                   href="/services/financial-protection"
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
@@ -222,6 +228,7 @@ export default function ConsultationHeroSection() {
             <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-white/70">
               <span className="font-semibold text-white">Free Interactive Tools:</span>
               <Link 
+                prefetch={false}
                 href="/check-risk-profile" 
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 hover:border-stockstrail-green-light/50 hover:text-stockstrail-green-light transition-colors"
               >
@@ -229,6 +236,7 @@ export default function ConsultationHeroSection() {
                 <span>Check Risk Score Quiz</span>
               </Link>
               <Link 
+                prefetch={false}
                 href="/calculators/sip" 
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 hover:border-stockstrail-green-light/50 hover:text-stockstrail-green-light transition-colors"
               >
@@ -236,6 +244,7 @@ export default function ConsultationHeroSection() {
                 <span>SIP Calculator</span>
               </Link>
               <Link 
+                prefetch={false}
                 href="/calculators" 
                 className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 hover:border-stockstrail-green-light/50 hover:text-stockstrail-green-light transition-colors"
               >
