@@ -83,5 +83,14 @@
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5",
     "vaul": "^1.1.2"
-  }
+  },
+  "browserslist": [
+    "Chrome >= 93",
+    "Edge >= 93",
+    "Firefox >= 92",
+    "Safari >= 15.4",
+    "iOS >= 15.4",
+    "Android >= 93",
+    "Samsung >= 16"
+  ]
 }
