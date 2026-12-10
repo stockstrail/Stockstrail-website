@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Review } from '@/lib/supabase';
@@ -118,6 +118,8 @@ const TestimonialsSectionComponent = () => {
     const [formSuccess, setFormSuccess] = useState(false);
     const [submitting, setSubmitting] = useState(false);
     const [formError, setFormError] = useState('');
+    const sectionRef = useRef<HTMLElement>(null);
+    const hasFetchedRef = useRef(false);
     const [form, setForm] = useState({
         name: '',
         company: '',
@@ -127,8 +129,12 @@ const TestimonialsSectionComponent = () => {
     });
 
     useEffect(() => {
-        // Defer database review enrichment until after main thread is completely idle
-        const timer = setTimeout(async () => {
+        const el = sectionRef.current;
+        if (!el || hasFetchedRef.current) return;
+
+        const fetchReviews = async () => {
+            if (hasFetchedRef.current) return;
+            hasFetchedRef.current = true;
             try {
                 const { getRandomReviews } = await import('@/lib/database/reviews');
                 const { data, error } = await getRandomReviews(8);
@@ -154,9 +160,24 @@ const TestimonialsSectionComponent = () => {
             } catch {
                 // Graceful fallback to default testimonials
             }
-        }, 5000);
+        };
 
-        return () => clearTimeout(timer);
+        if (typeof IntersectionObserver === 'undefined') {
+            return;
+        }
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                if (entries.some((entry) => entry.isIntersecting)) {
+                    observer.disconnect();
+                    void fetchReviews();
+                }
+            },
+            { rootMargin: '250px' }
+        );
+
+        observer.observe(el);
+        return () => observer.disconnect();
     }, []);
 
     const filteredReviews = useMemo(() => {
@@ -249,7 +270,7 @@ const TestimonialsSectionComponent = () => {
     };
 
     return (
-        <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden isolate defer-render">
+        <section ref={sectionRef} className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden isolate defer-render">
             {/* DEDICATED SECTION 3D FINANCIAL BACKGROUND */}
             <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
                 <Image
