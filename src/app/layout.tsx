@@ -341,9 +341,9 @@ export default function RootLayout({
 
               // Fallback idle load after 5 seconds
               if ('requestIdleCallback' in window) {
-                requestIdleCallback(function(){ setTimeout(load, 4000); });
+                requestIdleCallback(function(){ setTimeout(load, 8000); });
               } else {
-                setTimeout(load, 5000);
+                setTimeout(load, 9000);
               }
             } catch (_) {}
           })();`}
