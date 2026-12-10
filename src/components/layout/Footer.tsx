@@ -319,7 +319,7 @@ export default function Footer() {
               </Link>
             </div>
 
-            <p className="text-white/40">
+            <p className="text-white/65">
               © 2026 Stockstrail. All Rights Reserved.
             </p>
           </div>
