@@ -3,6 +3,7 @@ import Image from "next/image";
 import Layout from "@/components/layout/Layout";
 import ServiceFAQSection from "@/components/services/ServiceFAQSection";
 import ServiceGEOSection from "@/components/services/ServiceGEOSection";
+import TrackedLink from "@/components/analytics/TrackedLink";
 
 const faqs = [
   {
@@ -97,13 +98,31 @@ const brokers = [
 
 ];
 
-const Row = ({ name, href, logoSrc, highlight = false }: { name: string; href: string; logoSrc?: string; highlight?: boolean }) => (
-  <a
+const Row = ({
+  name,
+  brokerKey,
+  href,
+  logoSrc,
+  highlight = false,
+}: {
+  name: string;
+  brokerKey: string;
+  href: string;
+  logoSrc?: string;
+  highlight?: boolean;
+}) => (
+  <TrackedLink
+    external
     href={href}
     target="_blank"
     rel="noopener noreferrer"
+    eventName="open_demat_click"
+    eventParams={{
+      cta_location: `open_demat_broker_${brokerKey}`,
+      link_url: href,
+    }}
     className="group block rounded-2xl border border-white/10 bg-white/10 backdrop-blur-xl px-4 sm:px-7 py-3 sm:py-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] hover:bg-white/[0.14] hover:border-stockstrail-green-light/50 hover:shadow-[0_0_30px_rgba(0,255,151,0.2)] hover:scale-[1.02] transition-all duration-300"
-    aria-label={`Open account with ${name}`}
+    ariaLabel={`Open account with ${name}`}
   >
     <div className="flex items-center justify-between">
       <div className="flex items-center gap-4 sm:gap-6">
@@ -136,7 +155,7 @@ const Row = ({ name, href, logoSrc, highlight = false }: { name: string; href: s
         </svg>
       </div>
     </div>
-  </a>
+  </TrackedLink>
 );
 
 
@@ -381,7 +400,14 @@ export default function OpenDemat() {
         </div>
         <div className="max-w-4xl mx-auto space-y-6">
           {brokers.map((b) => (
-            <Row key={b.key} name={b.name} href={b.href} logoSrc={(b as any).logoSrc} highlight={Boolean((b as any).highlight)} />
+            <Row
+              key={b.key}
+              name={b.name}
+              brokerKey={b.key}
+              href={b.href}
+              logoSrc={(b as any).logoSrc}
+              highlight={Boolean((b as any).highlight)}
+            />
           ))}
         </div>
       </section>

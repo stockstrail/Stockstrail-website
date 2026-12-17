@@ -12,6 +12,7 @@ import {
   Gauge,
   ArrowRight
 } from 'lucide-react';
+import { trackEvent } from '@/lib/analytics/ga4';
 
 const services = [
   {
@@ -140,6 +141,14 @@ export default function ServicesSection() {
               <Link
                 key={index}
                 href={service.href}
+                onClick={() => {
+                  if (service.href === '/services/open-demat') {
+                    trackEvent('open_demat_click', {
+                      cta_location: 'home_services_section',
+                      link_url: '/services/open-demat',
+                    });
+                  }
+                }}
                 className="group relative rounded-3xl p-[1px] block transition-all duration-500 hover:-translate-y-1.5"
                 style={{ perspective: '1000px' }}
               >

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo, useEffect } from "react";
+import React, { useState, useMemo, useEffect, useRef, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { TrendingUp, PieChart, TableProperties, ArrowUpRight } from "lucide-react";
 import GrowthChart, { YearlyDataPoint, formatIndianWords } from "./GrowthChart";
@@ -8,6 +8,7 @@ import BreakdownDonut from "./BreakdownDonut";
 import YearlyBreakdownTable from "./YearlyBreakdownTable";
 import EMIAmortizationChart from "./EMIAmortizationChart";
 import CalculatorCTA from "./CalculatorCTA";
+import { trackEvent } from "@/lib/analytics/ga4";
 
 export type Tab = "SIP" | "LUMPSUM" | "FD" | "RD" | "EMI" | "TAX";
 type ViewMode = "CHART" | "DONUT" | "TABLE";
@@ -121,12 +122,38 @@ export default function CalculatorWidget({
   const router = useRouter();
   const [tab, setTab] = useState<Tab>(initialTab);
   const [viewMode, setViewMode] = useState<ViewMode>("CHART");
+  const trackedTabsRef = useRef<Set<Tab>>(new Set());
+  const userInteractedRef = useRef(false);
+  const [interactionTick, setInteractionTick] = useState(0);
+
+  const recordInteraction = useCallback(() => {
+    userInteractedRef.current = true;
+    setInteractionTick((n) => n + 1);
+  }, []);
 
   useEffect(() => {
     setTab(initialTab);
+    userInteractedRef.current = false;
   }, [initialTab]);
 
+  useEffect(() => {
+    if (!userInteractedRef.current || interactionTick === 0) return;
+    if (trackedTabsRef.current.has(tab)) return;
+
+    const timer = setTimeout(() => {
+      if (!trackedTabsRef.current.has(tab)) {
+        trackedTabsRef.current.add(tab);
+        trackEvent("calculator_used", {
+          calculator_name: tab.toLowerCase(),
+        });
+      }
+    }, 600);
+
+    return () => clearTimeout(timer);
+  }, [tab, interactionTick]);
+
   const handleTabClick = (t: Tab) => {
+    userInteractedRef.current = false;
     setTab(t);
     if (navigateOnTabChange) {
       router.push(`/calculators/${t.toLowerCase()}`);
@@ -518,7 +545,10 @@ export default function CalculatorWidget({
         {(["SIP", "LUMPSUM", "FD", "RD"] as Tab[]).includes(tab) && (
           <div className="inline-flex items-center gap-1 p-1 rounded-xl bg-black/40 border border-white/10 text-xs">
             <button
-              onClick={() => setViewMode("CHART")}
+              onClick={() => {
+                setViewMode("CHART");
+                recordInteraction();
+              }}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-medium transition-all cursor-pointer ${
                 viewMode === "CHART"
                   ? "bg-stockstrail-green-light/20 text-stockstrail-green-light border border-stockstrail-green-light/40"
@@ -529,7 +559,10 @@ export default function CalculatorWidget({
               <span>Growth Graph</span>
             </button>
             <button
-              onClick={() => setViewMode("DONUT")}
+              onClick={() => {
+                setViewMode("DONUT");
+                recordInteraction();
+              }}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-medium transition-all cursor-pointer ${
                 viewMode === "DONUT"
                   ? "bg-stockstrail-green-light/20 text-stockstrail-green-light border border-stockstrail-green-light/40"
@@ -540,7 +573,10 @@ export default function CalculatorWidget({
               <span>Breakdown</span>
             </button>
             <button
-              onClick={() => setViewMode("TABLE")}
+              onClick={() => {
+                setViewMode("TABLE");
+                recordInteraction();
+              }}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-medium transition-all cursor-pointer ${
                 viewMode === "TABLE"
                   ? "bg-stockstrail-green-light/20 text-stockstrail-green-light border border-stockstrail-green-light/40"
@@ -556,7 +592,15 @@ export default function CalculatorWidget({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
         {/* Left Side: Controls */}
-        <div className="lg:col-span-5 space-y-6">
+        <div
+          className="lg:col-span-5 space-y-6"
+          onChangeCapture={recordInteraction}
+          onClickCapture={(e) => {
+            if ((e.target as HTMLElement).closest("button")) {
+              recordInteraction();
+            }
+          }}
+        >
           {(["SIP", "LUMPSUM", "FD", "RD"] as Tab[]).includes(tab) && (
             <div className="space-y-6">
               {/* Amount */}

@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { ArrowRight, RefreshCw, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getCurrentUser } from "@/lib/supabase/client";
+import { trackEvent } from "@/lib/analytics/ga4";
 import {
   Card,
   CardContent,
@@ -376,6 +377,10 @@ export function RiskQuestionnaire() {
 
       setSubmitSuccess(true);
       setShowLoader(false);
+
+      trackEvent("risk_profile_completed", {
+        risk_category: combinedAppetite || riskToleranceProfile,
+      });
       
       // Redirect to dashboard after a brief delay
       setTimeout(() => {

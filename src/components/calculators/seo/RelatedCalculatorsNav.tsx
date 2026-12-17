@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import TrackedLink from "@/components/analytics/TrackedLink";
 import {
   TrendingUp,
   DollarSign,
@@ -161,32 +162,64 @@ export default function RelatedCalculatorsNav({ currentType }: RelatedCalculator
         </h3>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-          {RELATED_SERVICES.map((s) => (
-            <Link
-              key={s.title}
-              href={s.href}
-              className="group rounded-xl border border-white/10 bg-[#021F19]/80 p-4 hover:border-stockstrail-green-light/50 hover:bg-[#032A22] transition-all duration-300 flex flex-col justify-between"
-            >
-              <div className="space-y-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-stockstrail-green-light/15 text-stockstrail-green-light border border-stockstrail-green-light/30">
-                    {s.badge}
-                  </span>
+          {RELATED_SERVICES.map((s) =>
+            s.href === "/services/open-demat" ? (
+              <TrackedLink
+                key={s.title}
+                href={s.href}
+                eventName="open_demat_click"
+                eventParams={{
+                  cta_location: "calculators_related_services",
+                  link_url: "/services/open-demat",
+                }}
+                className="group rounded-xl border border-white/10 bg-[#021F19]/80 p-4 hover:border-stockstrail-green-light/50 hover:bg-[#032A22] transition-all duration-300 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between">
+                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-stockstrail-green-light/15 text-stockstrail-green-light border border-stockstrail-green-light/30">
+                      {s.badge}
+                    </span>
+                  </div>
+                  <h4 className="font-semibold text-white text-sm group-hover:text-stockstrail-green-light transition-colors">
+                    {s.title}
+                  </h4>
+                  <p className="text-white/60 text-xs leading-relaxed">
+                    {s.desc}
+                  </p>
                 </div>
-                <h4 className="font-semibold text-white text-sm group-hover:text-stockstrail-green-light transition-colors">
-                  {s.title}
-                </h4>
-                <p className="text-white/60 text-xs leading-relaxed">
-                  {s.desc}
-                </p>
-              </div>
 
-              <div className="mt-3 pt-2 border-t border-white/5 flex items-center justify-between text-[11px] text-white/70 group-hover:text-stockstrail-green-light font-medium">
-                <span>Learn More</span>
-                <ArrowRight className="w-3 h-3 transform group-hover:translate-x-1 transition-transform" />
-              </div>
-            </Link>
-          ))}
+                <div className="mt-3 pt-2 border-t border-white/5 flex items-center justify-between text-[11px] text-white/70 group-hover:text-stockstrail-green-light font-medium">
+                  <span>Learn More</span>
+                  <ArrowRight className="w-3 h-3 transform group-hover:translate-x-1 transition-transform" />
+                </div>
+              </TrackedLink>
+            ) : (
+              <Link
+                key={s.title}
+                href={s.href}
+                className="group rounded-xl border border-white/10 bg-[#021F19]/80 p-4 hover:border-stockstrail-green-light/50 hover:bg-[#032A22] transition-all duration-300 flex flex-col justify-between"
+              >
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between">
+                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-stockstrail-green-light/15 text-stockstrail-green-light border border-stockstrail-green-light/30">
+                      {s.badge}
+                    </span>
+                  </div>
+                  <h4 className="font-semibold text-white text-sm group-hover:text-stockstrail-green-light transition-colors">
+                    {s.title}
+                  </h4>
+                  <p className="text-white/60 text-xs leading-relaxed">
+                    {s.desc}
+                  </p>
+                </div>
+
+                <div className="mt-3 pt-2 border-t border-white/5 flex items-center justify-between text-[11px] text-white/70 group-hover:text-stockstrail-green-light font-medium">
+                  <span>Learn More</span>
+                  <ArrowRight className="w-3 h-3 transform group-hover:translate-x-1 transition-transform" />
+                </div>
+              </Link>
+            )
+          )}
         </div>
       </div>
 

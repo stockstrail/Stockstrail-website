@@ -32,7 +32,7 @@ export function captureInitialUtm(): UtmData | null {
       params.has('fbclid');
 
     const existingDataStr = localStorage.getItem(STORAGE_KEY);
-    let existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
+    const existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
 
     if (hasUtm || !existingData.landing_page) {
       const detectedSource =

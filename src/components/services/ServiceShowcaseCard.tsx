@@ -11,6 +11,7 @@ import {
   useMotionTemplate,
 } from 'framer-motion';
 import { Check, ArrowUpRight } from 'lucide-react';
+import { trackEvent } from '@/lib/analytics/ga4';
 
 export type ServiceShowcaseCardProps = {
   id?: string;
@@ -156,7 +157,18 @@ const ServiceShowcaseCard: React.FC<ServiceShowcaseCardProps> = ({
           ))}
         </ul>
         {ctaLink ? (
-          <Link href={ctaLink} className={ctaClasses}>
+          <Link
+            href={ctaLink}
+            onClick={() => {
+              if (ctaLink === '/services/open-demat') {
+                trackEvent('open_demat_click', {
+                  cta_location: 'services_page_showcase',
+                  link_url: '/services/open-demat',
+                });
+              }
+            }}
+            className={ctaClasses}
+          >
             <span className="w-2 h-2 bg-stockstrail-green-accent rounded-full group-hover/cta:scale-125 group-hover/cta:animate-pulse transition-transform duration-300" />
             {cta}
             <ArrowUpRight className="h-4 w-4 group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5 transition-transform duration-300" />

@@ -22,7 +22,7 @@ import {
   Check
 } from 'lucide-react';
 import { addQuery } from '@/lib/database/queries';
-import { trackCustomEvent } from '@/lib/tracking/utm';
+import { trackEvent } from '@/lib/analytics/ga4';
 import { getCurrentUser, signInWithGoogle, createClient } from '@/lib/supabase/client';
 
 export type RiskCategory = 
@@ -429,10 +429,8 @@ export default function InteractiveRiskQuiz() {
 
   const handleCalculateClick = () => {
     setShowResult(true);
-    trackCustomEvent('risk_quiz_completed', {
-      score,
-      category: profileBlueprint.title,
-      horizon: answers['q11'] || 'c',
+    trackEvent('risk_profile_completed', {
+      risk_category: profileBlueprint.title,
     });
   };
 
@@ -451,10 +449,9 @@ export default function InteractiveRiskQuiz() {
     const userName = profile?.full_name || 'there';
     const msg = `Hi Vikrant, I just took the Stockstrail Risk Score Quiz!%0A%0A*My Results:*%0A- *Name:* ${userName}%0A- *Risk Score:* ${score}/100%0A- *Category:* ${profileBlueprint.title}%0A- *Horizon:* ${horizonText}%0A- *Recommended Mix:* ${profileBlueprint.equityShare}% Equity / ${profileBlueprint.debtShare}% Debt / ${profileBlueprint.liquidShare}% Cash%0A%0AI would like a free 1-on-1 portfolio roadmap based on this.`;
     
-    trackCustomEvent('whatsapp_chat_initiated', {
+    trackEvent('whatsapp_chat_initiated', {
       source_page: 'risk_quiz_results',
       risk_category: profileBlueprint.title,
-      score,
     });
 
     window.open(`https://wa.me/919736304663?text=${msg}`, '_blank');
