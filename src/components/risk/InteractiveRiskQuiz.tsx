@@ -392,13 +392,19 @@ export default function InteractiveRiskQuiz() {
           });
 
           // Also record query in queries table with real verified email & phone
-          await addQuery({
-            name: profile.full_name || user.email || 'Verified User',
-            phone: profile.phone_number || 'Google Verified',
-            email: user.email || 'risk-assessment@stockstrail.in',
-            service: `Risk Assessment (${profileBlueprint.title} - ${score}/100)`,
-            message: `Completed 11-question Risk Assessment with Google Login. Score: ${score}/100, Category: ${profileBlueprint.title}, Horizon: ${horizonLabels[answers['q11'] || 'c']}.`,
-          });
+          await addQuery(
+            {
+              name: profile.full_name || user.email || 'Verified User',
+              phone: profile.phone_number || 'Google Verified',
+              email: user.email || 'risk-assessment@stockstrail.in',
+              service: `Risk Assessment (${profileBlueprint.title} - ${score}/100)`,
+              message: `Completed 11-question Risk Assessment with Google Login. Score: ${score}/100, Category: ${profileBlueprint.title}, Horizon: ${horizonLabels[answers['q11'] || 'c']}.`,
+            },
+            {
+              form_name: 'risk_assessment_quiz',
+              lead_type: 'risk_assessment',
+            }
+          );
 
           setHasSavedToDb(true);
         } catch (err) {

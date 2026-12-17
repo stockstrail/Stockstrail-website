@@ -1,17 +1,31 @@
 import { supabase, type NewQueryInput, type QueryRecord } from "../supabase";
-import { getStoredAttribution, trackCustomEvent } from "../tracking/utm";
+import { getStoredAttribution } from "../tracking/utm";
+import {
+  getSafePageLocation,
+  sanitizeAnalyticsString,
+  trackEvent,
+} from "../analytics/ga4";
 
-export const addQuery = async (payload: NewQueryInput) => {
+export interface LeadTrackingMeta {
+  form_name?: string;
+  lead_type?: string;
+}
+
+export const addQuery = async (
+  payload: NewQueryInput,
+  leadMeta?: LeadTrackingMeta
+) => {
   try {
     if (!supabase) {
       return { data: null, error: new Error('Supabase not initialized') };
     }
 
-    // Attach stored attribution metadata
+    // Attach stored attribution metadata for CRM context (never alter GA4 attribution)
     const attr = getStoredAttribution();
-    const attributionTag = attr.utm_source 
-      ? `\n\n[Attribution: Source=${attr.utm_source || 'direct'} | Campaign=${attr.utm_campaign || 'none'} | Landing=${attr.landing_page || '/'}]`
-      : '';
+    const attributionTag =
+      attr.utm_source || attr.utm_campaign || attr.landing_page
+        ? `\n\n[Attribution: Source=${attr.utm_source || 'untagged'} | Medium=${attr.utm_medium || 'none'} | Campaign=${attr.utm_campaign || 'none'} | Landing=${attr.landing_page || '/'}]`
+        : '';
 
     const enrichedPayload = {
       ...payload,
@@ -25,12 +39,12 @@ export const addQuery = async (payload: NewQueryInput) => {
       return { data: null, error };
     }
 
-    // Dispatch conversion event to Google Analytics & Meta
-    trackCustomEvent('generate_lead', {
-      service: payload.service,
-      source: attr.utm_source || 'organic_direct',
-      campaign: attr.utm_campaign || 'none',
-      landing_page: attr.landing_page || '/',
+    // Dispatch single generate_lead event per confirmed submission (zero PII)
+    trackEvent('generate_lead', {
+      form_name: leadMeta?.form_name || 'consultation_form',
+      lead_type: leadMeta?.lead_type || 'consultation',
+      service_interest: sanitizeAnalyticsString(payload.service || 'general'),
+      page_location: getSafePageLocation(),
     });
 
     return { data: null, error: null };

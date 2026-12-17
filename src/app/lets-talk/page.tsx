@@ -6,7 +6,6 @@ import Image from 'next/image';
 import Layout from '@/components/layout/Layout';
 import JsonLd from '@/components/common/JsonLd';
 import { addQuery } from '@/lib/database/queries';
-import { trackCustomEvent } from '@/lib/tracking/utm';
 import { 
   Facebook, 
   Linkedin, 
@@ -96,13 +95,23 @@ export default function LetsTalk() {
 
     setSubmitting(true);
     try {
-      await addQuery({
-        name: form.name.trim(),
-        phone: phoneDigits,
-        email: form.email.trim() || 'not-provided@stockstrail.in',
-        service: form.service || 'General Financial Planning',
-        message: form.message.trim() || 'Requesting free financial consultation with Vikrant.',
-      });
+      const { error: queryError } = await addQuery(
+        {
+          name: form.name.trim(),
+          phone: phoneDigits,
+          email: form.email.trim() || 'not-provided@stockstrail.in',
+          service: form.service || 'General Financial Planning',
+          message: form.message.trim() || 'Requesting free financial consultation with Vikrant.',
+        },
+        {
+          form_name: 'lets_talk_page',
+          lead_type: 'contact_inquiry',
+        }
+      );
+
+      if (queryError) {
+        throw queryError;
+      }
 
       // Prepare WhatsApp link
       const whatsappNumber = '919736304663';
@@ -111,11 +120,6 @@ export default function LetsTalk() {
       
       setSubmittedWhatsAppUrl(whatsappUrl);
       setSuccess(true);
-
-      trackCustomEvent('generate_lead', {
-        service: form.service,
-        form_name: 'lets_talk_page',
-      });
 
       setForm({ name: '', phone: '', email: '', service: 'Mutual Funds SIP', message: '' });
     } catch (err: any) {

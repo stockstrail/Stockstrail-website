@@ -56,15 +56,21 @@ export default function ConsultationHeroSection() {
 
     setSubmitting(true);
     try {
-      const { error } = await addQuery({
-        name: name.trim(),
-        phone: phone.trim(),
-        email: '',
-        service: selectedService,
-        message: note.trim() 
-          ? `[Home Consultation Hero] Goal: ${selectedService}. Note: ${note.trim()}`
-          : `[Home Consultation Hero] Requested free consultation for ${selectedService}`,
-      });
+      const { error } = await addQuery(
+        {
+          name: name.trim(),
+          phone: phone.trim(),
+          email: '',
+          service: selectedService,
+          message: note.trim() 
+            ? `[Home Consultation Hero] Goal: ${selectedService}. Note: ${note.trim()}`
+            : `[Home Consultation Hero] Requested free consultation for ${selectedService}`,
+        },
+        {
+          form_name: 'home_consultation_hero',
+          lead_type: 'consultation',
+        }
+      );
 
       if (error) {
         console.error('Submission error:', error);
