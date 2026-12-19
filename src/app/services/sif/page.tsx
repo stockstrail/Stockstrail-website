@@ -92,44 +92,44 @@ const sifFaqs = [
 const equityStrategies = [
   {
     name: 'Equity Long-Short Fund',
-    badge: 'Broad Equity',
-    desc: 'Invests predominantly in listed equities while deploying up to 25% tactical unhedged short exposure through equity derivatives to manage downside volatility or capture alpha from overvalued stocks.',
+    badge: 'Smart Downside Cushion',
+    desc: 'Invests primarily in strong Indian companies for long-term wealth while keeping up to 25% cautious hedging to soften sharp market downturns.',
   },
   {
     name: 'Equity Ex-Top 100 Long-Short Fund',
-    badge: 'Mid & Small Cap Focus',
-    desc: 'Targets long and short opportunities strictly outside India’s top 100 companies by market capitalization, capturing valuation dispersion across mid-cap and small-cap stocks.',
+    badge: 'Mid & Emerging Growth',
+    desc: 'Focuses on promising mid-cap and emerging companies beyond India’s top 100 giants, backed by built-in risk hedging for smoother growth.',
   },
   {
     name: 'Sector Rotation Long-Short Fund',
-    badge: 'Thematic / Cyclical',
-    desc: 'Dynamically rotates allocations across sectors—going overweight on high-momentum sectors while taking limited short positions in weakening cyclical sectors.',
+    badge: 'Adapts to Market Cycles',
+    desc: 'Flexibly shifts your money toward strong, growing sectors of the economy as trends change, rather than staying stuck in slowing industries.',
   },
 ];
 
 const debtStrategies = [
   {
     name: 'Debt Long-Short Fund',
-    badge: 'Fixed Income + Rates',
-    desc: 'Invests across the duration and yield curve spectrum, utilizing exchange-traded debt derivatives for tactical short positioning on interest rates or specific credit exposures.',
+    badge: 'Steady Income & Rate Safety',
+    desc: 'Invests in reliable fixed-income bonds while actively protecting your returns against sudden interest-rate changes.',
   },
   {
     name: 'Sectoral Debt Long-Short Fund',
-    badge: 'Multi-Sector Credit',
-    desc: 'Allocates to debt securities across at least two distinct sectors with targeted sector-level short derivative strategies to balance yield and interest-rate risk.',
+    badge: 'Diversified Bond Stability',
+    desc: 'Spreads bond investments thoughtfully across sectors to aim for dependable income with disciplined risk control.',
   },
 ];
 
 const hybridStrategies = [
   {
     name: 'Hybrid Long-Short Fund',
-    badge: 'Balanced Multi-Asset',
-    desc: 'Maintains disciplined multi-asset thresholds (at least 25% in equity and at least 25% in debt) combined with tactical short derivative capabilities across both asset classes.',
+    badge: 'Balanced Growth & Safety',
+    desc: 'Combines stocks for growth and bonds for stability (at least 25% in each), using gentle risk cushioning for a calmer investing experience.',
   },
   {
     name: 'Active Asset Allocator Long-Short Fund',
-    badge: 'Dynamic Allocation',
-    desc: 'Flexibly shifts weights between equity, debt, and hedging instruments using quantitative and valuation models alongside up to 25% unhedged short exposure.',
+    badge: 'All-Weather Flexibility',
+    desc: 'Automatically balances your money between stocks and safer bonds as market prices rise or fall, so your portfolio stays steady.',
   },
 ];
 
@@ -199,16 +199,16 @@ export default function SIFPage() {
         <div className="max-w-5xl mx-auto text-center space-y-6">
           <div className="inline-flex items-center gap-2 rounded-full border border-stockstrail-green-light/30 bg-stockstrail-green-light/10 px-4 py-1.5 text-xs font-mono uppercase tracking-wider font-semibold text-stockstrail-green-light">
             <BadgeCheck className="w-4 h-4 shrink-0" />
-            <span>SEBI Chapter VI-C Framework · NISM Series V-D Certified</span>
+            <span>SEBI-Regulated Safety · Certified &amp; Personal Guidance</span>
           </div>
 
           <h1 className="font-product-sans text-3xl sm:text-5xl lg:text-6xl font-bold uppercase tracking-tight leading-tight text-white">
             Specialized Investment <span className="gradient-text">Funds (SIF)</span>
           </h1>
 
-          <p className="text-white/80 max-w-3xl mx-auto leading-relaxed text-base sm:text-lg font-work-sans">
-            Bridging conventional Mutual Funds and PMS/AIF strategies under SEBI&apos;s regulated Mutual Fund umbrella — enabling flexible long-short equity, debt, and hybrid mandates with a{' '}
-            <strong className="text-white">₹10 Lakh PAN-level minimum</strong>.
+          <p className="text-white/85 max-w-3xl mx-auto leading-relaxed text-base sm:text-lg font-work-sans">
+            Smart, flexible wealth strategies backed by SEBI’s strict mutual fund safety rules — built for investors starting with{' '}
+            <strong className="text-white">₹10 Lakhs or more</strong> who want steadier protection and growth, explained simply.
           </p>
 
           {/* Primary Action CTAs */}
@@ -228,33 +228,32 @@ export default function SIFPage() {
               className="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-white/20 bg-white/5 text-white font-semibold text-sm hover:border-stockstrail-green-light hover:text-stockstrail-green-light transition-all"
             >
               <Phone className="w-4 h-4" />
-              <span>Book Free SIF Strategy Call</span>
+              <span>Talk to Vikrant (Free Call)</span>
             </Link>
 
             <Link
               href="/check-risk-profile"
               className="inline-flex items-center gap-2 text-sm text-white/75 hover:text-stockstrail-green-light font-medium py-2 px-3 transition-colors"
             >
-              <span>Check Risk Profile</span>
+              <span>Check Risk Comfort</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 
-          <p className="text-xs text-white/55 font-mono">
-            100% Paperless Digital Onboarding Across India &amp; NRIs · Vikrant Bhardwaj (AMFI ARN-284122 · NISM V-D Certified)
+          <p className="text-xs text-white/60 font-mono">
+            Direct Digital Onboarding · Money Held Safely with Regulated AMCs · Guided by Vikrant Bhardwaj (ARN-284122 · NISM V-D Certified)
           </p>
 
-          {/* AEO Direct-Answer Summary Box */}
+          {/* Plain-English AEO Summary Box */}
           <div className="mt-6 max-w-4xl mx-auto rounded-2xl border border-stockstrail-green-light/25 bg-[#021B18]/85 p-5 sm:p-6 text-left">
             <div className="text-[11px] font-mono uppercase tracking-wider text-stockstrail-green-light font-bold mb-2">
-              SIF at a Glance — Quick Regulatory Summary
+              In Simple Words — Why Investors Choose SIF
             </div>
-            <p className="text-xs sm:text-sm text-white/80 font-work-sans leading-relaxed">
-              A <strong>Specialized Investment Fund (SIF)</strong> is a SEBI-regulated pooled investment category (Circular{' '}
-              <code className="text-stockstrail-green-light">SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/26</code>, effective April 1, 2025) designed for investors allocating at least{' '}
-              <strong>₹10 Lakhs (PAN-level aggregate)</strong>. Unlike traditional mutual funds, SIF strategies can deploy up to{' '}
-              <strong>25% unhedged short derivative exposure</strong> across 7 permitted Equity, Debt, and Hybrid frameworks, and require{' '}
-              <strong>NISM Series V-D</strong> distributor certification.
+            <p className="text-xs sm:text-sm text-white/85 font-work-sans leading-relaxed">
+              Think of a <strong>Specialized Investment Fund (SIF)</strong> as the smart middle ground between regular Mutual Funds and ₹50L+ private PMS accounts. Your money stays inside trusted,{' '}
+              <strong>SEBI-regulated Mutual Fund AMCs</strong>—not in risky unregulated schemes—with an added ability to{' '}
+              <strong>protect against market drops</strong> (up to 25% hedging) starting at{' '}
+              <strong>₹10 Lakhs</strong>. Every step is explained in plain language by NISM Series V-D certified distributor Vikrant Bhardwaj.
             </p>
           </div>
         </div>
@@ -264,34 +263,34 @@ export default function SIFPage() {
       <section className="px-4 sm:px-6 lg:px-8 py-14 bg-white/[0.015] border-b border-white/10">
         <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Minimum Threshold</div>
-            <div className="text-2xl font-product-sans font-bold text-white">₹10 Lakhs</div>
+            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">SEBI-Regulated Trust</div>
+            <div className="text-2xl font-product-sans font-bold text-white">Your Money Safe</div>
             <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Evaluated at the PAN level across an AMC&apos;s SIF strategies. SEBI-accredited investors are exempt.
+              Invested directly with SEBI-approved Mutual Fund houses in your own name — never pooled with third parties.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Derivative Flexibility</div>
-            <div className="text-2xl font-product-sans font-bold text-white">Up to 25% Short</div>
+            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Accessible Entry</div>
+            <div className="text-2xl font-product-sans font-bold text-white">₹10 Lakhs Total</div>
             <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Permitted unhedged short positions through derivatives to hedge downside or capture relative value.
+              Enjoy institutional strategies usually reserved for ₹50L+ PMS accounts, starting at ₹10L total across an AMC.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Permitted Categories</div>
-            <div className="text-2xl font-product-sans font-bold text-white">7 SIF Strategies</div>
+            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Built-In Protection</div>
+            <div className="text-2xl font-product-sans font-bold text-white">Downside Cushion</div>
             <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              3 Equity Long-Short, 2 Debt Long-Short, and 2 Hybrid strategies governed by SEBI circular rules.
+              Up to 25% tactical hedging helps reduce sharp market shocks across 7 Equity, Debt, and Hybrid strategies.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-[#021A18] border border-stockstrail-green-light/30 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Mandatory Qualification</div>
-            <div className="text-2xl font-product-sans font-bold text-white">NISM Series V-D</div>
+            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Personal Support</div>
+            <div className="text-2xl font-product-sans font-bold text-white">NISM V-D Certified</div>
             <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Vikrant Bhardwaj holds valid NISM V-D certification (<Link href="/about" className="text-stockstrail-green-light underline">verify credentials</Link>).
+              Guided personally by Vikrant Bhardwaj (<Link href="/about" className="text-stockstrail-green-light underline">view certificates</Link>) with zero sales pressure.
             </p>
           </div>
         </div>
@@ -302,13 +301,13 @@ export default function SIFPage() {
         <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <div className="text-xs font-mono uppercase tracking-widest text-stockstrail-green-light font-semibold">
-              PERMITTED BY SEBI CIRCULAR (SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/26)
+              SEBI-APPROVED SIF CATEGORIES
             </div>
             <h2 className="text-3xl sm:text-4xl font-product-sans font-bold text-white">
-              Types of Specialized Investment Fund (SIF) Strategies
+              Types of Specialized Investment Funds — Explained Simply
             </h2>
             <p className="text-white/75 text-sm sm:text-base font-work-sans">
-              SEBI allows eligible AMCs to offer seven specialized strategies across Equity, Debt, and Hybrid mandates—each governed by an independent Investment Strategy Information Document (ISID).
+              Whether you want long-term growth, steady fixed-income returns, or a calm balance of both, SEBI offers seven clear SIF fund types to match your family goals.
             </p>
           </div>
 
@@ -445,32 +444,32 @@ export default function SIFPage() {
           <div className="p-7 rounded-3xl bg-white/[0.03] border border-white/10 space-y-5">
             <div className="flex items-center gap-2.5 text-stockstrail-green-light font-product-sans font-bold text-xl">
               <Scale className="w-5 h-5" />
-              <h2>Important SEBI SIF Rules Every Investor Should Know</h2>
+              <h2>Safe Hands: How SEBI Protects Your SIF Investment</h2>
             </div>
 
             <ul className="space-y-3.5 text-sm text-white/80 font-work-sans">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-1" />
                 <span>
-                  <strong className="text-white">PAN-Level Aggregation:</strong> The ₹10 Lakh minimum applies cumulatively across all SIF strategies within the same AMC—not per individual strategy. Regular mutual fund investments do not count toward this ₹10 Lakh requirement.
+                  <strong className="text-white">Easy Combined Minimum (₹10 Lakhs):</strong> Your ₹10 Lakh total is counted together across all SIF plans with the same mutual fund company (not ₹10L per plan). Regular mutual funds remain completely separate.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-1" />
                 <span>
-                  <strong className="text-white">Passive vs. Active Breach Rules:</strong> If market movements push your balance below ₹10 Lakhs, you can remain invested (subsequent redemption must be for the full remaining units). If your own redemption reduces holdings below ₹10 Lakhs, units freeze with a <strong>30-calendar-day</strong> window to replenish above ₹10 Lakhs.
+                  <strong className="text-white">No Forced Top-Ups in Market Dips:</strong> If temporary market falls bring your SIF value below ₹10 Lakhs, you never need to add extra cash. Before any withdrawal, we help review your balance so everything stays smooth and compliant (any partial withdrawal below ₹10L simply requires topping up within 30 days).
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-1" />
                 <span>
-                  <strong className="text-white">Subscription &amp; Redemption Notice:</strong> Depending on the strategy&apos;s ISID, SIFs may operate daily, weekly, monthly, or interval liquidity cycles with defined notice periods to protect long-short positions.
+                  <strong className="text-white">Clear Liquidity Windows:</strong> Each SIF plan clearly states upfront whether withdrawals are daily, weekly, or monthly, so there are never any hidden lock-in surprises.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
                 <ShieldCheck className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-1" />
                 <span>
-                  <strong className="text-white">Accredited Investor Exemption:</strong> SEBI-accredited investors are exempt from the ₹10 Lakh minimum threshold requirement.
+                  <strong className="text-white">Trusted Custody &amp; Direct Ownership:</strong> Your units stay in your own name directly with registered mutual fund houses—with Vikrant Bhardwaj (NISM V-D Certified · ARN-284122) personally guiding you at every step.
                 </span>
               </li>
             </ul>
@@ -480,30 +479,30 @@ export default function SIFPage() {
           <div className="p-7 sm:p-8 rounded-3xl bg-gradient-to-br from-[#022c27] via-[#011c1a] to-[#011412] border border-stockstrail-green-light/40 shadow-2xl space-y-6">
             <div className="space-y-2">
               <div className="inline-block px-3 py-1 rounded-full bg-stockstrail-green-light/15 border border-stockstrail-green-light/30 text-stockstrail-green-light text-xs font-mono font-semibold uppercase">
-                DIGITAL SIF ONBOARDING · PAN-INDIA &amp; NRIS
+                SAFE &amp; SIMPLE DIGITAL ONBOARDING
               </div>
               <h2 className="text-2xl sm:text-3xl font-product-sans font-bold text-white">
-                How to Buy &amp; Invest in SIF Online with Stockstrail
+                Invest with Peace of Mind — Start SIF Online
               </h2>
-              <p className="text-white/75 text-sm font-work-sans leading-relaxed">
-                Complete 100% paperless KYC and start investing digitally from anywhere in India or abroad under AMFI <strong>ARN-284122</strong>, backed by mandatory <strong>NISM Series V-D</strong> qualification.
+              <p className="text-white/80 text-sm font-work-sans leading-relaxed">
+                Your money goes directly to SEBI-regulated mutual fund companies in your own name—never held in any private pool. Complete quick paperless KYC from anywhere in India or abroad with 1-on-1 founder support.
               </p>
             </div>
 
             <div className="space-y-3 text-sm text-white/85 font-work-sans">
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
-                <span>Check suitability and your{' '}
-                  <Link href="/check-risk-profile" className="text-stockstrail-green-light underline">risk profile</Link> for ₹10L+ SIF allocation.
+                <span>Discuss your goals or take a 2-minute{' '}
+                  <Link href="/check-risk-profile" className="text-stockstrail-green-light underline">risk comfort check</Link> so we pick only what fits you.
                 </span>
               </div>
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
-                <span>Launch our <strong>Digital Client Onboarding Portal</strong> below and complete quick PAN &amp; Aadhaar eKYC in minutes.</span>
+                <span>Complete quick, paperless PAN &amp; Aadhaar KYC in minutes using our secure online onboarding link below.</span>
               </div>
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
-                <span>Review the strategy&apos;s ISID (Equity, Debt, or Hybrid Long-Short) and execute your SIF investment online.</span>
+                <span>Invest with clarity, track your portfolio anytime, and get direct reviews whenever markets shift.</span>
               </div>
             </div>
 
