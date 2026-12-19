@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { ArrowRight, Facebook, Linkedin, Instagram, Send, Phone, Mail, MapPin, ShieldCheck } from 'lucide-react';
+import TrackedLink from '@/components/analytics/TrackedLink';
 
 const BackToTopButton = dynamic(() => import('./BackToTopButton'), {
   loading: () => null
@@ -179,9 +180,17 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/services/open-demat" className="hover:text-stockstrail-green-light transition-colors">
+                <TrackedLink
+                  href="/services/open-demat"
+                  eventName="open_demat_click"
+                  eventParams={{
+                    cta_location: 'footer_services',
+                    link_url: '/services/open-demat',
+                  }}
+                  className="hover:text-stockstrail-green-light transition-colors"
+                >
                   Demat &amp; Trading Account
-                </Link>
+                </TrackedLink>
               </li>
               <li>
                 <Link href="/services/loan" className="hover:text-stockstrail-green-light transition-colors">

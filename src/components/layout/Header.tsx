@@ -2,6 +2,7 @@
 
 import { useState, useRef, memo } from 'react';
 import Link from 'next/link';
+import { trackEvent } from '@/lib/analytics/ga4';
 
 type IconProps = { className?: string };
 
@@ -217,6 +218,14 @@ const Header = () => {
                             <Link
                               key={dropdownItem.name}
                               href={dropdownItem.href}
+                              onClick={() => {
+                                if (dropdownItem.href === '/services/open-demat') {
+                                  trackEvent('open_demat_click', {
+                                    cta_location: 'header_dropdown',
+                                    link_url: '/services/open-demat',
+                                  });
+                                }
+                              }}
                               className="block px-4 py-2 text-white hover:text-stockstrail-green-light hover:bg-white/5 transition-all duration-300"
                             >
                               {dropdownItem.name}
@@ -298,7 +307,15 @@ const Header = () => {
                               key={dropdownItem.name}
                               href={dropdownItem.href}
                               className="block py-2 text-white/70 hover:text-stockstrail-green-light"
-                              onClick={() => setIsMobileMenuOpen(false)}
+                              onClick={() => {
+                                if (dropdownItem.href === '/services/open-demat') {
+                                  trackEvent('open_demat_click', {
+                                    cta_location: 'header_mobile_dropdown',
+                                    link_url: '/services/open-demat',
+                                  });
+                                }
+                                setIsMobileMenuOpen(false);
+                              }}
                             >
                               {dropdownItem.name}
                             </Link>

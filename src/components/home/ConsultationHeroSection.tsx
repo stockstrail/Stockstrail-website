@@ -20,6 +20,7 @@ import {
   Compass
 } from 'lucide-react';
 import { addQuery } from '@/lib/database/queries';
+import { trackEvent } from '@/lib/analytics/ga4';
 
 const serviceOptions = [
   { id: 'mutual-funds', label: 'Mutual Funds SIP', icon: TrendingUp, href: '/services/mutual-funds' },
@@ -56,15 +57,21 @@ export default function ConsultationHeroSection() {
 
     setSubmitting(true);
     try {
-      const { error } = await addQuery({
-        name: name.trim(),
-        phone: phone.trim(),
-        email: '',
-        service: selectedService,
-        message: note.trim() 
-          ? `[Home Consultation Hero] Goal: ${selectedService}. Note: ${note.trim()}`
-          : `[Home Consultation Hero] Requested free consultation for ${selectedService}`,
-      });
+      const { error } = await addQuery(
+        {
+          name: name.trim(),
+          phone: phone.trim(),
+          email: '',
+          service: selectedService,
+          message: note.trim() 
+            ? `[Home Consultation Hero] Goal: ${selectedService}. Note: ${note.trim()}`
+            : `[Home Consultation Hero] Requested free consultation for ${selectedService}`,
+        },
+        {
+          form_name: 'home_consultation_hero',
+          lead_type: 'consultation',
+        }
+      );
 
       if (error) {
         console.error('Submission error:', error);
@@ -242,6 +249,12 @@ export default function ConsultationHeroSection() {
                 {/* Service 5: Open Demat Account */}
                 <Link 
                   href="/services/open-demat"
+                  onClick={() =>
+                    trackEvent('open_demat_click', {
+                      cta_location: 'home_consultation_hero',
+                      link_url: '/services/open-demat',
+                    })
+                  }
                   className="group p-4 rounded-2xl bg-[#021716]/80 border border-white/10 hover:border-stockstrail-green-light/50 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(0,255,151,0.12)]"
                 >
                   <div className="flex items-center gap-3">

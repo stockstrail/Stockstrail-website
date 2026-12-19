@@ -6,6 +6,11 @@ import JsonLd from '@/components/common/JsonLd';
 import FloatingWhatsAppButton from "@/components/common/FloatingWhatsAppButton";
 import WebMCPRegistry from "@/components/common/WebMCPRegistry";
 import UtmTracker from "@/components/common/UtmTracker";
+import {
+  GA_MEASUREMENT_ID,
+  PRODUCTION_ANALYTICS_HOSTNAMES,
+  isAnalyticsBuildEnabled,
+} from "@/lib/analytics/ga4";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -291,14 +296,26 @@ export default function RootLayout({
           href="https://www.stockstrail.in/rss.xml"
         />
 
-        {/* Analytics Bootstrap (GA4 + Microsoft Clarity loaded after first interaction or idle for 0ms TBT) */}
+        {/* Analytics Bootstrap (GA4 strictly gated to production hostnames; deferred load for 0ms TBT) */}
         <Script id="analytics-bootstrap" strategy="afterInteractive">
           {`(function(){
             try {
               var clarityId = ${JSON.stringify(clarityId)};
-              var gaId = 'G-NS7B14241Y';
+              var gaId = ${JSON.stringify(GA_MEASUREMENT_ID)};
+              var isProdBuild = ${JSON.stringify(isAnalyticsBuildEnabled)};
+              var allowedHosts = ${JSON.stringify(PRODUCTION_ANALYTICS_HOSTNAMES)};
+              var hostname = (window.location && window.location.hostname || '').toLowerCase();
+              var isGaHostAllowed = isProdBuild && allowedHosts.indexOf(hostname) !== -1;
               var loaded = false;
               var opts = { passive: true };
+
+              if (isGaHostAllowed && window.__stockstrailConsentDenied !== true && !window.__stockstrailGaConfigured) {
+                window.__stockstrailGaConfigured = true;
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function(){ window.dataLayer.push(arguments); };
+                window.gtag('js', new Date());
+                window.gtag('config', gaId, { cookie_domain: 'auto' });
+              }
 
               function removeListeners() {
                 window.removeEventListener('pointerdown', load, opts);
@@ -312,26 +329,25 @@ export default function RootLayout({
                 loaded = true;
                 removeListeners();
 
-                // Load Clarity
-                if (typeof window.clarity !== 'function') {
-                  window.clarity = function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+                // Load Clarity on production hosts only
+                if (isGaHostAllowed && clarityId) {
+                  if (typeof window.clarity !== 'function') {
+                    window.clarity = function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+                  }
+                  var sc = document.createElement('script');
+                  sc.async = true;
+                  sc.src = 'https://www.clarity.ms/tag/' + clarityId;
+                  document.head.appendChild(sc);
                 }
-                var sc = document.createElement('script');
-                sc.async = true;
-                sc.src = 'https://www.clarity.ms/tag/' + clarityId;
-                document.head.appendChild(sc);
 
-                // Load Google Analytics 4
-                var sga = document.createElement('script');
-                sga.async = true;
-                sga.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
-                document.head.appendChild(sga);
-
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){ window.dataLayer.push(arguments); }
-                window.gtag = gtag;
-                gtag('js', new Date());
-                gtag('config', gaId);
+                // Load Google Analytics 4 strictly on production hostnames
+                if (isGaHostAllowed && window.__stockstrailConsentDenied !== true && !document.getElementById('stockstrail-gtag-js')) {
+                  var sga = document.createElement('script');
+                  sga.id = 'stockstrail-gtag-js';
+                  sga.async = true;
+                  sga.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gaId);
+                  document.head.appendChild(sga);
+                }
               }
 
               window.addEventListener('pointerdown', load, opts);
@@ -339,11 +355,11 @@ export default function RootLayout({
               window.addEventListener('scroll', load, opts);
               window.addEventListener('touchstart', load, opts);
 
-              // Fallback idle load after 5 seconds
+              // Fallback idle load after 2.5 seconds
               if ('requestIdleCallback' in window) {
-                requestIdleCallback(function(){ setTimeout(load, 4000); });
+                requestIdleCallback(function(){ setTimeout(load, 2500); });
               } else {
-                setTimeout(load, 5000);
+                setTimeout(load, 2500);
               }
             } catch (_) {}
           })();`}

@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useCallback } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { trackEvent } from "@/lib/analytics/ga4";
 
 interface SearchResult {
   type: "course" | "module";
@@ -20,20 +21,29 @@ export function SearchBar({ size = "lg", autoFocus = false }: { size?: "lg" | "m
   const [loading, setLoading] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const lastTrackedTermRef = useRef<string>("");
   const router = useRouter();
 
   // Fetch results from the API (debounced)
   const fetchResults = useCallback(async (query: string) => {
-    if (!query.trim()) {
+    const trimmed = query.trim();
+    if (!trimmed) {
       setResults([]);
       setLoading(false);
       return;
     }
     setLoading(true);
     try {
-      const res = await fetch(`/api/learning/search?q=${encodeURIComponent(query.trim())}`);
+      const res = await fetch(`/api/learning/search?q=${encodeURIComponent(trimmed)}`);
       const json = await res.json();
       setResults(json.results ?? []);
+
+      if (res.ok && trimmed.length >= 2 && lastTrackedTermRef.current !== trimmed) {
+        lastTrackedTermRef.current = trimmed;
+        trackEvent("view_search_results", {
+          search_term: trimmed,
+        });
+      }
     } catch {
       setResults([]);
     } finally {
@@ -49,7 +59,7 @@ export function SearchBar({ size = "lg", autoFocus = false }: { size?: "lg" | "m
       return;
     }
     setLoading(true);
-    debounceRef.current = setTimeout(() => fetchResults(q), 300);
+    debounceRef.current = setTimeout(() => fetchResults(q), 450);
     return () => {
       if (debounceRef.current) clearTimeout(debounceRef.current);
     };

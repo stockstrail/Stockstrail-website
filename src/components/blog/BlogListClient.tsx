@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { format } from "date-fns";
@@ -9,6 +9,7 @@ import AdSenseSlot from "./AdSenseSlot";
 import BlogNewsletterCard from "./BlogNewsletterCard";
 import SponsorCallout from "./SponsorCallout";
 import PreferredSourceBadge from "./PreferredSourceBadge";
+import { trackEvent } from "@/lib/analytics/ga4";
 
 interface BlogPost {
   id: string;
@@ -48,6 +49,23 @@ function getCategoryForPost(post: BlogPost): string {
 export default function BlogListClient({ posts }: { posts: BlogPost[] }) {
   const [selectedCategory, setSelectedCategory] = useState("ALL");
   const [searchQuery, setSearchQuery] = useState("");
+  const lastTrackedTermRef = useRef("");
+
+  useEffect(() => {
+    const trimmed = searchQuery.trim();
+    if (trimmed.length < 2) return;
+
+    const timer = setTimeout(() => {
+      if (lastTrackedTermRef.current !== trimmed) {
+        lastTrackedTermRef.current = trimmed;
+        trackEvent("view_search_results", {
+          search_term: trimmed,
+        });
+      }
+    }, 700);
+
+    return () => clearTimeout(timer);
+  }, [searchQuery]);
 
   const filteredPosts = useMemo(() => {
     return posts.filter((post) => {

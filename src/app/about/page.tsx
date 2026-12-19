@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Layout from '@/components/layout/Layout';
 import JsonLd from '@/components/common/JsonLd';
+import { trackEvent } from '@/lib/analytics/ga4';
 import {
   Accordion,
   AccordionContent,
@@ -1224,6 +1225,12 @@ export default function AboutPage() {
             {/* 5. Paperless Demat */}
             <Link
               href="/services/open-demat"
+              onClick={() =>
+                trackEvent('open_demat_click', {
+                  cta_location: 'about_page_services',
+                  link_url: '/services/open-demat',
+                })
+              }
               className="p-6 sm:p-7 rounded-3xl bg-white/[0.03] border border-white/10 hover:border-stockstrail-green-light/60 hover:bg-stockstrail-green-light/[0.02] transition-all flex flex-col justify-between group space-y-5"
             >
               <div className="space-y-3">

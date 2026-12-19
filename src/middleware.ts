@@ -19,7 +19,21 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(destinationUrl, { status: 301 });
   }
 
-  // 2. Check if current request is on the learning subdomain
+  // 2. Single-hop uppercase & trailing-slash normalization (preserves utm_* and gclid)
+  if (!pathname.startsWith("/api") && !pathname.startsWith("/auth") && !pathname.startsWith("/_next")) {
+    const lowerPath = pathname.toLowerCase();
+    const normalizedPath =
+      lowerPath.length > 1 && lowerPath.endsWith("/")
+        ? lowerPath.replace(/\/+$/, "") || "/"
+        : lowerPath;
+
+    if (normalizedPath !== pathname) {
+      const normalizedUrl = new URL(normalizedPath + rawUrl.search, request.url);
+      return NextResponse.redirect(normalizedUrl, { status: 301 });
+    }
+  }
+
+  // 3. Check if current request is on the learning subdomain
   const isLearningSubdomain =
     host === "learning.stockstrail.in" ||
     host.startsWith("learning.");
@@ -43,29 +57,7 @@ export function middleware(request: NextRequest) {
     }
   }
 
-  // 3. Uppercase path normalization
-  if (
-    pathname !== pathname.toLowerCase() &&
-    !pathname.startsWith("/api") &&
-    !pathname.startsWith("/auth") &&
-    !pathname.startsWith("/_next")
-  ) {
-    const lowerUrl = new URL(pathname.toLowerCase() + rawUrl.search, request.url);
-    return NextResponse.redirect(lowerUrl, { status: 301 });
-  }
-
-  // 4. Trailing slash normalization
-  if (
-    pathname.length > 1 &&
-    pathname.endsWith("/") &&
-    !pathname.startsWith("/api")
-  ) {
-    const cleanSlashPath = pathname.replace(/\/+$/, "");
-    const cleanUrl = new URL(cleanSlashPath + rawUrl.search, request.url);
-    return NextResponse.redirect(cleanUrl, { status: 301 });
-  }
-
-  // 5. Blog slug redirect mapping
+  // 4. Blog slug redirect mapping (preserves utm_* and gclid)
   if (pathname.startsWith("/blog/")) {
     const slug = pathname.replace(/^\/blog\//, "").replace(/\/+$/, "");
     if (BLOG_SLUG_REDIRECTS[slug]) {

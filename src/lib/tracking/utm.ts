@@ -1,5 +1,7 @@
 'use client';
 
+import { isAnalyticsEnabled } from '@/lib/analytics/ga4';
+
 export interface UtmData {
   utm_source?: string;
   utm_medium?: string;
@@ -14,7 +16,8 @@ export interface UtmData {
 const STORAGE_KEY = 'stockstrail_attribution_v1';
 
 /**
- * Capture UTM parameters and referrer on initial arrival
+ * Capture UTM parameters and referrer on initial arrival without fabricating
+ * synthetic campaign sources for genuine direct/organic visits.
  */
 export function captureInitialUtm(): UtmData | null {
   if (typeof window === 'undefined') return null;
@@ -29,17 +32,33 @@ export function captureInitialUtm(): UtmData | null {
       params.has('fbclid');
 
     const existingDataStr = localStorage.getItem(STORAGE_KEY);
-    let existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
+    const existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
 
     if (hasUtm || !existingData.landing_page) {
+      const detectedSource =
+        params.get('utm_source')?.trim().toLowerCase() ||
+        (params.get('gclid')
+          ? 'google_ads'
+          : params.get('fbclid')
+          ? 'meta_ads'
+          : existingData.utm_source || '');
+
+      const detectedMedium =
+        params.get('utm_medium')?.trim().toLowerCase() ||
+        (params.get('gclid')
+          ? 'cpc'
+          : params.get('fbclid')
+          ? 'paid_social'
+          : existingData.utm_medium || '');
+
       const freshData: UtmData = {
-        utm_source: params.get('utm_source') || (params.get('gclid') ? 'google_ads' : params.get('fbclid') ? 'meta_ads' : existingData.utm_source || 'organic_direct'),
-        utm_medium: params.get('utm_medium') || (params.get('gclid') ? 'cpc' : params.get('fbclid') ? 'paid_social' : existingData.utm_medium || 'direct'),
-        utm_campaign: params.get('utm_campaign') || existingData.utm_campaign || '',
-        utm_term: params.get('utm_term') || existingData.utm_term || '',
-        utm_content: params.get('utm_content') || existingData.utm_content || '',
+        utm_source: detectedSource,
+        utm_medium: detectedMedium,
+        utm_campaign: params.get('utm_campaign')?.trim().toLowerCase() || existingData.utm_campaign || '',
+        utm_term: params.get('utm_term')?.trim() || existingData.utm_term || '',
+        utm_content: params.get('utm_content')?.trim() || existingData.utm_content || '',
         landing_page: existingData.landing_page || window.location.pathname,
-        referrer: existingData.referrer || document.referrer || 'direct',
+        referrer: existingData.referrer || document.referrer || '',
         timestamp: existingData.timestamp || new Date().toISOString(),
       };
 
@@ -54,7 +73,7 @@ export function captureInitialUtm(): UtmData | null {
 }
 
 /**
- * Retrieve stored attribution data to append to any lead submission
+ * Retrieve stored attribution data to append to CRM lead notes
  */
 export function getStoredAttribution(): UtmData {
   if (typeof window === 'undefined') return {};
@@ -67,25 +86,29 @@ export function getStoredAttribution(): UtmData {
 }
 
 /**
- * Custom event tracking helper for GA4 & Meta
+ * Legacy custom event tracking helper (delegates to gated production checks)
  */
-export function trackCustomEvent(eventName: string, params: Record<string, any> = {}) {
+export function trackCustomEvent(eventName: string, params: Record<string, unknown> = {}) {
   if (typeof window === 'undefined') return;
+  if (!isAnalyticsEnabled()) return;
 
   try {
-    // Google Analytics 4
-    if (typeof (window as any).gtag === 'function') {
-      (window as any).gtag('event', eventName, params);
+    const w = window as unknown as {
+      gtag?: (cmd: string, name: string, params?: Record<string, unknown>) => void;
+      clarity?: (cmd: string, name: string) => void;
+      fbq?: (cmd: string, name: string, params?: Record<string, unknown>) => void;
+    };
+
+    if (typeof w.gtag === 'function') {
+      w.gtag('event', eventName, params);
     }
 
-    // Microsoft Clarity
-    if (typeof (window as any).clarity === 'function') {
-      (window as any).clarity('event', eventName);
+    if (typeof w.clarity === 'function') {
+      w.clarity('event', eventName);
     }
 
-    // Meta Pixel if present
-    if (typeof (window as any).fbq === 'function') {
-      (window as any).fbq('trackCustom', eventName, params);
+    if (typeof w.fbq === 'function') {
+      w.fbq('trackCustom', eventName, params);
     }
   } catch {
     // Gracefully handle analytics errors without breaking user experience
