@@ -58,7 +58,7 @@ export default function FounderSpotlightSection() {
                 {/* Advisor Tagline */}
                 <div className="space-y-1 border-b border-white/10 pb-4">
                   <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold tracking-wider">
-                    AMFI ARN-284122 · NISM Certified
+                    AMFI ARN-284122 · NISM V-D (SIF) &amp; V-A Certified
                   </div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug">
                     “Every rupee you save represents years of hard work for your family.”
@@ -74,23 +74,29 @@ export default function FounderSpotlightSection() {
                   </p>
                 </div>
 
-                {/* 3 Real Verification Pillars */}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                {/* Real Verification Pillars */}
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                   <div className="p-3 rounded-2xl bg-black/40 border border-white/10 space-y-0.5">
                     <span className="text-[10px] uppercase font-mono text-stockstrail-green-light block">AMFI Registered</span>
                     <span className="text-xs font-bold text-white block">ARN-284122</span>
                     <span className="text-[10px] text-white/50 block">Active &amp; Verified</span>
                   </div>
 
-                  <div className="p-3 rounded-2xl bg-black/40 border border-white/10 space-y-0.5">
-                    <span className="text-[10px] uppercase font-mono text-emerald-300 block">NISM Series V-A</span>
-                    <span className="text-xs font-bold text-white block">Mutual Funds</span>
-                    <span className="text-[10px] text-white/50 block">National Institute of Securities</span>
+                  <div className="p-3 rounded-2xl bg-black/40 border border-stockstrail-green-light/30 space-y-0.5">
+                    <span className="text-[10px] uppercase font-mono text-stockstrail-green-light block">NISM Series V-D</span>
+                    <span className="text-xs font-bold text-white block">Mutual Funds &amp; SIF</span>
+                    <span className="text-[10px] text-white/50 block">Valid till Dec 2029</span>
                   </div>
 
                   <div className="p-3 rounded-2xl bg-black/40 border border-white/10 space-y-0.5">
-                    <span className="text-[10px] uppercase font-mono text-sky-300 block">NISM Certified</span>
-                    <span className="text-xs font-bold text-white block">NISM Certification</span>
+                    <span className="text-[10px] uppercase font-mono text-emerald-300 block">NISM Series V-A</span>
+                    <span className="text-xs font-bold text-white block">Mutual Funds</span>
+                    <span className="text-[10px] text-white/50 block">Distributor Certified</span>
+                  </div>
+
+                  <div className="p-3 rounded-2xl bg-black/40 border border-white/10 space-y-0.5">
+                    <span className="text-[10px] uppercase font-mono text-sky-300 block">SEBI &amp; NISM</span>
+                    <span className="text-xs font-bold text-white block">Investor Exam</span>
                     <span className="text-[10px] text-white/50 block">Investor Protection</span>
                   </div>
                 </div>
@@ -153,10 +159,34 @@ export default function FounderSpotlightSection() {
                   <span className="text-[10px] text-white/50">Click to expand</span>
                 </div>
 
-                {/* 2 Certificate Thumbnails */}
-                <div className="grid grid-cols-2 gap-3">
+                {/* 3 Certificate Thumbnails */}
+                <div className="grid grid-cols-3 gap-2.5">
                   
-                  {/* NISM Certificate */}
+                  {/* NISM Series V-D Certificate */}
+                  <div 
+                    onClick={() => setPreviewCert('/about_us/nism_vd.webp')}
+                    className="group relative rounded-2xl overflow-hidden border border-stockstrail-green-light/30 bg-black/40 p-2 cursor-pointer hover:border-stockstrail-green-light transition-all"
+                  >
+                    <div className="relative h-24 sm:h-28 w-full rounded-xl overflow-hidden bg-black/60">
+                      <Image
+                        src="/about_us/nism_vd.webp"
+                        alt="NISM Series V-D SIF & Mutual Fund Distributors Certification"
+                        fill
+                        sizes="(max-width: 768px) 33vw, 150px"
+                        className="object-cover group-hover:scale-105 transition-transform duration-300 opacity-85 group-hover:opacity-100"
+                      />
+                      <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors flex items-center justify-center">
+                        <span className="p-1.5 rounded-full bg-black/70 text-white group-hover:scale-110 transition-transform">
+                          <Eye className="w-3.5 h-3.5" />
+                        </span>
+                      </div>
+                    </div>
+                    <span className="block text-[11px] font-semibold text-stockstrail-green-light pt-2 text-center truncate">
+                      NISM Series V-D
+                    </span>
+                  </div>
+
+                  {/* NISM V-A Certificate */}
                   <div 
                     onClick={() => setPreviewCert('/about_us/fund_distributor.webp')}
                     className="group relative rounded-2xl overflow-hidden border border-white/15 bg-black/40 p-2 cursor-pointer hover:border-stockstrail-green-light transition-all"
@@ -166,7 +196,7 @@ export default function FounderSpotlightSection() {
                         src="/about_us/fund_distributor.webp"
                         alt="NISM Series V-A Certification"
                         fill
-                        sizes="(max-width: 768px) 50vw, 200px"
+                        sizes="(max-width: 768px) 33vw, 150px"
                         className="object-cover group-hover:scale-105 transition-transform duration-300 opacity-80 group-hover:opacity-100"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors flex items-center justify-center">
@@ -190,7 +220,7 @@ export default function FounderSpotlightSection() {
                         src="/about_us/sebi.webp"
                         alt="SEBI Investor Certification"
                         fill
-                        sizes="(max-width: 768px) 50vw, 200px"
+                        sizes="(max-width: 768px) 33vw, 150px"
                         className="object-cover group-hover:scale-105 transition-transform duration-300 opacity-80 group-hover:opacity-100"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-colors flex items-center justify-center">

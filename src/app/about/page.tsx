@@ -61,7 +61,12 @@ export default function AboutPage() {
     {
       question: 'Who founded Stockstrail and what are his qualifications?',
       answer:
-        'Stockstrail was founded by Vikrant Bhardwaj. He is an AMFI-Registered Mutual Fund Distributor (ARN-284122), holds the NISM Series V-A Mutual Fund Distributors Certification from the National Institute of Securities Markets, and has cleared the SEBI – Investor Certification Examination. He personally conducts client consultations and guides investment portfolios.',
+        'Stockstrail was founded by Vikrant Bhardwaj. He is an AMFI-Registered Mutual Fund Distributor (ARN-284122), holds both the NISM Series V-A Mutual Fund Distributors Certification and the NISM Series V-D: Mutual Fund – Specialized Investment Fund (SIF) Distributors Certification from the National Institute of Securities Markets, and has cleared the SEBI – Investor Certification Examination. He personally conducts client consultations and guides investment portfolios.',
+    },
+    {
+      question: 'What is a Specialized Investment Fund (SIF) and why does NISM Series V-D matter?',
+      answer:
+        'Introduced by SEBI under the regulated mutual fund umbrella, a Specialized Investment Fund (SIF) bridges traditional mutual funds and Portfolio Management Services (PMS) by offering flexible equity, debt, and hybrid/long-short strategies. SIF investments carry a minimum aggregate threshold of ₹10 Lakhs per investor (evaluated at the PAN level across an AMC’s SIF strategies; SEBI-accredited investors are exempt), and only distributors who hold an active AMFI ARN alongside the mandatory NISM Series V-D certification are qualified to distribute both regular Mutual Funds and SIF products.',
     },
     {
       question: 'Do you work with NRIs and clients outside North India?',
@@ -172,6 +177,17 @@ export default function AboutPage() {
               recognizedBy: {
                 '@type': 'Organization',
                 name: 'Association of Mutual Funds in India (AMFI)',
+              },
+            },
+            {
+              '@type': 'EducationalOccupationalCredential',
+              name: 'NISM-Series-V-D: Mutual Fund- Specialized Investment Fund Distributors Certification Examination',
+              credentialCategory: 'Mutual Fund & Specialized Investment Fund Distributor',
+              validFrom: '2026-12-15',
+              validUntil: '2029-12-14',
+              recognizedBy: {
+                '@type': 'Organization',
+                name: 'National Institute of Securities Markets (NISM)',
               },
             },
             {
@@ -598,7 +614,7 @@ export default function AboutPage() {
               Meet Vikrant Bhardwaj — Founder & Lead Financial Advisor
             </h2>
             <p className="text-white/70 text-base font-work-sans">
-              AMFI-Registered Mutual Fund Distributor (ARN-284122) & Certified Financial Investment Professional
+              AMFI-Registered Mutual Fund Distributor (ARN-284122) · NISM Series V-D (SIF) &amp; V-A Certified
             </p>
           </div>
 
@@ -662,10 +678,14 @@ export default function AboutPage() {
                 <div className="text-xs font-mono text-stockstrail-green-light uppercase tracking-wider font-semibold">
                   Official Regulatory Credentials
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-white/80 font-work-sans">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs text-white/80 font-work-sans">
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0" />
                     <span><strong>AMFI Registered:</strong> ARN-284122</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0" />
+                    <span><strong>NISM Series V-D:</strong> SIF &amp; Mutual Funds</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0" />
@@ -673,7 +693,7 @@ export default function AboutPage() {
                   </div>
                   <div className="flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-stockstrail-green-light shrink-0" />
-                    <span><strong>NISM Certified:</strong> Investor Certification</span>
+                    <span><strong>SEBI &amp; NISM:</strong> Investor Certification</span>
                   </div>
                 </div>
               </div>
@@ -714,9 +734,45 @@ export default function AboutPage() {
                 </span>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                {/* Certificate 1: NISM Series V-D (SIF & Mutual Funds) */}
+                <div
+                  onClick={() => setActiveCertificate('/about_us/nism_vd.jpg')}
+                  className="p-5 rounded-2xl bg-white/[0.04] border border-stockstrail-green-light/30 hover:border-stockstrail-green-light/70 transition-all cursor-pointer group space-y-4 shadow-lg"
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => e.key === 'Enter' && setActiveCertificate('/about_us/nism_vd.jpg')}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div>
+                      <h4 className="text-white font-product-sans font-bold text-base group-hover:text-stockstrail-green-light transition-colors">
+                        NISM Series V-D: Mutual Fund &amp; SIF Distributors
+                      </h4>
+                      <div className="text-white/50 text-xs font-work-sans">
+                        National Institute of Securities Markets (NISM)
+                      </div>
+                    </div>
+                    <span className="text-xs text-stockstrail-green-light font-mono font-bold flex items-center gap-1 shrink-0">
+                      View <ArrowUpRight className="w-4 h-4" />
+                    </span>
+                  </div>
+
+                  <div className="relative w-full aspect-[16/10] rounded-xl overflow-hidden bg-black/60 border border-white/10 group-hover:border-stockstrail-green-light/30 transition-colors">
+                    <Image
+                      src="/about_us/nism_vd.jpg"
+                      alt="NISM Series V-D Mutual Fund Specialized Investment Fund Distributors Certification for Vikrant Bhardwaj"
+                      fill
+                      className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+
+                  <div className="text-[11px] text-white/60 font-mono">
+                    Reg No: NISM-202300189380 · Valid Dec 2026 – Dec 2029
+                  </div>
+                </div>
                 
-                {/* Certificate 1: NISM Series V-A */}
+                {/* Certificate 2: NISM Series V-A */}
                 <div
                   onClick={() => setActiveCertificate('/about_us/fund_distributor.jpg')}
                   className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-stockstrail-green-light/60 transition-all cursor-pointer group space-y-4 shadow-lg"
@@ -724,7 +780,7 @@ export default function AboutPage() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && setActiveCertificate('/about_us/fund_distributor.jpg')}
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <div>
                       <h4 className="text-white font-product-sans font-bold text-base group-hover:text-stockstrail-green-light transition-colors">
                         NISM Series V-A: Mutual Fund Distributors
@@ -733,7 +789,7 @@ export default function AboutPage() {
                         National Institute of Securities Markets (NISM)
                       </div>
                     </div>
-                    <span className="text-xs text-stockstrail-green-light font-mono font-bold flex items-center gap-1">
+                    <span className="text-xs text-stockstrail-green-light font-mono font-bold flex items-center gap-1 shrink-0">
                       View <ArrowUpRight className="w-4 h-4" />
                     </span>
                   </div>
@@ -752,7 +808,7 @@ export default function AboutPage() {
                   </div>
                 </div>
 
-                {/* Certificate 2: SEBI Investor Exam */}
+                {/* Certificate 3: SEBI Investor Exam */}
                 <div
                   onClick={() => setActiveCertificate('/about_us/sebi.jpg')}
                   className="p-5 rounded-2xl bg-white/[0.04] border border-white/10 hover:border-stockstrail-green-light/60 transition-all cursor-pointer group space-y-4 shadow-lg"
@@ -760,7 +816,7 @@ export default function AboutPage() {
                   tabIndex={0}
                   onKeyDown={(e) => e.key === 'Enter' && setActiveCertificate('/about_us/sebi.jpg')}
                 >
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-2">
                     <div>
                       <h4 className="text-white font-product-sans font-bold text-base group-hover:text-stockstrail-green-light transition-colors">
                         SEBI – Investor Certification Examination
@@ -769,7 +825,7 @@ export default function AboutPage() {
                         Securities and Exchange Board of India & NISM
                       </div>
                     </div>
-                    <span className="text-xs text-stockstrail-green-light font-mono font-bold flex items-center gap-1">
+                    <span className="text-xs text-stockstrail-green-light font-mono font-bold flex items-center gap-1 shrink-0">
                       View <ArrowUpRight className="w-4 h-4" />
                     </span>
                   </div>
@@ -788,6 +844,64 @@ export default function AboutPage() {
                   </div>
                 </div>
 
+              </div>
+
+              {/* Understanding SIF (Specialized Investment Funds) & NISM Series V-D */}
+              <div className="mt-6 rounded-2xl bg-gradient-to-br from-[#022723] via-[#011c1a] to-[#011413] border border-stockstrail-green-light/25 p-6 sm:p-8 space-y-5 text-left">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-4">
+                  <div className="space-y-1">
+                    <div className="text-[11px] font-mono text-stockstrail-green-light uppercase tracking-wider font-semibold">
+                      NEW ASSET CATEGORY · SEBI MUTUAL FUND FRAMEWORK
+                    </div>
+                    <h3 className="text-lg sm:text-xl font-product-sans font-bold text-white">
+                      What is a Specialized Investment Fund (SIF)?
+                    </h3>
+                  </div>
+                  <span className="text-[11px] font-mono text-emerald-300 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full w-fit shrink-0">
+                    Requires NISM Series V-D
+                  </span>
+                </div>
+
+                <p className="text-white/80 text-sm sm:text-[15px] font-work-sans leading-relaxed">
+                  Introduced by SEBI under the regulated Mutual Fund framework, <strong className="text-white">Specialized Investment Funds (SIFs)</strong> bridge the gap between traditional mutual funds and Portfolio Management Services (PMS). They enable registered AMCs to offer more flexible, differentiated equity, debt, and hybrid strategies (including long-short and tactical strategies) with institutional mutual fund governance.
+                </p>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm font-work-sans">
+                  <div className="p-4 rounded-xl bg-black/35 border border-white/10 space-y-1.5">
+                    <div className="text-stockstrail-green-light font-mono text-xs font-bold uppercase">
+                      ₹10 Lakh PAN Threshold
+                    </div>
+                    <p className="text-white/75 leading-relaxed text-xs">
+                      Minimum aggregate investment of <strong>₹10 Lakhs</strong> evaluated at the PAN level across an AMC&apos;s SIF strategies (standard mutual funds do not count toward this limit; SEBI-accredited investors are exempt).
+                    </p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-black/35 border border-white/10 space-y-1.5">
+                    <div className="text-stockstrail-green-light font-mono text-xs font-bold uppercase">
+                      Flexible Mandate
+                    </div>
+                    <p className="text-white/75 leading-relaxed text-xs">
+                      Designed for experienced and higher-corpus investors seeking specialized risk-managed strategies beyond conventional open-ended schemes, subject to each strategy&apos;s market risk and lock-in/notice rules.
+                    </p>
+                  </div>
+
+                  <div className="p-4 rounded-xl bg-black/35 border border-white/10 space-y-1.5">
+                    <div className="text-stockstrail-green-light font-mono text-xs font-bold uppercase">
+                      Verified Qualification
+                    </div>
+                    <p className="text-white/75 leading-relaxed text-xs">
+                      Vikrant Bhardwaj holds the mandatory <strong className="text-white">NISM Series V-D</strong> certification (valid Dec 2026 – Dec 2029) alongside AMFI <strong className="text-white">ARN-284122</strong> for Mutual Funds &amp; SIFs.
+                    </p>
+                  </div>
+                </div>
+
+                <p className="text-[11px] text-white/55 font-work-sans pt-1">
+                  <em>Regulatory Note:</em> Specialized Investment Fund (SIF) strategies and Mutual Fund investments are subject to market risks. If an investor-initiated redemption reduces SIF holdings below ₹10 Lakhs, SEBI compliance timelines apply (active breaches must be restored within 30 calendar days). Allocation is always aligned with your{' '}
+                  <Link href="/check-risk-profile" className="text-stockstrail-green-light underline hover:text-white">
+                    risk profile
+                  </Link>{' '}
+                  first.
+                </p>
               </div>
             </div>
 
@@ -1411,7 +1525,7 @@ export default function AboutPage() {
                 100% Registered with AMFI (ARN-284122) & Certified
               </h3>
               <p className="text-white/70 text-sm font-work-sans leading-relaxed">
-                Fully registered with the Association of Mutual Funds in India (ARN-284122) and NISM Series V-A certified.
+                Fully registered with the Association of Mutual Funds in India (ARN-284122), and certified under NISM Series V-D (Mutual Fund &amp; Specialized Investment Funds) and NISM Series V-A.
               </p>
             </div>
 

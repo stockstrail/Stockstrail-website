@@ -13,7 +13,11 @@ const faqs = [
   },
   {
     question: 'Who founded Stockstrail and what are their qualifications?',
-    answer: 'Stockstrail was founded by Vikrant Bhardwaj, an AMFI-Registered Mutual Fund Distributor who holds the NISM Series V-A: Mutual Fund Distributors Certification. He founded Stockstrail to make financial planning simple, honest, and accessible for everyday Indians — especially first-time investors, young professionals, and families.',
+    answer: 'Stockstrail was founded by Vikrant Bhardwaj, an AMFI-Registered Mutual Fund Distributor who holds the NISM Series V-A: Mutual Fund Distributors Certification and the NISM Series V-D: Mutual Fund – Specialized Investment Fund (SIF) Distributors Certification. He founded Stockstrail to make financial planning simple, honest, and accessible for everyday Indians — especially first-time investors, young professionals, and families.',
+  },
+  {
+    question: 'What is a Specialized Investment Fund (SIF)?',
+    answer: 'Introduced by SEBI under the mutual fund framework, a Specialized Investment Fund (SIF) bridges conventional Mutual Funds and PMS/AIFs by allowing AMCs to offer flexible equity, debt, and hybrid/long-short strategies. SIF investments carry a minimum aggregate investment of ₹10 Lakhs per PAN across an AMC’s SIF strategies (SEBI-accredited investors are exempt), and distributing SIFs requires the mandatory NISM Series V-D certification alongside an active AMFI ARN.',
   },
   {
     question: 'What is Stockstrail\'s mission?',
@@ -29,7 +33,7 @@ const faqs = [
   },
   {
     question: 'Who is Vikrant Bhardwaj of Stockstrail?',
-    answer: 'Vikrant Bhardwaj is the founder of Stockstrail and an AMFI-Registered Mutual Fund Distributor. He also holds the NISM Series V-A certification for Mutual Fund Distributors. Through Stockstrail, he helps people understand and manage their finances in a simple and practical way, with a focus on Mutual Funds, Insurance, Fixed Deposits, Loans, Demat Accounts, and Risk Assessment. He is based in Himachal Pradesh and works with clients across India.',
+    answer: 'Vikrant Bhardwaj is the founder of Stockstrail and an AMFI-Registered Mutual Fund Distributor (ARN-284122). He holds both the NISM Series V-A and NISM Series V-D (Mutual Fund – Specialized Investment Fund Distributors) certifications. Through Stockstrail, he helps people understand and manage their finances in a simple and practical way, with a focus on Mutual Funds, Insurance, Fixed Deposits, Loans, Demat Accounts, and Risk Assessment. He is based in Himachal Pradesh and works with clients across India.',
   },
   {
     question: 'What financial services does Stockstrail offer?',
