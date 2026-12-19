@@ -918,7 +918,7 @@ export default function AboutPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-white/20 bg-white/5 text-white text-xs font-semibold hover:border-stockstrail-green-light hover:text-stockstrail-green-light transition-all"
                   >
-                    <span>Invest via AssetPlus</span>
+                    <span>Start Investing Online</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 </div>

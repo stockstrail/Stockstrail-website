@@ -77,10 +77,10 @@ const HomeGEOSection = () => {
         <div className="text-center mb-12 animate-slide-in-from-top">
           <h2 className="font-product-sans text-3xl sm:text-4xl lg:text-5xl font-normal uppercase mb-4">
             <span className="text-white">Financial Planning & Investment Guidance </span>
-            <span className="gradient-text">Across North India</span>
+            <span className="gradient-text">Across All India</span>
           </h2>
           <p className="text-white/70 text-lg max-w-3xl mx-auto">
-            Stockstrail proudly serves clients across all major states and cities of North India — bringing certified, honest, and personalised financial advisory to every region.
+            Headquartered in Himachal Pradesh and serving clients digitally across India and global NRIs — bringing AMFI-registered, honest, and personalised guidance to every region.
           </p>
         </div>
 

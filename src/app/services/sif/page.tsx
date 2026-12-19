@@ -26,11 +26,11 @@ const ASSETPLUS_SIF_URL =
 export const metadata: Metadata = {
   title: 'Specialized Investment Fund (SIF) in India | NISM V-D Certified | Stockstrail',
   description:
-    'Explore SEBI-regulated Specialized Investment Funds (SIF) with Stockstrail (AMFI ARN-284122 & NISM Series V-D Certified). Learn the 7 SIF strategy types, ₹10L PAN threshold, and invest online via AssetPlus.',
+    'Explore SEBI-regulated Specialized Investment Funds (SIF) across India with Stockstrail (AMFI ARN-284122 & NISM Series V-D Certified). Learn the 7 SIF strategy types, ₹10L PAN threshold, and invest online.',
   openGraph: {
     title: 'Specialized Investment Fund (SIF) in India | NISM V-D Certified | Stockstrail',
     description:
-      'Explore SEBI-regulated Specialized Investment Funds (SIF) with Stockstrail. Compare Equity, Debt, and Hybrid Long-Short strategies and invest online via AssetPlus.',
+      'Explore SEBI-regulated Specialized Investment Funds (SIF) across India with Stockstrail. Compare Equity, Debt, and Hybrid Long-Short strategies and invest online.',
     url: 'https://www.stockstrail.in/services/sif',
     siteName: 'Stockstrail',
     locale: 'en_IN',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Specialized Investment Fund (SIF) in India | Stockstrail',
     description:
-      'SEBI-regulated Specialized Investment Funds (SIF) with NISM Series V-D certified guidance and direct digital onboarding via AssetPlus.',
+      'SEBI-regulated Specialized Investment Funds (SIF) across India with NISM Series V-D certified guidance and digital eKYC onboarding.',
     images: ['/og-stockstrail.png'],
   },
   alternates: {
@@ -83,9 +83,9 @@ const sifFaqs = [
       'To distribute both conventional Mutual Funds and Specialized Investment Funds (SIFs), a distributor must hold an active AMFI ARN alongside clearing the mandatory NISM-Series-V-D: Mutual Fund – Specialized Investment Fund Distributors Certification Examination. Founder Vikrant Bhardwaj (ARN-284122) holds NISM Series V-D (Registration No: NISM-202300189380, valid through Dec 2029).',
   },
   {
-    question: 'How can I invest in an SIF through Stockstrail?',
+    question: 'How can I invest in an SIF from anywhere in India or abroad (NRI)?',
     answer:
-      'You can start by booking a free consultation to evaluate risk and ₹10 Lakh PAN-level suitability, or complete your 100% digital eKYC and SIF onboarding directly through our partner platform AssetPlus using our official onboarding link.',
+      'Investors across India and eligible NRIs can review suitability and ₹10 Lakh PAN-level alignment with Vikrant Bhardwaj (NISM Series V-D Certified, AMFI ARN-284122) via a free consultation, or complete 100% paperless PAN/Aadhaar eKYC onboarding directly online.',
   },
 ];
 
@@ -142,8 +142,14 @@ const pageJsonLd = {
       url: 'https://www.stockstrail.in/services/sif',
       name: 'Specialized Investment Fund (SIF) in India | NISM V-D Certified | Stockstrail',
       description:
-        'Explore SEBI-regulated Specialized Investment Funds (SIF) with Stockstrail (AMFI ARN-284122 & NISM Series V-D Certified). Compare the 7 SIF strategy types and onboard online via AssetPlus.',
+        'Explore SEBI-regulated Specialized Investment Funds (SIF) across India with Stockstrail (AMFI ARN-284122 & NISM Series V-D Certified). Compare the 7 SIF strategy types and onboard online.',
       inLanguage: 'en-IN',
+      about: {
+        '@type': 'DefinedTerm',
+        name: 'Specialized Investment Fund (SIF)',
+        description:
+          'A SEBI-regulated investment category under Chapter VI-C of the Mutual Funds Regulations (effective April 1, 2025) bridging mutual funds and PMS/AIFs with a ₹10 Lakh PAN-level minimum and up to 25% unhedged derivative short exposure.',
+      },
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -158,7 +164,7 @@ const pageJsonLd = {
       '@id': 'https://www.stockstrail.in/services/sif#service',
       name: 'Stockstrail Specialized Investment Fund (SIF) Distribution & Guidance',
       description:
-        'NISM Series V-D certified and AMFI-registered (ARN-284122) guidance and digital onboarding for SEBI Specialized Investment Funds (SIF).',
+        'NISM Series V-D certified and AMFI-registered (ARN-284122) guidance and paperless digital onboarding for SEBI Specialized Investment Funds (SIF) across all Indian states and NRIs.',
       url: 'https://www.stockstrail.in/services/sif',
       provider: {
         '@type': 'FinancialService',
@@ -166,7 +172,15 @@ const pageJsonLd = {
         name: 'Stockstrail',
         url: 'https://www.stockstrail.in',
       },
-      areaServed: 'IN',
+      areaServed: {
+        '@type': 'Country',
+        name: 'India',
+      },
+      availableChannel: {
+        '@type': 'ServiceChannel',
+        serviceUrl: ASSETPLUS_SIF_URL,
+        availableLanguage: ['English', 'Hindi'],
+      },
     },
   ],
 };
@@ -197,7 +211,7 @@ export default function SIFPage() {
             <strong className="text-white">₹10 Lakh PAN-level minimum</strong>.
           </p>
 
-          {/* Primary Action CTAs (Buy via AssetPlus + Consultation + Risk Check) */}
+          {/* Primary Action CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
               href={ASSETPLUS_SIF_URL}
@@ -205,7 +219,7 @@ export default function SIFPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-stockstrail-green-light text-[#002622] font-bold text-sm hover:bg-white hover:scale-105 transition-all shadow-[0_0_25px_rgba(0,255,151,0.35)]"
             >
-              <span>Buy / Start SIF via AssetPlus</span>
+              <span>Buy / Start SIF Online</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
 
@@ -227,8 +241,22 @@ export default function SIFPage() {
           </div>
 
           <p className="text-xs text-white/55 font-mono">
-            Direct Digital Onboarding via AssetPlus · Guided by Vikrant Bhardwaj (AMFI ARN-284122 · NISM V-D Certified)
+            100% Paperless Digital Onboarding Across India &amp; NRIs · Vikrant Bhardwaj (AMFI ARN-284122 · NISM V-D Certified)
           </p>
+
+          {/* AEO Direct-Answer Summary Box */}
+          <div className="mt-6 max-w-4xl mx-auto rounded-2xl border border-stockstrail-green-light/25 bg-[#021B18]/85 p-5 sm:p-6 text-left">
+            <div className="text-[11px] font-mono uppercase tracking-wider text-stockstrail-green-light font-bold mb-2">
+              SIF at a Glance — Quick Regulatory Summary
+            </div>
+            <p className="text-xs sm:text-sm text-white/80 font-work-sans leading-relaxed">
+              A <strong>Specialized Investment Fund (SIF)</strong> is a SEBI-regulated pooled investment category (Circular{' '}
+              <code className="text-stockstrail-green-light">SEBI/HO/IMD/IMD-PoD-1/P/CIR/2025/26</code>, effective April 1, 2025) designed for investors allocating at least{' '}
+              <strong>₹10 Lakhs (PAN-level aggregate)</strong>. Unlike traditional mutual funds, SIF strategies can deploy up to{' '}
+              <strong>25% unhedged short derivative exposure</strong> across 7 permitted Equity, Debt, and Hybrid frameworks, and require{' '}
+              <strong>NISM Series V-D</strong> distributor certification.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -448,17 +476,17 @@ export default function SIFPage() {
             </ul>
           </div>
 
-          {/* HOW TO BUY SIF VIA ASSETPLUS */}
+          {/* HOW TO BUY SIF ONLINE */}
           <div className="p-7 sm:p-8 rounded-3xl bg-gradient-to-br from-[#022c27] via-[#011c1a] to-[#011412] border border-stockstrail-green-light/40 shadow-2xl space-y-6">
             <div className="space-y-2">
               <div className="inline-block px-3 py-1 rounded-full bg-stockstrail-green-light/15 border border-stockstrail-green-light/30 text-stockstrail-green-light text-xs font-mono font-semibold uppercase">
-                INVEST ONLINE VIA ASSETPLUS
+                DIGITAL SIF ONBOARDING · PAN-INDIA &amp; NRIS
               </div>
               <h2 className="text-2xl sm:text-3xl font-product-sans font-bold text-white">
-                How to Buy &amp; Invest in SIF with Stockstrail
+                How to Buy &amp; Invest in SIF Online with Stockstrail
               </h2>
               <p className="text-white/75 text-sm font-work-sans leading-relaxed">
-                Complete paperless KYC and invest digitally through our partner platform <strong>AssetPlus</strong> under AMFI ARN-284122, backed by NISM Series V-D guidance.
+                Complete 100% paperless KYC and start investing digitally from anywhere in India or abroad under AMFI <strong>ARN-284122</strong>, backed by mandatory <strong>NISM Series V-D</strong> qualification.
               </p>
             </div>
 
@@ -471,11 +499,11 @@ export default function SIFPage() {
               </div>
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
-                <span>Open the official <strong>AssetPlus Digital Onboarding</strong> portal below and complete PAN/Aadhaar eKYC.</span>
+                <span>Launch our <strong>Digital Client Onboarding Portal</strong> below and complete quick PAN &amp; Aadhaar eKYC in minutes.</span>
               </div>
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
-                <span>Review the strategy&apos;s ISID (Equity, Debt, or Hybrid Long-Short) and complete your investment online.</span>
+                <span>Review the strategy&apos;s ISID (Equity, Debt, or Hybrid Long-Short) and execute your SIF investment online.</span>
               </div>
             </div>
 
@@ -486,7 +514,7 @@ export default function SIFPage() {
                 rel="noopener noreferrer"
                 className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-stockstrail-green-light text-[#002622] font-bold text-sm hover:bg-white hover:scale-[1.02] transition-all shadow-[0_0_25px_rgba(0,255,151,0.35)]"
               >
-                <span>Buy SIF Now on AssetPlus</span>
+                <span>Buy SIF Online Now</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
 

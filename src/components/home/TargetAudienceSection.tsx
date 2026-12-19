@@ -35,7 +35,7 @@ const TargetAudienceSection = () => {
         <div className="text-center mb-16 animate-slide-in-from-top">
           <h2 className="font-product-sans text-3xl sm:text-4xl lg:text-5xl font-normal uppercase mb-4">
             <span className="text-white">Who We Serve </span>
-            <span className="gradient-text">Across North India</span>
+            <span className="gradient-text">Across India &amp; NRIs</span>
           </h2>
           <p className="text-white/70 text-lg max-w-2xl mx-auto">
             Our clients span a wide range of life stages and professions. Stockstrail is the right partner for you.

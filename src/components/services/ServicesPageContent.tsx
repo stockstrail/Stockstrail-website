@@ -44,7 +44,7 @@ const services: ServiceData[] = [
       'Permitted up to 25% unhedged short derivative exposure for risk management',
       'Minimum ₹10 Lakh PAN-level threshold (SEBI-accredited investors exempt)',
       'Distributed under NISM Series V-D certification & AMFI ARN-284122',
-      'Paperless digital onboarding directly via AssetPlus',
+      '100% paperless digital eKYC and online onboarding across India',
     ],
     cta: 'EXPLORE & BUY SIF',
     ctaLink: '/services/sif',
