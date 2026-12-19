@@ -20,6 +20,7 @@ const STATIC_MAIN_ROUTES: StaticRouteDef[] = [
   { path: '/about', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-11-20T00:00:00.000Z' },
   { path: '/services', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-11-25T00:00:00.000Z' },
   { path: '/services/mutual-funds', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-11-20T00:00:00.000Z' },
+  { path: '/services/sif', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-12-19T00:00:00.000Z' },
   { path: '/services/insurance', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-11-20T00:00:00.000Z' },
   { path: '/services/fixed-deposit', changeFrequency: 'weekly', priority: 0.9, lastModified: '2026-11-20T00:00:00.000Z' },
   { path: '/services/loan', changeFrequency: 'weekly', priority: 0.8, lastModified: '2026-11-20T00:00:00.000Z' },

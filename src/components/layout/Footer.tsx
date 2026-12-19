@@ -170,6 +170,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/services/sif" className="hover:text-stockstrail-green-light transition-colors">
+                  Specialized Investment Funds (SIF)
+                </Link>
+              </li>
+              <li>
                 <Link href="/services/insurance" className="hover:text-stockstrail-green-light transition-colors">
                   Term &amp; Health Insurance
                 </Link>

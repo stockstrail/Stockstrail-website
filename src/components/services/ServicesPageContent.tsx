@@ -33,6 +33,25 @@ const services: ServiceData[] = [
     imageAlt: 'Mutual Funds',
   },
   {
+    id: 'sif',
+    navLabel: 'SIF',
+    eyebrow: 'SEBI Regulated · NISM V-D',
+    title: 'Flexible Strategies Beyond Standard Funds | SIF',
+    description:
+      'Specialized Investment Funds (SIFs) bridge traditional mutual funds and PMS/AIFs under SEBI Chapter VI-C rules, enabling flexible Equity, Debt, and Hybrid Long-Short strategies with a ₹10 Lakh PAN-level threshold.',
+    benefits: [
+      '7 SEBI-permitted strategies across Equity, Debt & Hybrid Long-Short mandates',
+      'Permitted up to 25% unhedged short derivative exposure for risk management',
+      'Minimum ₹10 Lakh PAN-level threshold (SEBI-accredited investors exempt)',
+      'Distributed under NISM Series V-D certification & AMFI ARN-284122',
+      'Paperless digital onboarding directly via AssetPlus',
+    ],
+    cta: 'EXPLORE & BUY SIF',
+    ctaLink: '/services/sif',
+    imageSrc: '/services/mf2.webp',
+    imageAlt: 'Specialized Investment Funds (SIF)',
+  },
+  {
     id: 'insurance',
     navLabel: 'Insurance',
     eyebrow: 'Protection',

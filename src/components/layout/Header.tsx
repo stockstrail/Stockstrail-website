@@ -149,6 +149,7 @@ const Header = () => {
       dropdownItems: [
         { name: 'All Services', href: '/services' },
         { name: 'Mutual Funds', href: '/services/mutual-funds' },
+        { name: 'SIF (Specialized Funds)', href: '/services/sif' },
         { name: 'Insurance', href: '/services/insurance' },
         { name: 'Fixed Deposit', href: '/services/fixed-deposit' },
         { name: 'Demat Account', href: '/services/open-demat' },

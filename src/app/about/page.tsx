@@ -903,6 +903,25 @@ export default function AboutPage() {
                   </Link>{' '}
                   first.
                 </p>
+
+                <div className="pt-2 flex flex-wrap items-center gap-3">
+                  <Link
+                    href="/services/sif"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-stockstrail-green-light text-[#002622] text-xs font-bold hover:bg-white transition-all"
+                  >
+                    <span>Explore SIF Types &amp; Rules</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                  <a
+                    href="https://flow.assetplus.in/client_onboarding/?advisor=659a79c11af778e82872513a"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-white/20 bg-white/5 text-white text-xs font-semibold hover:border-stockstrail-green-light hover:text-stockstrail-green-light transition-all"
+                  >
+                    <span>Invest via AssetPlus</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
               </div>
             </div>
 

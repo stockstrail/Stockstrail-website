@@ -97,6 +97,8 @@ const SERVICE_PARAM_MAP: Record<string, string> = {
   mutualfunds: '/services/mutual-funds',
   mf: '/services/mutual-funds',
   sip: '/services/mutual-funds',
+  sif: '/services/sif',
+  'specialized-investment-fund': '/services/sif',
   'fixed-deposit': '/services/fixed-deposit',
   fixeddeposit: '/services/fixed-deposit',
   fd: '/services/fixed-deposit',
