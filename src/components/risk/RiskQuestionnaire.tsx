@@ -381,6 +381,9 @@ export function RiskQuestionnaire() {
       trackEvent("risk_profile_completed", {
         risk_category: combinedAppetite || riskToleranceProfile,
       });
+      trackEvent("risk_profile_complete", {
+        risk_category: combinedAppetite || riskToleranceProfile,
+      });
       
       // Redirect to dashboard after a brief delay
       setTimeout(() => {

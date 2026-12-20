@@ -146,6 +146,9 @@ export default function CalculatorWidget({
         trackEvent("calculator_used", {
           calculator_name: tab.toLowerCase(),
         });
+        trackEvent("calculator_use", {
+          calculator_name: tab.toLowerCase(),
+        });
       }
     }, 600);
 

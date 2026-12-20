@@ -432,6 +432,9 @@ export default function InteractiveRiskQuiz() {
     trackEvent('risk_profile_completed', {
       risk_category: profileBlueprint.title,
     });
+    trackEvent('risk_profile_complete', {
+      risk_category: profileBlueprint.title,
+    });
   };
 
   const handleGoogleSignIn = async () => {

@@ -2,7 +2,6 @@ export const GA_MEASUREMENT_ID =
   process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-NS7B14241Y';
 
 export const PRODUCTION_ANALYTICS_HOSTNAMES = [
-  'stockstrail.in',
   'www.stockstrail.in',
   'learning.stockstrail.in',
 ] as const;
@@ -21,6 +20,10 @@ export interface AnalyticsEventParamsMap {
   calculator_used: {
     calculator_name: string;
   };
+  calculator_use: {
+    calculator_name: string;
+    page_location?: string;
+  };
   open_demat_click: {
     cta_location: string;
     link_url: string;
@@ -28,12 +31,25 @@ export interface AnalyticsEventParamsMap {
   risk_profile_completed: {
     risk_category?: string;
   };
+  risk_profile_complete: {
+    risk_category?: string;
+    page_location?: string;
+  };
   view_search_results: {
     search_term: string;
   };
   whatsapp_chat_initiated: {
     source_page?: string;
     risk_category?: string;
+  };
+  click_whatsapp: {
+    page_location: string;
+  };
+  click_call: {
+    page_location: string;
+  };
+  click_email: {
+    page_location: string;
   };
 }
 

@@ -6,6 +6,7 @@ import JsonLd from '@/components/common/JsonLd';
 import FloatingWhatsAppButton from "@/components/common/FloatingWhatsAppButton";
 import WebMCPRegistry from "@/components/common/WebMCPRegistry";
 import UtmTracker from "@/components/common/UtmTracker";
+import OutboundContactTracker from "@/components/analytics/OutboundContactTracker";
 import { BRAND, buildOrganizationSchema } from "@/lib/seo/brand";
 import {
   GA_MEASUREMENT_ID,
@@ -235,6 +236,7 @@ export default function RootLayout({
         <JsonLd data={organizationSchema} />
         <WebMCPRegistry />
         <UtmTracker />
+        <OutboundContactTracker />
 
         <main className="relative min-h-screen">
           {children}
