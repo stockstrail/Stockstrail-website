@@ -42,7 +42,7 @@ const faqs = [
     {
         question: 'Why should I choose Stockstrail for financial planning?',
         answer:
-            'Stockstrail takes a goal-first approach to financial decisions. Instead of starting with a particular product, we first try to understand your financial goals, investment horizon, risk profile and existing commitments.\n\nOur services include mutual funds, financial planning, Fixed Deposits, insurance, loans and other financial solutions. The objective is to help you understand your options and make decisions that fit your circumstances.\n\nStockstrail currently serves 200+ investors across Himachal Pradesh and clients across India.\n\nIf you are unsure where to start, you can discuss your situation with us before deciding on an investment or financial product.'
+            'Stockstrail takes a goal-first approach to financial decisions. Instead of starting with a particular product, we first try to understand your financial goals, investment horizon, risk profile and existing commitments.\n\nOur services include mutual funds, financial planning, Fixed Deposits, insurance, loans and other financial solutions. The objective is to help you understand your options and make decisions that fit your circumstances.\n\nStockstrail serves investors across Himachal Pradesh and clients across India.\n\nIf you are unsure where to start, you can discuss your situation with us before deciding on an investment or financial product.'
     },
 ];
 
@@ -118,7 +118,7 @@ export default function HomePageSEOContent() {
                     </h3>
 
                     <p className="text-white/85 leading-relaxed text-sm sm:text-base font-normal">
-                        <strong>Stockstrail</strong> is headquartered in Himachal Pradesh and proudly serves 200+ investors, salaried professionals, and families pan-India. Through our digital-first financial planning platform, you can plan, invest, and manage your complete wealth portfolio without location constraints.
+                        <strong>Stockstrail</strong> is headquartered in Himachal Pradesh and serves investors, salaried professionals, and families across India. Through our digital-first financial planning platform, you can plan, invest, and manage your complete wealth portfolio without location constraints.
                     </p>
 
                     <p className="text-white/85 leading-relaxed text-sm sm:text-base font-normal">

@@ -67,7 +67,7 @@ export default function AdSenseSlot({
               Need Professional Guidance on Your Mutual Funds &amp; SIPs?
             </h3>
             <p className="text-xs sm:text-sm text-slate-200 max-w-xl font-work-sans">
-              Get a 100% free, unbiased portfolio health check and personalized roadmap from certified advisors — zero sales pressure.
+              Get a free portfolio review and goal-based plan directly from Vikrant Bhardwaj (AMFI ARN-284122).
             </p>
           </div>
           <div className="shrink-0 flex flex-wrap items-center justify-center gap-3">
@@ -144,7 +144,7 @@ export default function AdSenseSlot({
             Need Expert Review on Your Existing Mutual Funds or SIPs?
           </h4>
           <p className="text-xs sm:text-sm text-slate-200 max-w-xl font-work-sans">
-            Get an unbiased, data-backed portfolio health check from Stockstrail&apos;s NISM certified mutual fund advisors. 100% Free.
+            Get a free mutual fund portfolio review directly from Vikrant Bhardwaj (AMFI ARN-284122, NISM V-A &amp; V-D certified).
           </p>
         </div>
         <div className="shrink-0 flex flex-wrap items-center justify-center gap-3">

@@ -109,7 +109,7 @@ export default function CommissionDisclosure() {
                 },
                 {
                   question: "How can I check specific commission rates?",
-                  answer: "Contact us directly at connect@stockstrail.in or via our consultation line, and our team will share the complete commission rate breakdown for any specific product."
+                  answer: "Contact Vikrant Bhardwaj directly at connect@stockstrail.in or via phone to request the complete commission rate breakdown for any specific mutual fund scheme or product."
                 }
               ]}
             />

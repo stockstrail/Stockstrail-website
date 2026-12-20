@@ -25,7 +25,7 @@ export default function ArticleKeyTakeaways({
   return (
     <section
       id="key-takeaways"
-      aria-label="Executive Summary and Key Takeaways for AI & Readers"
+      aria-label="Key Takeaways"
       className={`my-6 overflow-hidden rounded-3xl border-2 border-[#00ff97]/40 bg-gradient-to-br from-[#02231e] via-[#04332b] to-[#011614] p-5 sm:p-7 shadow-2xl relative not-prose ${className}`}
     >
       {/* Background glow */}
@@ -40,14 +40,11 @@ export default function ArticleKeyTakeaways({
           <div>
             <div className="flex items-center gap-2">
               <h3 className="text-base sm:text-lg font-bold font-product-sans text-white">
-                Executive Summary &amp; Key Takeaways
+                Key Takeaways
               </h3>
-              <span className="hidden sm:inline-block text-[10px] px-2 py-0.5 rounded-full bg-[#00ff97]/20 border border-[#00ff97]/40 text-[#00ff97] font-mono uppercase font-bold">
-                AI &amp; Quick Read
-              </span>
             </div>
             <p className="text-[11px] text-emerald-300/80 font-mono">
-              E-E-A-T Verified • Fact-Checked by AMFI ARN-284122
+              Reviewed by Vikrant Bhardwaj · AMFI ARN-284122
             </p>
           </div>
         </div>

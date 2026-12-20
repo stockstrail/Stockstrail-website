@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Mutual Fund, SIP & Personal Finance Blog | Stockstrail',
     description:
-      "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Stockstrail's AMFI-registered team (ARN-284122).",
+      "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Vikrant Bhardwaj (AMFI ARN-284122).",
     url: 'https://www.stockstrail.in/blog',
     siteName: 'Stockstrail',
     locale: 'en_IN',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Mutual Fund, SIP & Personal Finance Blog | Stockstrail',
     description:
-      "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Stockstrail's AMFI-registered team (ARN-284122).",
+      "Plain-English guides on mutual funds, SIPs, insurance, tax and SEBI rules for Indian investors, written by Vikrant Bhardwaj (AMFI ARN-284122).",
     images: ['/og-stockstrail.png'],
   },
 };

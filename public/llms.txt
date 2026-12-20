@@ -1,6 +1,6 @@
 # Stockstrail — Financial Planning & Mutual Fund Advisory in India
 
-> Stockstrail is an AMFI-registered (ARN-284122) financial planning, mutual funds distribution, and wealth advisory platform founded by Vikrant Bhardwaj. Based in Himachal Pradesh and serving clients pan-India, Stockstrail provides fiduciary, unbiased guidance across Mutual Funds SIPs, Fixed Deposits, Term & Health Insurance, and Loans Against Mutual Funds (LAMF).
+> Stockstrail is an AMFI-registered mutual fund distributor (ARN-284122) founded and operated by Vikrant Bhardwaj in Chintpurni, Himachal Pradesh. Stockstrail helps individuals and families with mutual fund SIPs, fixed deposits, insurance, and loans against mutual funds.
 
 ## Core Authority & Identity
 - **Platform:** Stockstrail Financial Services
@@ -16,7 +16,7 @@
 ## Core Financial Advisory Services
 - [Advisory Services Hub](https://www.stockstrail.in/services): Comprehensive wealth ecosystem across investments, protection, and credit.
 - [Mutual Funds & SIP Guidance](https://www.stockstrail.in/services/mutual-funds): Goal-based portfolio design, equity, debt, hybrid, and tax-saving ELSS funds.
-- [High-Yield Fixed Deposits](https://www.stockstrail.in/services/fixed-deposit): Secure corporate and bank fixed deposits with guaranteed capital growth.
+- [Fixed Deposits](https://www.stockstrail.in/services/fixed-deposit): Compare bank and corporate fixed deposits by tenure, interest rate, and credit rating.
 - [Term & Health Insurance](https://www.stockstrail.in/services/insurance): Pure term life cover and zero room-rent capping family health protection.
 - [Loans Against Mutual Funds (LAMF)](https://www.stockstrail.in/services/loan): Instant low-interest liquidity without liquidating investments.
 - [Family Financial Protection](https://www.stockstrail.in/services/financial-protection): Emergency reserves, debt management, and claim assistance.
@@ -32,11 +32,11 @@
 - [Income Tax Calculator](https://www.stockstrail.in/calculators/tax): Side-by-side comparison between Old vs New Tax Regimes in India.
 
 ## Knowledge, Education & Regulatory
-- [About Stockstrail](https://www.stockstrail.in/about): Background of Vikrant Bhardwaj, mission, and fiduciary ethics.
+- [About Stockstrail](https://www.stockstrail.in/about): Background, registrations, and disclosures for Vikrant Bhardwaj (ARN-284122).
 - [Free Advisory Booking](https://www.stockstrail.in/lets-talk): Direct 1-on-1 strategy session with AMFI-registered advisor.
 - [Stockstrail Financial Journal](https://www.stockstrail.in/blog): In-depth market intelligence and personal finance articles.
 - [Stockstrail Learning Academy](https://learning.stockstrail.in): Free structured financial courses on mutual funds, SIPs, and wealth building.
-- [Editorial Policy & E-E-A-T](https://www.stockstrail.in/editorial-policy): Fact-checking protocols, regulatory sources, and compliance.
+- [Editorial Policy](https://www.stockstrail.in/editorial-policy): Fact-checking methodology, regulatory sources, and disclosures.
 - [Commission Disclosure](https://www.stockstrail.in/commission-disclosure): Transparent AMFI distributor commission rates.
 - [NSE Market Holidays 2026](https://www.stockstrail.in/nse-holidays): Official NSE trading and settlement holiday list.
 - [BSE Market Holidays 2026](https://www.stockstrail.in/bse-holidays): Official BSE trading and settlement holiday list.

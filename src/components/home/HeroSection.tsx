@@ -89,9 +89,9 @@ export default function HeroSection() {
 
               <div>
                 <span className="text-lg sm:text-xl font-bold text-white block" style={{ fontFamily: "var(--font-product-sans)" }}>
-                  200+
+                  NISM V-A &amp; V-D
                 </span>
-                <span className="text-[11px] text-white/60">Families Guided</span>
+                <span className="text-[11px] text-white/60">Certified Distributor</span>
               </div>
 
               <div>

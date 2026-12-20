@@ -76,7 +76,7 @@ export default function CalculatorCTA({
           </h3>
 
           <p className="text-white/80 text-xs sm:text-sm leading-relaxed">
-            Turn this calculation into a real portfolio. Get a customized, research-backed mutual fund basket curated by certified advisors at <strong className="text-white">Stockstrail</strong> (AMFI ARN-284122) — completely free with zero distributor markups.
+            Turn this calculation into a practical plan with Vikrant Bhardwaj at <strong className="text-white">Stockstrail</strong> (AMFI ARN-284122).
           </p>
 
           <div className="flex flex-wrap items-center gap-4 pt-1 text-xs text-white/70">

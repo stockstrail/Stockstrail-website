@@ -73,7 +73,7 @@ export default function EditorialPolicyPage() {
 
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#00ff97]/20 border border-[#00ff97]/40 text-[#00ff97] text-xs font-mono font-bold uppercase tracking-wider">
               <ShieldCheck className="w-4 h-4" />
-              <span>E-E-A-T Certified Editorial Standards</span>
+              <span>Editorial Standards</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-product-sans text-white leading-tight">
@@ -81,11 +81,11 @@ export default function EditorialPolicyPage() {
             </h1>
 
             <p className="text-sm sm:text-base text-slate-300 font-work-sans leading-relaxed">
-              At Stockstrail, our mission is to deliver actionable, objective, and legally sound financial intelligence to retail investors, salaried professionals, and families across India. We adhere to rigorous E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) standards established by regulatory bodies and major search engines.
+              At Stockstrail, articles are prepared to explain Indian mutual funds, insurance, fixed deposits, taxation, and investor regulations clearly using primary circulars from SEBI, AMFI, RBI, NSE, BSE, and the Income Tax Department.
             </p>
           </div>
 
-          {/* Core Fiduciary Commitment Box */}
+          {/* Core Commitment Box */}
           <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-[#03231f] via-[#04332b] to-[#011614] border-2 border-[#00ff97]/35 shadow-2xl space-y-4">
             <div className="flex items-center gap-3">
               <Award className="w-6 h-6 text-[#00ff97]" />
@@ -175,13 +175,13 @@ export default function EditorialPolicyPage() {
             </div>
           </section>
 
-          {/* Section 3: AI Overviews & Google Discover Structured Format */}
+          {/* Section 3: Disclosures & Educational Scope */}
           <section className="space-y-4">
             <h2 className="text-2xl font-bold font-product-sans text-white border-b border-white/10 pb-3">
-              3. AI Overviews &amp; Discover Search Optimization
+              3. Educational Scope &amp; Distributor Disclosure
             </h2>
             <p className="text-sm text-slate-200 font-work-sans leading-relaxed">
-              Stockstrail formats its intelligence to serve as a primary reference for artificial intelligence search systems (Google AI Overviews, Gemini, Perplexity, and ChatGPT Search). Every article features semantic JSON-LD schema, entity links to the Google Knowledge Graph, and voice-accessible microdata to ensure unambiguous accuracy.
+              Articles published on Stockstrail are for educational and informational purposes only and do not constitute personalized investment, legal, or tax advice. Stockstrail is an AMFI-registered mutual fund distributor (ARN-284122), not a SEBI-registered investment adviser. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.
             </p>
           </section>
 
@@ -191,7 +191,7 @@ export default function EditorialPolicyPage() {
               Have Questions Regarding SEBI Guidelines or Portfolio Strategy?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto font-work-sans">
-              Speak directly with an AMFI-registered mutual fund distributor for personalized, fiduciary guidance.
+              Speak directly with Vikrant Bhardwaj, AMFI-registered mutual fund distributor (ARN-284122).
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
               <Link

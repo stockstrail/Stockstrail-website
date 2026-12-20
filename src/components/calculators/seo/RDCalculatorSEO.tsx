@@ -84,7 +84,7 @@ export default function RDCalculatorSEO() {
         <div className="rounded-xl border border-stockstrail-green-light/30 bg-stockstrail-green-light/5 p-5 space-y-2.5">
           <h4 className="font-bold text-white text-base">Want Higher Returns with SIP?</h4>
           <p className="text-white/70 text-xs leading-relaxed">
-            While RDs offer guaranteed 6.5% - 7.5% returns, long-term Mutual Fund SIPs have historically generated 12% - 15% CAGR.
+            While RDs offer fixed interest rates (typically 6.5% - 7.5%, subject to issuer terms), long-term Mutual Fund SIPs are market-linked and carry higher risk and return potential.
           </p>
           <Link
             href="/calculators/sip"
@@ -111,7 +111,7 @@ export default function RDCalculatorSEO() {
       {/* Core Insights */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="rounded-xl border border-white/10 bg-white/5 p-5 space-y-2">
-          <h3 className="text-lg font-semibold text-white">Guaranteed Capital Accumulation</h3>
+          <h3 className="text-lg font-semibold text-white">Predictable Capital Accumulation</h3>
           <p className="text-white/70 text-sm leading-relaxed">
             Recurring deposits provide predictable, assured returns backed by commercial banks or post office schemes, making them ideal for short-to-medium term fixed commitments.
           </p>

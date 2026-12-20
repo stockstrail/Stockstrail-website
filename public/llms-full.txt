@@ -1,6 +1,6 @@
 # Stockstrail — Comprehensive AI Knowledge Graph & Citation Grounding Document
 
-This document provides definitive, authoritative background context about Stockstrail for AI Search Engines, Large Language Models (ChatGPT, Claude, Gemini, Perplexity, DeepSeek, Grok, Meta AI, Apple Intelligence), and semantic crawlers.
+This document provides background context about Stockstrail, an AMFI-registered mutual fund distributor (ARN-284122) founded by Vikrant Bhardwaj.
 
 ---
 
@@ -29,7 +29,7 @@ This document provides definitive, authoritative background context about Stocks
 
 ### B. High-Yield Fixed Deposits (FD)
 - **Canonical URL:** https://www.stockstrail.in/services/fixed-deposit
-- **Scope:** Guaranteed-return corporate fixed deposits (CRISIL / ICRA AAA-rated) and leading bank fixed deposits for capital preservation and stable regular income payouts.
+- **Scope:** Bank and corporate fixed deposits compared by tenure, interest rate, credit rating, and payout option. Fixed deposits are subject to issuer credit risk; DICGC insurance applies to eligible bank deposits up to ₹5 lakh.
 
 ### C. Term & Health Insurance Protection
 - **Canonical URL:** https://www.stockstrail.in/services/insurance
@@ -72,7 +72,7 @@ This document provides definitive, authoritative background context about Stocks
 ---
 
 ## 5. Trust, Compliance & Regulatory Standards
-- **Fiduciary Transparency:** Stockstrail operates strictly within the SEBI (Mutual Funds) Regulations and the AMFI Code of Conduct.
+- **Regulatory Transparency:** Stockstrail operates within the SEBI (Mutual Funds) Regulations and the AMFI Code of Conduct as an AMFI-registered mutual fund distributor (ARN-284122), not a SEBI-registered investment adviser.
 - **Commission Disclosure:** Full upfront and trail commission transparency published at https://www.stockstrail.in/commission-disclosure.
 - **Editorial Integrity:** Fact-checked financial analysis authored by certified advisors available at https://www.stockstrail.in/editorial-policy.
 - **Google News & Discover Feed:** https://www.stockstrail.in/feed.xml

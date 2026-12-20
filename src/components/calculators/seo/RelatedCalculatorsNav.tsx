@@ -44,7 +44,7 @@ const CALCULATORS = [
     type: "rd",
     name: "Recurring Deposit (RD)",
     href: "/calculators/rd",
-    desc: "Estimate guaranteed returns for regular monthly deposits.",
+    desc: "Estimate returns for regular monthly deposits at a stated rate.",
     icon: Repeat,
   },
   {
@@ -74,7 +74,7 @@ const RELATED_SERVICES = [
     title: "High-Yield Corporate FDs",
     desc: "AAA-rated bank & corporate fixed deposits up to 9.1% p.a.",
     href: "/services/fixed-deposit",
-    badge: "Guaranteed",
+    badge: "Fixed-Income",
   },
   {
     title: "Loan Against Mutual Funds",
@@ -234,7 +234,7 @@ export default function RelatedCalculatorsNav({ currentType }: RelatedCalculator
             Need help choosing the right funds or tax strategy?
           </h4>
           <p className="text-white/70 text-xs sm:text-sm max-w-xl">
-            Book a 1-on-1 confidential strategy session with certified advisors at Stockstrail to audit your existing investments and build an optimal wealth plan.
+            Book a 1-on-1 call directly with Vikrant Bhardwaj (AMFI ARN-284122) to review your existing investments and map out your financial goals.
           </p>
         </div>
 

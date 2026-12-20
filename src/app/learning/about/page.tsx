@@ -448,7 +448,7 @@ export default function AboutPage() {
                 },
                 {
                   q: "Who writes and reviews the learning content?",
-                  a: "Our content is curated by experienced financial advisory professionals and certified advisors at Stockstrail, strictly adhering to SEBI investor education guidelines and AMFI regulations."
+                  a: "Content is prepared by Vikrant Bhardwaj, AMFI-registered mutual fund distributor (ARN-284122), referencing public guidelines from SEBI and AMFI."
                 },
                 {
                   q: "Can I get personalized financial planning after reading the courses?",

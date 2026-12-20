@@ -366,7 +366,7 @@ export default function OpenDemat() {
               },
               {
                 title: "Expert Guidance",
-                desc: "Our team guides you through broker selection, account setup, and your first investment.",
+                desc: "Vikrant Bhardwaj helps you compare broker options, complete onboarding, and get started.",
               },
               {
                 title: "Ongoing Support",

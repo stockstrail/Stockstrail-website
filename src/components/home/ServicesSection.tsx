@@ -39,9 +39,9 @@ const services = [
   },
   {
     title: "FIXED DEPOSIT",
-    badge: "Guaranteed Returns",
+    badge: "Fixed-Income Option",
     description:
-      "High return fixed deposits with guaranteed interest and zero market risk. Compare and book secure bank and corporate fixed deposits with competitive interest rates and flexible payout options.",
+      "Compare bank and corporate fixed deposits by tenure, credit rating, and payout option. Fixed deposits are subject to issuer credit risk; DICGC insurance applies to eligible bank deposits up to ₹5 lakh.",
     href: "/services/fixed-deposit",
     icon: Landmark,
     accentColor: "from-amber-400 to-emerald-400",

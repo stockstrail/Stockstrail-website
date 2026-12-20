@@ -47,16 +47,37 @@ function getNodeText(node: any): string {
 const LOCAL_BLOG_COVERS: Record<string, string> = {};
 
 
+function cleanDisplayTitle(title: string): string {
+  if (!title) return '';
+  return title
+    .replace(/।\s*Stockstrail\s*।/gi, ' — ')
+    .replace(/\bndian\b/g, 'Indian')
+    .replace(/\bEmplyoee\b/g, 'Employee')
+    .replace(/\bTrack It\b/g, 'Tracks It')
+    .replace(/\s*\|\s*Stockstrail\s*$/i, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
 function getCategoryFromTitle(title: string): string {
   const lower = title.toLowerCase();
   if (lower.includes("nomination") || lower.includes("sebi") || lower.includes("rule")) {
     return "REGULATION";
-  } else if (lower.includes("market down") || lower.includes("vix") || lower.includes("fall")) {
+  } else if (
+    lower.includes("stock market today") ||
+    lower.includes("nvidia") ||
+    lower.includes("tcs q2") ||
+    lower.includes("earnings") ||
+    lower.includes("ipo") ||
+    lower.includes("layoffs")
+  ) {
+    return "MARKET NEWS";
+  } else if (lower.includes("market down") || lower.includes("vix") || lower.includes("fall") || lower.includes("correction")) {
     return "MARKET STRATEGY";
-  } else if (lower.includes("tax") || lower.includes("taxation")) {
+  } else if (lower.includes("tax") || lower.includes("taxation") || lower.includes("himachal") || lower.includes("salaried") || lower.includes("employee")) {
     return "WEALTH PLANNING";
-  } else if (lower.includes("himachal") || lower.includes("salaried") || lower.includes("employee")) {
-    return "WEALTH PLANNING";
+  } else if (lower.includes("insurance") || lower.includes("health")) {
+    return "INSURANCE";
   }
   return "MUTUAL FUNDS";
 }
@@ -83,7 +104,7 @@ export async function generateMetadata(
     return {};
   }
 
-  const title = blueprintMeta?.title || post?.meta_title || post?.title || "Stockstrail Blog";
+  const title = cleanDisplayTitle(blueprintMeta?.title || post?.meta_title || post?.title || "Stockstrail Blog");
   const description = blueprintMeta?.description || post?.meta_description || post?.excerpt || "Stockstrail blog post";
   const authorName = "Vikrant Bhardwaj";
   const heroImage = slug ? (LOCAL_BLOG_COVERS[slug] || post?.image_url) : post?.image_url;
@@ -197,7 +218,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': ['Article', 'NewsArticle'],
-    headline: post.title,
+    headline: cleanDisplayTitle(post.title),
     description: post.meta_description || post.excerpt,
     image: featuredImage,
     author: {
@@ -212,7 +233,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         'Asset Allocation & Risk Profiling',
         'Income Tax Planning'
       ],
-      url: `${baseUrl}/about`
+      url: `${baseUrl}/about`,
+      sameAs: 'https://www.linkedin.com/in/vikrantbhardwaj/'
     },
     publisher: {
       '@type': 'Organization',
@@ -293,12 +315,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   };
 
   const currentTakeaways = TAKEAWAYS_BY_SLUG[slug] || {
-    fastAnswer: post.excerpt || "Get certified mutual fund insights and disciplined financial planning tailored to your family goals.",
+    fastAnswer: post.excerpt || "Plain-English guidance on Indian mutual funds, investing, and personal finance from Vikrant Bhardwaj (AMFI ARN-284122).",
     points: [
       "Authored and reviewed by AMFI-registered mutual fund distributor Vikrant Bhardwaj (ARN-284122).",
-      "Fact-checked against official SEBI master circulars and AMFI industry data.",
-      "Zero commercial sponsor bias — objective, goal-first financial analysis.",
-      "Optimized for citation across Google Discover, AI Overviews, and financial research."
+      "References public circulars and disclosures from SEBI, AMFI, RBI, NSE, BSE, or the Income Tax Department where applicable.",
+      "Educational content only — mutual fund investments are subject to market risks.",
     ]
   };
 
@@ -321,7 +342,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       {
         '@type': 'ListItem',
         position: 3,
-        name: post.title,
+        name: cleanDisplayTitle(post.title),
         item: currentUrl,
       },
     ],
@@ -372,7 +393,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </div>
 
                     <h1 className="font-product-sans text-3xl sm:text-4xl lg:text-5xl font-normal uppercase bg-gradient-to-br from-white via-emerald-100 to-[#00ff97] bg-clip-text text-transparent leading-tight">
-                      {post.title}
+                      {cleanDisplayTitle(post.title)}
                     </h1>
 
                     {/* Verified Author Attribution & Preferred Source Bar */}
@@ -568,7 +589,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Need Certified Guidance on Your Mutual Funds Portfolio?
                     </h3>
                     <p className="text-slate-200 text-sm sm:text-base max-w-xl mx-auto leading-relaxed font-work-sans">
-                      Stockstrail is an AMFI-Registered Mutual Fund Distributor (ARN-284122). Take our free 2-minute risk assessment or speak directly with our certified advisors.
+                      Stockstrail is operated by Vikrant Bhardwaj, an AMFI-registered mutual fund distributor (ARN-284122). Take the free 2-minute risk assessment or book a direct call.
                     </p>
                     <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
                       <Link
@@ -585,17 +606,37 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       </Link>
                     </div>
                   </div>
-                  {/* Editorial Standards & E-E-A-T Fact-Check Verification */}
+                  {/* Author, Last Reviewed, Sources & Risk Disclaimer */}
                   <div className="mt-8 p-5 sm:p-6 rounded-2xl bg-black/40 border border-emerald-500/25 space-y-3">
                     <div className="flex items-center justify-between flex-wrap gap-2">
                       <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#00ff97] uppercase">
                         <ShieldCheck className="w-4 h-4 text-[#00ff97]" />
-                        <span>Editorial Integrity &amp; Fact-Check Standard</span>
+                        <span>Author, Review &amp; Disclosures</span>
                       </div>
-                      <span className="text-[10px] text-white/50 font-mono">SEBI Compliant • E-E-A-T Verified</span>
+                      <span className="text-[11px] text-white/60 font-mono">
+                        Last reviewed: {format(new Date(post.updated_at || post.created_at), 'dd MMM yyyy')}
+                      </span>
                     </div>
                     <p className="text-xs text-slate-300 leading-relaxed font-work-sans">
-                      All research and regulatory interpretations published by Stockstrail are authored and reviewed by AMFI-registered mutual fund distributor <strong>Vikrant Bhardwaj (ARN-284122)</strong>. Content is independently prepared with zero sponsor bias and formatted for transparent citation across Google Discover, AI Overviews, and financial researchers.
+                      Written and reviewed by{' '}
+                      <Link href="/about" className="text-[#00ff97] hover:underline font-semibold">
+                        Vikrant Bhardwaj
+                      </Link>{' '}
+                      (AMFI-registered mutual fund distributor, ARN-284122; NISM Series V-A &amp; V-D certified). See our{' '}
+                      <Link href="/editorial-policy" className="text-[#00ff97] hover:underline">Editorial Policy</Link>{' '}
+                      and{' '}
+                      <Link href="/commission-disclosure" className="text-[#00ff97] hover:underline">Commission Disclosure</Link>.
+                    </p>
+                    <p className="text-xs text-slate-400 leading-relaxed font-work-sans">
+                      <strong className="text-slate-300">Primary references:</strong>{' '}
+                      Public circulars and data from{' '}
+                      <a href="https://www.sebi.gov.in/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">SEBI</a>,{' '}
+                      <a href="https://www.amfiindia.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">AMFI</a>,{' '}
+                      <a href="https://www.rbi.org.in/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">RBI</a>, and the{' '}
+                      <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Income Tax Department</a>.
+                    </p>
+                    <p className="text-[11px] text-slate-400 leading-relaxed font-work-sans border-t border-white/10 pt-2.5">
+                      <strong className="text-slate-300">Risk Disclaimer:</strong> Mutual fund investments are subject to market risks. Read all scheme-related documents carefully. This article is for educational purposes only and is not personalized investment, tax, or legal advice.
                     </p>
                   </div>
                 </article>
