@@ -32,7 +32,7 @@ export function captureInitialUtm(): UtmData | null {
       params.has('fbclid');
 
     const existingDataStr = localStorage.getItem(STORAGE_KEY);
-    const existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
+    let existingData: UtmData = existingDataStr ? JSON.parse(existingDataStr) : {};
 
     if (hasUtm || !existingData.landing_page) {
       const detectedSource =
@@ -40,16 +40,16 @@ export function captureInitialUtm(): UtmData | null {
         (params.get('gclid')
           ? 'google_ads'
           : params.get('fbclid')
-          ? 'meta_ads'
-          : existingData.utm_source || '');
+            ? 'meta_ads'
+            : existingData.utm_source || '');
 
       const detectedMedium =
         params.get('utm_medium')?.trim().toLowerCase() ||
         (params.get('gclid')
           ? 'cpc'
           : params.get('fbclid')
-          ? 'paid_social'
-          : existingData.utm_medium || '');
+            ? 'paid_social'
+            : existingData.utm_medium || '');
 
       const freshData: UtmData = {
         utm_source: detectedSource,

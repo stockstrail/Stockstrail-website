@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import Layout from '@/components/layout/Layout';
 import JsonLd from '@/components/common/JsonLd';
@@ -191,8 +192,18 @@ export default function SIFPage() {
       <JsonLd data={pageJsonLd} />
 
       {/* HERO SECTION */}
-      <section className="relative px-4 sm:px-6 lg:px-8 pt-28 pb-16 overflow-hidden border-b border-white/10">
-        <div className="pointer-events-none absolute inset-0 -z-10">
+      <section className="relative px-4 sm:px-6 lg:px-8 pt-28 pb-16 overflow-hidden border-b border-white/10 isolate">
+        <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+          <Image
+            src="/services/sif/hero-bg.webp"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            quality={75}
+            className="object-cover object-center opacity-55"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#011c1a]/70 via-[#012928]/60 to-[#011413]/90" />
           <div className="w-[700px] h-[360px] mx-auto bg-stockstrail-green-light/10 blur-[160px] rounded-full" />
         </div>
 
@@ -261,44 +272,60 @@ export default function SIFPage() {
 
       {/* KEY PILLARS STRIP */}
       <section className="px-4 sm:px-6 lg:px-8 py-14 bg-white/[0.015] border-b border-white/10">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">SEBI-Regulated Trust</div>
-            <div className="text-2xl font-product-sans font-bold text-white">Your Money Safe</div>
-            <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Invested directly with SEBI-approved Mutual Fund houses in your own name — never pooled with third parties.
-            </p>
-          </div>
+        <div className="max-w-6xl mx-auto">
+          <h2 className="sr-only">Key Highlights of Specialized Investment Funds</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
+              <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">SEBI-Regulated Trust</div>
+              <h3 className="text-2xl font-product-sans font-bold text-white">Your Money Safe</h3>
+              <p className="text-xs text-white/70 font-work-sans leading-relaxed">
+                Invested directly with SEBI-approved Mutual Fund houses in your own name — never pooled with third parties.
+              </p>
+            </div>
 
-          <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Accessible Entry</div>
-            <div className="text-2xl font-product-sans font-bold text-white">₹10 Lakhs Total</div>
-            <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Enjoy institutional strategies usually reserved for ₹50L+ PMS accounts, starting at ₹10L total across an AMC.
-            </p>
-          </div>
+            <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
+              <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Accessible Entry</div>
+              <h3 className="text-2xl font-product-sans font-bold text-white">₹10 Lakhs Total</h3>
+              <p className="text-xs text-white/70 font-work-sans leading-relaxed">
+                Enjoy institutional strategies usually reserved for ₹50L+ PMS accounts, starting at ₹10L total across an AMC.
+              </p>
+            </div>
 
-          <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Built-In Protection</div>
-            <div className="text-2xl font-product-sans font-bold text-white">Downside Cushion</div>
-            <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Up to 25% tactical hedging helps reduce sharp market shocks across 7 Equity, Debt, and Hybrid strategies.
-            </p>
-          </div>
+            <div className="p-6 rounded-2xl bg-[#021A18] border border-white/10 space-y-2">
+              <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Built-In Protection</div>
+              <h3 className="text-2xl font-product-sans font-bold text-white">Downside Cushion</h3>
+              <p className="text-xs text-white/70 font-work-sans leading-relaxed">
+                Up to 25% tactical hedging helps reduce sharp market shocks across 7 Equity, Debt, and Hybrid strategies.
+              </p>
+            </div>
 
-          <div className="p-6 rounded-2xl bg-[#021A18] border border-stockstrail-green-light/30 space-y-2">
-            <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Personal Support</div>
-            <div className="text-2xl font-product-sans font-bold text-white">NISM V-D Certified</div>
-            <p className="text-xs text-white/70 font-work-sans leading-relaxed">
-              Guided personally by Vikrant Bhardwaj (<Link href="/about" className="text-stockstrail-green-light underline">view certificates</Link>) with zero sales pressure.
-            </p>
+            <div className="p-6 rounded-2xl bg-[#021A18] border border-stockstrail-green-light/30 space-y-2">
+              <div className="text-xs font-mono uppercase text-stockstrail-green-light font-semibold">Personal Support</div>
+              <h3 className="text-2xl font-product-sans font-bold text-white">NISM V-D Certified</h3>
+              <p className="text-xs text-white/70 font-work-sans leading-relaxed">
+                Guided personally by Vikrant Bhardwaj (<Link href="/about" className="text-stockstrail-green-light underline">view certificates</Link>) with zero sales pressure.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* THE 7 SEBI-PERMITTED SIF STRATEGY TYPES */}
-      <section className="px-4 sm:px-6 lg:px-8 py-16 border-b border-white/10">
-        <div className="max-w-6xl mx-auto space-y-12">
+      <section className="relative px-4 sm:px-6 lg:px-8 py-16 border-b border-white/10 overflow-hidden isolate">
+        <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+          <Image
+            src="/services/sif/strategies-bg.webp"
+            alt=""
+            fill
+            loading="lazy"
+            decoding="async"
+            sizes="100vw"
+            quality={65}
+            className="object-cover object-center opacity-45"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#011413]/85 via-[#011d1c]/70 to-[#011413]/90" />
+        </div>
+        <div className="max-w-6xl mx-auto space-y-12 relative z-10">
           <div className="text-center max-w-3xl mx-auto space-y-3">
             <div className="text-xs font-mono uppercase tracking-widest text-stockstrail-green-light font-semibold">
               SEBI-APPROVED SIF CATEGORIES
@@ -439,8 +466,21 @@ export default function SIFPage() {
       </section>
 
       {/* KEY SEBI RULES & INVESTOR CHECKLIST */}
-      <section className="px-4 sm:px-6 lg:px-8 py-16 border-b border-white/10">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+      <section className="relative px-4 sm:px-6 lg:px-8 py-16 border-b border-white/10 overflow-hidden isolate">
+        <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+          <Image
+            src="/services/sif/security-bg.webp"
+            alt=""
+            fill
+            loading="lazy"
+            decoding="async"
+            sizes="100vw"
+            quality={65}
+            className="object-cover object-center opacity-50"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#011413]/85 via-[#011c1a]/75 to-[#011413]/90" />
+        </div>
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start relative z-10">
           <div className="p-7 rounded-3xl bg-white/[0.03] border border-white/10 space-y-5">
             <div className="flex items-center gap-2.5 text-stockstrail-green-light font-product-sans font-bold text-xl">
               <Scale className="w-5 h-5" />
@@ -490,6 +530,7 @@ export default function SIFPage() {
             </div>
 
             <div className="space-y-3 text-sm text-white/85 font-work-sans">
+              <h3 className="sr-only">How to Get Started in 3 Steps</h3>
               <div className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-stockstrail-green-light text-black font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
                 <span>Discuss your goals or take a 2-minute{' '}
