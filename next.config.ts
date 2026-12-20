@@ -53,19 +53,7 @@ const nextConfig: NextConfig = {
   },
   transpilePackages: [],
   async redirects() {
-    return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.learning.stockstrail.in',
-          },
-        ],
-        destination: 'https://learning.stockstrail.in/:path*',
-        permanent: true,
-      },
-    ];
+    return [];
   },
   async headers() {
     return [
