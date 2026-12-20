@@ -24,7 +24,7 @@ export default function CalculatorsSection() {
         },
         {
             title: 'FD Calculator',
-            badge: 'Fixed-Income',
+            badge: 'Guaranteed Interest',
             description:
                 'Calculate the interest and maturity amount for your Fixed Deposit based on the deposit amount, interest rate, and tenure.',
             href: '/calculators/fd',

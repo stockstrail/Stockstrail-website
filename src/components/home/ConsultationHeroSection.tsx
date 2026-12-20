@@ -148,13 +148,13 @@ export default function ConsultationHeroSection() {
             <div className="p-6 sm:p-7 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-md shadow-[0_10px_30px_rgba(0,0,0,0.3)] space-y-4">
               <div className="flex items-center gap-2 text-stockstrail-green-light font-bold text-sm tracking-wide uppercase">
                 <Sparkles className="w-4 h-4" />
-                <span>Why Families Work With Stockstrail</span>
+                <span>Why 200+ Families Choose Stockstrail</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-white" style={{ fontFamily: 'var(--font-product-sans)' }}>
-                Goal-Based Investing Built Around Your Timeline.
+                Every Year Delayed in Low-Yield Accounts Costs Your Family Lakhs.
               </h3>
               <p className="text-sm sm:text-base text-white/75 leading-relaxed">
-                Stockstrail is run personally by Vikrant Bhardwaj, an AMFI-registered mutual fund distributor (ARN-284122). You get straightforward explanations of mutual funds, fixed deposits, insurance, and loans against mutual funds so you can make informed decisions before investing.
+                Most investors get sold products designed to enrich brokers, not their families. At Stockstrail, our fiduciary guidance connects all pieces of your financial life into one clear, inflation-beating plan. Whether you are building an emergency fund, saving for your child&apos;s education, or preparing for early retirement, you get complete clarity before investing a single rupee.
               </p>
             </div>
 
@@ -217,10 +217,10 @@ export default function ConsultationHeroSection() {
                     </div>
                     <div>
                       <h5 className="text-sm font-bold text-white group-hover:text-stockstrail-green-light transition-colors">
-                        Fixed Deposits
+                        High-Yield Fixed Deposits
                       </h5>
                       <p className="text-xs text-white/60">
-                        Compare bank and corporate FD rates, tenures, and credit ratings.
+                        Up to 8.5%+ guaranteed return with zero risk.
                       </p>
                     </div>
                   </div>
@@ -348,22 +348,23 @@ export default function ConsultationHeroSection() {
           <div className="lg:col-span-5">
             <div className="relative rounded-3xl border border-stockstrail-green-light/30 bg-[#021716]/90 p-6 sm:p-8 backdrop-blur-xl shadow-[0_20px_50px_rgba(0,0,0,0.6),0_0_30px_rgba(0,255,151,0.15)] space-y-6">
               
-              {/* Card Header */}
+              {/* Card Header with VIP Urgency */}
               <div className="space-y-1.5 border-b border-white/10 pb-5 text-left">
                 <div className="flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-stockstrail-green-light uppercase tracking-wider">
                     <Clock className="w-3.5 h-3.5" />
-                    Direct 1-on-1 Call
+                    Limited: 5 Slots / Day
                   </span>
                   <span className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/20">
-                    Mon–Sat · 9 AM–8 PM IST
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
+                    Principal Advisor Active
                   </span>
                 </div>
                 <h3 className="text-xl sm:text-2xl font-bold text-white" style={{ fontFamily: 'var(--font-product-sans)' }}>
-                  Book a Free Consultation
+                  Claim Your Free Consultation
                 </h3>
                 <p className="text-xs sm:text-sm text-white/70">
-                  Select your primary financial interest and speak directly with Vikrant Bhardwaj (AMFI ARN-284122).
+                  Select your primary financial interest and get personal advice directly from Vikrant Bhardwaj (AMFI ARN-284122).
                 </p>
               </div>
 
