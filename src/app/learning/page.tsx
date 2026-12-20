@@ -77,7 +77,7 @@ const FAQS_DATA = [
   },
   {
     q: "How does Stockstrail Learning connect to the main Stockstrail website?",
-    a: "Stockstrail Learning serves as the educational subdomain of stockstrail.in. Once you build your knowledge foundation here, you can use the main website's tools — such as the free online Risk Profile Assessment, consultation booking, or direct advisory from an AMFI-Registered Mutual Fund Distributor for personalised investment guidance."
+    a: "Stockstrail Learning serves as the educational subdomain of www.stockstrail.in. Once you build your knowledge foundation here, you can use the main website's tools — such as the free online Risk Profile Assessment, consultation booking, or direct advisory from an AMFI-Registered Mutual Fund Distributor for personalised investment guidance."
   },
   {
     q: "Can I learn about insurance on this platform?",
@@ -454,7 +454,7 @@ export default async function HomePage() {
             },
             {
               q: "How does Stockstrail Learning connect to the main Stockstrail website?",
-              a: "Stockstrail Learning serves as the educational subdomain of stockstrail.in. Once you build your knowledge foundation here, you can use the main website's tools — such as the free online Risk Profile Assessment, consultation booking, or direct advisory from an AMFI-Registered Mutual Fund Distributor for personalised investment guidance."
+              a: "Stockstrail Learning serves as the educational subdomain of www.stockstrail.in. Once you build your knowledge foundation here, you can use the main website's tools — such as the free online Risk Profile Assessment, consultation booking, or direct advisory from an AMFI-Registered Mutual Fund Distributor for personalised investment guidance."
             },
             {
               q: "Can I learn about insurance on this platform?",

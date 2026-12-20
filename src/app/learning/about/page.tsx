@@ -75,7 +75,7 @@ export default function AboutPage() {
         "parentOrganization": {
           "@type": "FinancialService",
           "name": "Stockstrail",
-          "url": "https://www.stockstrail.in"
+          "url": "https://www.stockstrail.in/"
         }
       },
       {
@@ -452,7 +452,7 @@ export default function AboutPage() {
                 },
                 {
                   q: "Can I get personalized financial planning after reading the courses?",
-                  a: "Yes! If you want personalized advice, you can visit the main Stockstrail platform (stockstrail.in) to check your risk profile or book a consultation with AMFI-registered Mutual Fund Distributor Vikrant Bhardwaj."
+                  a: "Yes! If you want personalized advice, you can visit the main Stockstrail platform (www.stockstrail.in) to check your risk profile or book a consultation with AMFI-registered Mutual Fund Distributor Vikrant Bhardwaj."
                 }
               ].map((faq, idx) => (
                 <div key={idx} className="card-surface rounded-2xl p-6 border border-white/10 space-y-2">

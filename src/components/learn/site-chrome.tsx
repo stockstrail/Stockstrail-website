@@ -70,7 +70,7 @@ export function SiteHeader() {
         {/* Action Button */}
         <div className="flex items-center gap-2">
           <Link
-            href="https://www.stockstrail.in"
+            href="https://www.stockstrail.in/"
             className="hidden sm:inline-flex items-center gap-4 px-6 py-4 bg-white border-2 border-[#012928] rounded-full text-[#012928] hover:bg-white/90 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 font-semibold group"
           >
             <svg className="w-4 h-4 shrink-0 overflow-visible" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -109,7 +109,7 @@ export function SiteHeader() {
               );
             })}
             <Link
-              href="https://www.stockstrail.in"
+              href="https://www.stockstrail.in/"
               className="inline-flex items-center gap-4 px-6 py-4 bg-white border-2 border-[#012928] rounded-full text-[#012928] hover:bg-white/90 hover:-translate-y-1 hover:shadow-lg transition-all duration-300 font-semibold group w-fit mt-3"
               onClick={() => setOpen(false)}
             >
@@ -217,7 +217,7 @@ export function SiteFooter() {
             <h4 className="text-xs uppercase tracking-[0.2em] text-[#00D873]/80 font-semibold mb-5">Stockstrail</h4>
             <ul className="space-y-3">
               {[
-                { label: "Main Website", href: "https://www.stockstrail.in" },
+                { label: "Main Website", href: "https://www.stockstrail.in/" },
                 { label: "Services", href: "https://www.stockstrail.in/services" },
                 { label: "Mutual Funds", href: "https://www.stockstrail.in/services/mutual-funds" },
                 { label: "Let's Talk", href: "https://www.stockstrail.in/lets-talk" },
