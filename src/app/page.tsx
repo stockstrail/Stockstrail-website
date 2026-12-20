@@ -5,28 +5,16 @@ import ConsultationHeroSection from '@/components/home/ConsultationHeroSection';
 import BelowFoldSections from '@/components/home/BelowFoldSections';
 import ClientOverlays from '@/components/home/ClientOverlays';
 import JsonLd from '@/components/common/JsonLd';
+import { BRAND, ORGANIZATION_ID, WEBSITE_ID } from '@/lib/seo/brand';
 import type { Metadata } from 'next';
 
+const HOME_TITLE = 'Stockstrail | AMFI-Registered Mutual Fund Distributor in Chintpurni, Himachal Pradesh';
+const HOME_DESCRIPTION =
+  'Stockstrail (AMFI ARN-284122) is an AMFI-registered mutual fund distributor in Chintpurni, Himachal Pradesh helping families with mutual fund SIPs, fixed deposits, insurance, and loans against mutual funds.';
+
 export const metadata: Metadata = {
-  title: 'Stockstrail - Official Website | Financial Planning & Mutual Fund SIP in India',
-  description:
-    'Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term & health insurance, fixed deposits, and loans. Book a free consultation.',
-  keywords: [
-    'Stockstrail',
-    'stockstrail',
-    'stockstraail',
-    'Stocks Trail',
-    'StocksTrail',
-    'Stockstrail.in',
-    'www.stockstrail.in',
-    'Stockstrail official website',
-    'Stockstrail financial planning',
-    'Mutual Funds SIP India',
-    'Vikrant Bhardwaj',
-    'AMFI ARN 284122',
-    'Term Insurance',
-    'Wealth Management India',
-  ],
+  title: HOME_TITLE,
+  description: HOME_DESCRIPTION,
   robots: {
     index: true,
     follow: true,
@@ -39,17 +27,16 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://www.stockstrail.in/',
+    canonical: BRAND.url,
     languages: {
-      'en-IN': 'https://www.stockstrail.in/',
+      'en-IN': BRAND.url,
     },
   },
   openGraph: {
-    title: 'Stockstrail - Official Website | Financial Planning & Mutual Fund SIP in India',
-    description:
-      'Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term & health insurance, fixed deposits, and loans. Book a free consultation.',
-    url: 'https://www.stockstrail.in/',
-    siteName: 'Stockstrail',
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    url: BRAND.url,
+    siteName: BRAND.name,
     locale: 'en_IN',
     type: 'website',
     images: [
@@ -57,15 +44,14 @@ export const metadata: Metadata = {
         url: '/og-stockstrail.png',
         width: 1200,
         height: 630,
-        alt: 'Stockstrail | Financial Planning & Mutual Fund SIP in India',
+        alt: HOME_TITLE,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Stockstrail - Official Website | Financial Planning & Mutual Fund SIP in India',
-    description:
-      'Stockstrail (AMFI ARN-284122) guides families and salaried professionals on mutual fund SIPs, term & health insurance, fixed deposits, and loans. Book a free consultation.',
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
     images: ['/og-stockstrail.png'],
   },
 };
@@ -73,26 +59,13 @@ export const metadata: Metadata = {
 const webSiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
-  '@id': 'https://www.stockstrail.in/#website',
-  name: 'Stockstrail',
-  alternateName: [
-    'Stockstrail',
-    'STOCKSTRAIL',
-    'stockstrail',
-    'stockstraail',
-    'Stocks Trail',
-    'StocksTrail',
-    'Stockstrail.in',
-    'www.stockstrail.in',
-    'Stockstrail Financial',
-    'Stockstrail Financial Services',
-    'Stockstrail India',
-    'Stockstrail Official Website'
-  ],
-  url: 'https://www.stockstrail.in/',
+  '@id': WEBSITE_ID,
+  name: BRAND.name,
+  alternateName: [...BRAND.alternateName],
+  url: BRAND.url,
   inLanguage: 'en-IN',
   publisher: {
-    '@id': 'https://www.stockstrail.in/#organization',
+    '@id': ORGANIZATION_ID,
   },
   potentialAction: {
     '@type': 'SearchAction',

@@ -74,8 +74,8 @@ export default function Footer() {
           <div className="lg:col-span-4 space-y-5">
             <Link
               href="/"
-              aria-label="Stockstrail Official Website"
-              title="Stockstrail Official Website"
+              aria-label="Stockstrail Home"
+              title="Stockstrail - Financial Planning & Mutual Fund SIPs"
               className="inline-block hover:opacity-90 transition-opacity"
             >
               <StockstrailLogo />
@@ -266,7 +266,7 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-0.5" />
                 <div>
                   <a href="tel:+919736304663" className="hover:text-stockstrail-green-light font-semibold text-white block">
-                    +91 97363-04663
+                    +91 97363 04663
                   </a>
                   <span className="text-[11px] text-white/50">Mon–Sat 9:00 AM – 8:00 PM IST</span>
                 </div>
@@ -282,7 +282,7 @@ export default function Footer() {
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-0.5" />
                 <span className="text-[11px] text-white/70 leading-relaxed">
-                  Mata, Chintapurni Rd, near Punjab &amp; Sind Bank, Moien, Chintpurni, Himachal Pradesh 177110
+                  Mata Chintpurni Road, near Punjab &amp; Sind Bank, Chintpurni, Himachal Pradesh 177110
                 </span>
               </div>
 

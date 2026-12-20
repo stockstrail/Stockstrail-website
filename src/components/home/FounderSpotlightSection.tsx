@@ -244,14 +244,14 @@ export default function FounderSpotlightSection() {
                   <div className="text-xs text-white/80 space-y-1">
                     <strong className="text-white block font-semibold">Registered Branch Office:</strong>
                     <p className="text-[11px] text-white/60 leading-relaxed">
-                      Mata, Chintapurni Rd, near Punjab &amp; Sind Bank, Moien, Chintpurni, Himachal Pradesh 177110
+                      Mata Chintpurni Road, near Punjab &amp; Sind Bank, Chintpurni, Himachal Pradesh 177110
                     </p>
                   </div>
                 </div>
                 <div className="pt-2 border-t border-white/5 flex items-center justify-between text-[11px] text-white/60">
                   <span>Serving across India &amp; Global NRIs</span>
                   <a href="tel:+919736304663" className="text-stockstrail-green-light hover:underline">
-                    +91 97363-04663
+                    +91 97363 04663
                   </a>
                 </div>
               </div>

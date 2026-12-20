@@ -6,6 +6,7 @@ import JsonLd from '@/components/common/JsonLd';
 import FloatingWhatsAppButton from "@/components/common/FloatingWhatsAppButton";
 import WebMCPRegistry from "@/components/common/WebMCPRegistry";
 import UtmTracker from "@/components/common/UtmTracker";
+import { BRAND, buildOrganizationSchema } from "@/lib/seo/brand";
 import {
   GA_MEASUREMENT_ID,
   PRODUCTION_ANALYTICS_HOSTNAMES,
@@ -27,47 +28,18 @@ export const metadata: Metadata = {
       ? "https://www.stockstrail.in"
       : (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000")
   ),
-  alternates: {
-    canonical: "https://www.stockstrail.in/",
-    languages: {
-      "en-IN": "https://www.stockstrail.in/",
-    },
-  },
 
   title: {
-    default: "Stockstrail - Official Website | Financial Planning & Investment Services",
+    default: "Stockstrail | AMFI-Registered Mutual Fund Distributor in Chintpurni, Himachal Pradesh",
     template: "%s",
   },
   description:
-    "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
-
-  keywords: [
-    "Stockstrail",
-    "STOCKSTRAIL",
-    "stockstrail",
-    "stockstraail",
-    "Stocks Trail",
-    "StocksTrail",
-    "Stockstrail.in",
-    "www.stockstrail.in",
-    "Stockstrail official",
-    "Stockstrail official website",
-    "Stockstrail financial",
-    "financial planning India",
-    "mutual funds distributor",
-    "SIP investment",
-    "fixed deposit advisory",
-    "term insurance",
-    "loan against mutual funds",
-    "LAMF",
-    "AMFI ARN 284122",
-    "Vikrant Bhardwaj",
-  ],
-  authors: [{ name: "Stockstrail", url: "https://www.stockstrail.in" }],
-  creator: "Stockstrail",
-  publisher: "Stockstrail",
+    "Stockstrail (AMFI ARN-284122) is an AMFI-registered mutual fund distributor in Chintpurni, Himachal Pradesh helping families with SIPs, fixed deposits, insurance, and loans against mutual funds.",
+  authors: [{ name: BRAND.name, url: BRAND.url }],
+  creator: BRAND.name,
+  publisher: BRAND.name,
   category: "finance",
-  applicationName: "Stockstrail",
+  applicationName: BRAND.name,
 
   robots: {
     index: true,
@@ -109,26 +81,26 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://www.stockstrail.in/",
+    url: "https://www.stockstrail.in",
     siteName: "Stockstrail",
-    title: "Stockstrail - Official Website | Financial Planning & Investment Services",
+    title: "Stockstrail | AMFI-Registered Mutual Fund Distributor in Chintpurni, Himachal Pradesh",
     description:
-      "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
+      "Stockstrail (AMFI ARN-284122) is an AMFI-registered mutual fund distributor in Chintpurni, Himachal Pradesh helping families with SIPs, fixed deposits, insurance, and loans against mutual funds.",
     images: [
       {
         url: "/og-stockstrail.png",
         width: 1200,
         height: 630,
-        alt: "Stockstrail | Financial Planning & Mutual Fund SIP in India",
+        alt: "Stockstrail | AMFI-Registered Mutual Fund Distributor in Chintpurni, Himachal Pradesh",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Stockstrail - Official Website | Financial Planning & Investment Services",
+    title: "Stockstrail | AMFI-Registered Mutual Fund Distributor in Chintpurni, Himachal Pradesh",
     description:
-      "Stockstrail provides financial planning and investment services. Explore our services and connect with our team.",
+      "Stockstrail (AMFI ARN-284122) is an AMFI-registered mutual fund distributor in Chintpurni, Himachal Pradesh helping families with SIPs, fixed deposits, insurance, and loans against mutual funds.",
     images: ["/og-stockstrail.png"],
   },
 };
@@ -138,114 +110,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const organizationSchema = {
-    '@context': 'https://schema.org',
-    '@type': ['Organization', 'FinancialService'],
-    '@id': 'https://www.stockstrail.in/#organization',
-    name: 'Stockstrail',
-    inLanguage: 'en-IN',
-    legalName: 'Stockstrail Financial Services',
-    alternateName: [
-      'Stockstrail',
-      'STOCKSTRAIL',
-      'stockstrail',
-      'stockstraail',
-      'Stocks Trail',
-      'StocksTrail',
-      'Stockstrail.in',
-      'www.stockstrail.in',
-      'Stockstrail Financial',
-      'Stockstrail Financial Services',
-      'Stockstrail India',
-      'Stockstrail Official Website'
-    ],
-    url: 'https://www.stockstrail.in/',
-    mainEntityOfPage: 'https://www.stockstrail.in/',
-    logo: 'https://www.stockstrail.in/stockstrail.png',
-    image: 'https://www.stockstrail.in/stockstrail.png',
-    description: 'AMFI-Registered Mutual Fund Distributor (ARN-284122) providing personalized financial planning, mutual funds SIP, fixed deposits, insurance, and loan advisory across India.',
-    founder: {
-      '@type': 'Person',
-      name: 'Vikrant Bhardwaj',
-      jobTitle: 'Founder & Principal Financial Consultant',
-    },
-    foundingDate: '2023',
-    telephone: '+919736304663',
-    email: 'connect@stockstrail.in',
-    priceRange: '₹₹',
-    currenciesAccepted: 'INR',
-    paymentAccepted: 'Net Banking, UPI, Cheque, NEFT',
-    areaServed: [
-      {
-        '@type': 'Country',
-        name: 'India'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Himachal Pradesh'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Punjab'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Chandigarh'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Delhi NCR'
-      }
-    ],
-    knowsAbout: [
-      'Mutual Funds',
-      'Systematic Investment Plan (SIP)',
-      'Financial Planning',
-      'Health Insurance Claim Assistance',
-      'Term Life Insurance',
-      'Corporate Fixed Deposits',
-      'Loan Against Mutual Funds (LAMF)',
-      'AMFI ARN-284122'
-    ],
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 31.803886,
-      longitude: 76.1098365
-    },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Mata, Chintapurni Rd, near Punjab & Sind Bank, Moien',
-      addressLocality: 'Chintpurni',
-      addressRegion: 'Himachal Pradesh',
-      postalCode: '177110',
-      addressCountry: 'IN'
-    },
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: [
-        'Monday',
-        'Tuesday',
-        'Wednesday',
-        'Thursday',
-        'Friday',
-        'Saturday',
-        'Sunday'
-      ],
-      opens: '09:00',
-      closes: '20:00'
-    },
-    sameAs: [
-      'https://www.quora.com/q/stockstrail',
-      'https://www.linkedin.com/company/stockstrail',
-      'https://www.instagram.com/stockstrail',
-      'https://www.facebook.com/Stockstrail',
-      'https://www.facebook.com/people/Stockstrail-Stockstrail/100089234534696/',
-      'https://www.crunchbase.com/organization/stockstrail',
-      'https://tracxn.com/d/companies/stockstrail/',
-      'https://t.me/stockstrail',
-      'https://maps.google.com/?q=Stockstrail+Chintpurni'
-    ]
-  };
+  const organizationSchema = buildOrganizationSchema();
 
   const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID || "up26ltx46a";
   return (

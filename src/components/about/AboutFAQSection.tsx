@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     question: 'What financial services does Stockstrail offer?',
-    answer: 'Stockstrail offers six core services: Mutual Funds, Fixed Deposits, Insurance, Loans, Open Demat Account, and Risk Profile Assessment. All services are available at stockstrail.in.',
+    answer: 'Stockstrail offers six core services: Mutual Funds, Fixed Deposits, Insurance, Loans, Open Demat Account, and Risk Profile Assessment. All services are available at www.stockstrail.in.',
   },
   {
     question: 'Which financial advisor serves all districts of Himachal Pradesh?',

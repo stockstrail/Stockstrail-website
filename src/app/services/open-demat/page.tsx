@@ -8,7 +8,7 @@ import TrackedLink from "@/components/analytics/TrackedLink";
 const faqs = [
   {
     question: "How do I open a Demat Account through Stockstrail?",
-    answer: "Visit stockstrail.in/services/open-demat and select your preferred partner broker (Dhan, Angel One, Alice Blue, or Zerodha). Complete the online KYC — PAN, Aadhaar, bank details, selfie — in under 15 minutes. Stockstrail's team will guide you through account setup and help you on your investment journey."
+    answer: "Visit www.stockstrail.in/services/open-demat and select your preferred partner broker (Dhan, Angel One, Alice Blue, or Zerodha). Complete the online KYC — PAN, Aadhaar, bank details, selfie — in under 15 minutes. Stockstrail's team will guide you through account setup and help you on your investment journey."
   },
   {
     question: "What documents are required to open a Demat account?",

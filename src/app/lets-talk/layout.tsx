@@ -37,22 +37,11 @@ export const metadata: Metadata = {
 const contactSchema = {
   '@context': 'https://schema.org',
   '@type': 'ContactPage',
-  name: "Let's Talk - Stockstrail Advisory Consultation",
-  description: 'Connect directly with Stockstrail founder and AMFI-registered financial advisors.',
+  name: "Let's Talk - Stockstrail Consultation",
+  description: 'Connect directly with Vikrant Bhardwaj, AMFI-registered mutual fund distributor (ARN-284122) at Stockstrail.',
   url: 'https://www.stockstrail.in/lets-talk',
   mainEntity: {
-    '@type': 'FinancialService',
-    name: 'Stockstrail',
-    telephone: '+919736304663',
-    email: 'connect@stockstrail.in',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Mata, Chintapurni Rd, near Punjab & Sind Bank, Moien',
-      addressLocality: 'Chintpurni',
-      addressRegion: 'Himachal Pradesh',
-      postalCode: '177110',
-      addressCountry: 'IN',
-    },
+    '@id': 'https://www.stockstrail.in/#organization',
   },
 };
 

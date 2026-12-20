@@ -133,7 +133,7 @@ export default function LetsTalkPage() {
               <div className="flex flex-col md:flex-row gap-6 justify-center items-center text-white/80">
                 <div className="flex items-center gap-2 font-medium">
                   <Phone className="w-4 h-4 text-stockstrail-green-light shrink-0" />
-                  <span>+91 97363-04663</span>
+                  <span>+91 97363 04663</span>
                 </div>
                 <div className="flex items-center gap-2 font-medium">
                   <Mail className="w-4 h-4 text-stockstrail-green-light shrink-0" />

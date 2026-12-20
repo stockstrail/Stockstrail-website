@@ -97,7 +97,7 @@ export default function AboutPage() {
     {
       question: 'Where can I read your official disclosures and code of conduct?',
       answer:
-        'We believe in 100% openness. You can read our full Commission Disclosure at stockstrail.in/commission-disclosure, view our revised Code of Conduct at stockstrail.in/CoC/revisedcoc.pdf, and read our Terms & Conditions at stockstrail.in/terms-and-conditions.',
+        'We believe in 100% openness. You can read our full Commission Disclosure at www.stockstrail.in/commission-disclosure, view our revised Code of Conduct at www.stockstrail.in/CoC/revisedcoc.pdf, and read our Terms & Conditions at www.stockstrail.in/terms-and-conditions.',
     },
   ];
 
@@ -153,7 +153,7 @@ export default function AboutPage() {
         email: 'connect@stockstrail.in',
         address: {
           '@type': 'PostalAddress',
-          streetAddress: 'Mata, Chintapurni Rd, near Punjab & Sind Bank, Moien',
+          streetAddress: 'Mata Chintpurni Road, near Punjab & Sind Bank',
           addressLocality: 'Chintpurni',
           addressRegion: 'Himachal Pradesh',
           postalCode: '177110',
@@ -1823,7 +1823,7 @@ export default function AboutPage() {
           </div>
 
           <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-6 text-xs text-white/60 font-work-sans">
-            <span>📞 Call: <a href="tel:+919736304663" className="text-white hover:text-stockstrail-green-light underline">+91 97363-04663</a></span>
+            <span>📞 Call: <a href="tel:+919736304663" className="text-white hover:text-stockstrail-green-light underline">+91 97363 04663</a></span>
             <span>✉️ Email: <a href="mailto:connect@stockstrail.in" className="text-white hover:text-stockstrail-green-light underline">connect@stockstrail.in</a></span>
             <span>AMFI ARN-284122</span>
           </div>

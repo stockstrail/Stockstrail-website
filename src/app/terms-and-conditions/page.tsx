@@ -238,7 +238,7 @@ export default function TermsAndConditions() {
                 <p>
                   <strong className="text-white">Phone:</strong>{" "}
                   <Link href="tel:+919736304663" className="text-stockstrail-green-light hover:underline">
-                    +91 97363-04663
+                    +91 97363 04663
                   </Link>
                 </p>
               </div>

@@ -136,6 +136,20 @@ export default async function DedicatedCalculatorPage({ params }: Props) {
 
   return (
     <Layout>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.stockstrail.in" },
+              { "@type": "ListItem", position: 2, name: "Calculators", item: "https://www.stockstrail.in/calculators" },
+              { "@type": "ListItem", position: 3, name: `${config.tab} Calculator`, item: `https://www.stockstrail.in/calculators/${normalizedType}` },
+            ],
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
       <section className="relative px-4 sm:px-6 lg:px-8 pt-24 pb-16">
         <div className="max-w-6xl mx-auto space-y-10">
           {/* Unique, Specialized Hero for each Calculator */}

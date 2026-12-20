@@ -130,84 +130,8 @@ export default function LetsTalk() {
     }
   };
 
-  const localBusinessSchema = {
-    '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'FinancialService'],
-    name: 'Stockstrail',
-    alternateName: ['Stockstrail Financial', 'Stockstrail India'],
-    description: 'AMFI-Registered Mutual Fund Distributor (ARN-284122) providing personalized financial planning, mutual funds SIP, fixed deposits, insurance, and loan advisory across India.',
-    image: 'https://www.stockstrail.in/stockstrail.png',
-    '@id': 'https://www.stockstrail.in/#organization',
-    url: 'https://www.stockstrail.in/lets-talk',
-    telephone: '+919736304663',
-    email: 'connect@stockstrail.in',
-    priceRange: '₹₹',
-    currenciesAccepted: 'INR',
-    paymentAccepted: 'Net Banking, UPI, Cheque, NEFT',
-    areaServed: [
-      {
-        '@type': 'Country',
-        name: 'India'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Himachal Pradesh'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Punjab'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Chandigarh'
-      },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Delhi NCR'
-      }
-    ],
-    knowsAbout: [
-      'Mutual Funds',
-      'Systematic Investment Plan (SIP)',
-      'Financial Planning',
-      'Health Insurance Claim Assistance',
-      'Term Life Insurance',
-      'Corporate Fixed Deposits',
-      'Loan Against Mutual Funds (LAMF)',
-      'AMFI ARN-284122'
-    ],
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 31.8105,
-      longitude: 76.1367
-    },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Mata, Chintapurni Rd, near Punjab & Sind Bank, Moien',
-      addressLocality: 'Chintpurni',
-      addressRegion: 'Himachal Pradesh',
-      postalCode: '177110',
-      addressCountry: 'IN'
-    },
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: [
-        'Monday', 'Tuesday', 'Wednesday', 'Thursday',
-        'Friday', 'Saturday', 'Sunday'
-      ],
-      opens: '09:00',
-      closes: '20:00'
-    },
-    sameAs: [
-      'https://www.facebook.com/Stockstrail',
-      'https://www.instagram.com/stockstrail',
-      'https://www.linkedin.com/company/stockstrail'
-    ]
-  };
-
   return (
     <Layout>
-      <JsonLd data={localBusinessSchema} />
       <section className="relative px-4 sm:px-6 lg:px-8 pt-28 pb-20 overflow-hidden min-h-screen bg-stockstrail-bg">
         {/* Soft Ambient Glow */}
         <div className="absolute inset-0 pointer-events-none -z-10" aria-hidden="true">
@@ -269,7 +193,7 @@ export default function LetsTalk() {
                   </span>
                   <a href="tel:+919736304663" className="text-sm font-bold text-white hover:text-stockstrail-green-light transition-colors flex items-center gap-2">
                     <Phone className="w-3.5 h-3.5 text-stockstrail-green-light" />
-                    +91 97363-04663
+                    +91 97363 04663
                   </a>
                   <span className="text-[11px] text-white/50 block">Mon–Sat, 9am–8pm IST</span>
                 </div>
@@ -321,7 +245,7 @@ export default function LetsTalk() {
                   <MapPin className="w-4 h-4 text-stockstrail-green-light shrink-0 mt-0.5" />
                   <div>
                     <span className="font-bold text-white block">Stockstrail Office:</span>
-                    <span>Mata, Chintapurni Rd, near Punjab &amp; Sind Bank, Moien, Chintpurni, Himachal Pradesh 177110</span>
+                    <span>Mata Chintpurni Road, near Punjab &amp; Sind Bank, Chintpurni, Himachal Pradesh 177110</span>
                   </div>
                 </div>
 

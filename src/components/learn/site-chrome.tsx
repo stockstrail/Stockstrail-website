@@ -240,7 +240,7 @@ export function SiteFooter() {
                 <span className="w-8 h-8 rounded-lg border border-white/10 flex items-center justify-center group-hover:border-[#00D873]/40 group-hover:bg-[#00D873]/10 transition-all duration-300 shrink-0">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/40 group-hover:text-[#00D873] transition-colors"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.09 5.18 2 2 0 0 1 5.08 3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.91 11a16 16 0 0 0 6 6l1.36-1.36a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                 </span>
-                +91 97363-04663
+                +91 97363 04663
               </a>
               <a href="mailto:connect@stockstrail.in" className="group flex items-center gap-3 text-sm text-white/60 hover:text-white transition-colors duration-300">
                 <span className="w-8 h-8 rounded-lg border border-white/10 flex items-center justify-center group-hover:border-[#00D873]/40 group-hover:bg-[#00D873]/10 transition-all duration-300 shrink-0">
@@ -253,9 +253,8 @@ export function SiteFooter() {
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/40"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
                 </span>
                 <span className="leading-relaxed">
-                  Mata, Chintapurni Rd, near Punjab &amp; Sind Bank,<br />
-                  Moien, Chintpurni,<br />
-                  Himachal Pradesh 177110
+                  Mata Chintpurni Road, near Punjab &amp; Sind Bank,<br />
+                  Chintpurni, Himachal Pradesh 177110
                 </span>
               </div>
             </div>

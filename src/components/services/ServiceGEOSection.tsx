@@ -109,9 +109,9 @@ const geoRegions: GeoRegion[] = [
     region: 'Himachal (Head Office)',
     headline: 'Headquartered in Chintpurni — Serving All 12 Districts of Himachal Pradesh',
     summary:
-      'Stockstrail’s registered office in Moien, Chintpurni (Una district) connects grassroots financial literacy with institutional-grade digital tools across every hill district.',
+      'Stockstrail’s registered office in Chintpurni (Una district) connects grassroots financial literacy with digital tools across every hill district.',
     highlights: [
-      'Physical consultation office near Punjab & Sind Bank, Mata Chintpurni Rd (PIN 177110)',
+      'Physical consultation office near Punjab & Sind Bank, Mata Chintpurni Road (PIN 177110)',
       'Dedicated plans for government employees, teachers, orchardists, and hospitality owners',
     ],
     hubs: [
