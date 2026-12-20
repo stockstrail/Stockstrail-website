@@ -27,7 +27,10 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: 'Applebot-Extended', allow: '/' },
       { userAgent: 'cohere-ai', allow: '/' },
     ],
-    sitemap: 'https://www.stockstrail.in/sitemap.xml',
+    sitemap: [
+      'https://www.stockstrail.in/sitemap.xml',
+      'https://learning.stockstrail.in/sitemap.xml',
+    ],
     host: 'https://www.stockstrail.in',
   };
 }

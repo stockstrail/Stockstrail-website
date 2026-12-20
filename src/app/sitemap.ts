@@ -52,7 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // 1. Static Canonical Pages (Only https://www.stockstrail.in)
   STATIC_MAIN_ROUTES.forEach((route) => {
-    const fullUrl = route.path === '/' ? `${SITE_URL}/` : `${SITE_URL}${route.path}`;
+    const fullUrl = route.path === '/' ? SITE_URL : `${SITE_URL}${route.path}`;
     addUrl({
       url: fullUrl,
       lastModified: new Date(route.lastModified || '2026-11-20T00:00:00.000Z'),

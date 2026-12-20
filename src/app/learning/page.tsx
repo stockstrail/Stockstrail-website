@@ -221,10 +221,10 @@ export default async function HomePage() {
           <div className="hidden sm:block absolute top-8 left-[calc(12.5%+1rem)] right-[calc(12.5%+1rem)] h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" aria-hidden />
           <div className="grid gap-6 sm:grid-cols-4">
             {[
-              { step: "1", label: "Beginner", title: "Build the Base", desc: "Emergency fund → Term Insurance → Health Insurance. Secure before you grow.", link: "/courses/financial-planning-basics", tag: "Start here" },
-              { step: "2", label: "Foundation", title: "Start Investing", desc: "Mutual Funds → SIP Mastery → how NAV, expense ratios, and compounding work.", link: "/courses/mutual-funds", tag: "Most popular" },
-              { step: "3", label: "Intermediate", title: "Grow & Save Tax", desc: "ELSS, PPF, NPS under Section 80C. Reduce your tax bill while growing wealth.", link: "/courses/tax-saving-investments", tag: "High impact" },
-              { step: "4", label: "Advanced", title: "Plan for the Future", desc: "Retirement corpus sizing, goal-based portfolios, SWP withdrawals.", link: "/courses/retirement-planning-101", tag: "Long term" },
+              { step: "1", label: "Beginner", title: "Build the Base", desc: "Emergency fund → Term Insurance → Health Insurance. Secure before you grow.", link: "/courses", tag: "Start here" },
+              { step: "2", label: "Foundation", title: "Start Investing", desc: "Mutual Funds → SIP Mastery → how NAV, expense ratios, and compounding work.", link: "/courses", tag: "Most popular" },
+              { step: "3", label: "Intermediate", title: "Grow & Save Tax", desc: "ELSS, PPF, NPS under Section 80C. Reduce your tax bill while growing wealth.", link: "/courses", tag: "High impact" },
+              { step: "4", label: "Advanced", title: "Plan for the Future", desc: "Retirement corpus sizing, goal-based portfolios, SWP withdrawals.", link: "/courses", tag: "Long term" },
             ].map((r, i) => (
               <Link key={i} href={r.link} className="group relative card-surface rounded-2xl p-6 hover:border-[color:var(--color-brand-green)]/30 transition-all">
                 <div className="flex items-center justify-between mb-4">
@@ -249,18 +249,18 @@ export default async function HomePage() {
         </h2>
         <div className="flex flex-wrap justify-center gap-3">
           {[
-            { label: "Mutual Funds", href: "/courses/mutual-funds" },
-            { label: "SIP Investing", href: "/courses/sip-mastery" },
-            { label: "Term Insurance", href: "/courses/insurance-fundamentals" },
-            { label: "ELSS & 80C", href: "/courses/tax-saving-investments" },
-            { label: "Stock Market", href: "/courses/stock-market-basics" },
-            { label: "Demat Account", href: "/courses/demat-accounts-guide" },
-            { label: "Retirement Planning", href: "/courses/retirement-planning-101" },
-            { label: "Fixed Deposits", href: "/courses/fixed-deposits-explained" },
-            { label: "Budgeting", href: "/courses/personal-finance-foundations" },
-            { label: "Goal-Based Investing", href: "/courses/goal-based-investing" },
-            { label: "Financial Planning", href: "/courses/financial-planning-basics" },
-            { label: "NPS & PPF", href: "/courses/tax-saving-investments" },
+            { label: "Mutual Funds", href: "/courses" },
+            { label: "SIP Investing", href: "/courses" },
+            { label: "Term Insurance", href: "/courses" },
+            { label: "ELSS & 80C", href: "/courses" },
+            { label: "Stock Market", href: "/courses" },
+            { label: "Demat Account", href: "/courses" },
+            { label: "Retirement Planning", href: "/courses" },
+            { label: "Fixed Deposits", href: "/courses" },
+            { label: "Budgeting", href: "/courses" },
+            { label: "Goal-Based Investing", href: "/courses" },
+            { label: "Financial Planning", href: "/courses" },
+            { label: "NPS & PPF", href: "/courses" },
           ].map((t) => (
             <Link
               key={t.label}
@@ -303,7 +303,7 @@ export default async function HomePage() {
               </p>
             </div>
             <div className="pt-6 mt-6 border-t border-white/5">
-              <Link href="/courses/mutual-funds" className="inline-flex items-center gap-1.5 text-xs text-[#00ff97] font-medium hover:text-white transition-colors">
+              <Link href="/courses" className="inline-flex items-center gap-1.5 text-xs text-[#00ff97] font-medium hover:text-white transition-colors">
                 Explore Wealth Courses
                 <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.5" className="transition-transform group-hover:translate-x-0.5">
                   <path d="M5 12h14M13 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
@@ -491,7 +491,7 @@ export default async function HomePage() {
             Start with our most popular course and build a portfolio you actually understand.
           </p>
           <div className="relative mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Link href="/courses/mutual-funds" className="inline-flex items-center gap-2 rounded-full bg-[color:var(--color-brand-green)] px-6 py-3 text-sm font-semibold text-[color:var(--color-brand-bg)] hover:bg-white transition-colors">
+            <Link href="/courses" className="inline-flex items-center gap-2 rounded-full bg-[color:var(--color-brand-green)] px-6 py-3 text-sm font-semibold text-[color:var(--color-brand-bg)] hover:bg-white transition-colors">
               Start with Mutual Funds
             </Link>
             <Link href="/courses" className="inline-flex items-center gap-2 rounded-full border border-[color:var(--color-brand-border)] px-6 py-3 text-sm font-medium text-white hover:border-white/40 transition-colors">

@@ -65,11 +65,6 @@ const nextConfig: NextConfig = {
         destination: 'https://learning.stockstrail.in/:path*',
         permanent: true,
       },
-      {
-        source: '/contact',
-        destination: '/lets-talk',
-        permanent: true,
-      },
     ];
   },
   async headers() {

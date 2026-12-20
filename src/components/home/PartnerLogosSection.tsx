@@ -47,11 +47,13 @@ const PartnerLogosSection = () => {
 
                 <div className="w-full bg-[#0F2A2A] border-y border-[#1A3A3A] overflow-hidden hover:border-stockstrail-green-light/40 shadow-[0_10px_30px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.05)] transition-colors duration-500">
                     <div className="partners-track animate-scroll">
-                        {partners.concat(partners).map((partner, i) => (
-                            <div key={`partner-${i}`} className="flex items-center justify-center px-4 sm:px-6 py-4 sm:py-4 min-w-[120px] sm:min-w-[180px] group">
+                        {partners.concat(partners).map((partner, i) => {
+                            const isDuplicate = i >= partners.length;
+                            return (
+                            <div key={`partner-${i}`} aria-hidden={isDuplicate ? true : undefined} className="flex items-center justify-center px-4 sm:px-6 py-4 sm:py-4 min-w-[120px] sm:min-w-[180px] group">
                                 <Image
                                     src={partner.logo}
-                                    alt={`${partner.name} logo`}
+                                    alt={isDuplicate ? '' : `${partner.name} logo`}
                                     className="h-14 sm:h-16 w-auto object-contain group-hover:scale-105 group-hover:brightness-110 transition-all duration-300"
                                     width={140}
                                     height={70}
@@ -62,7 +64,8 @@ const PartnerLogosSection = () => {
                                     decoding="async"
                                 />
                             </div>
-                        ))}
+                            );
+                        })}
                     </div>
                 </div>
             </div>

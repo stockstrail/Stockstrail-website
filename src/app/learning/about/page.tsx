@@ -302,32 +302,32 @@ export default function AboutPage() {
                 {
                   title: "Mutual Funds & SIPs",
                   desc: "Learn NAV, expense ratios, equity vs debt allocation, SIP compounding, and direct plans.",
-                  href: "/courses/mutual-funds"
+                  href: "/courses"
                 },
                 {
                   title: "Tax Saving Strategies",
                   desc: "Master Section 80C, 80D, ELSS, PPF, NPS, and capital gains tax optimization (LTCG/STCG).",
-                  href: "/courses/tax-saving-investments"
+                  href: "/courses"
                 },
                 {
                   title: "Risk & Asset Profiling",
                   desc: "Understand how to evaluate risk tolerance, asset allocation split, and rebalancing principles.",
-                  href: "/courses/financial-planning-basics"
+                  href: "/courses"
                 },
                 {
                   title: "Insurance & Shielding",
                   desc: "Decode term life vs. ULIPs, health insurance coverage, and protecting family assets.",
-                  href: "/courses/insurance-fundamentals"
+                  href: "/courses"
                 },
                 {
                   title: "Emergency Cash & FD",
                   desc: "Build a 6-month safety net, emergency liquid reserves, and smart FD laddering.",
-                  href: "/courses/fixed-deposits-explained"
+                  href: "/courses"
                 },
                 {
                   title: "Retirement & SWP",
                   desc: "Plan inflation-adjusted retirement corpuses and systematic withdrawal plans for monthly income.",
-                  href: "/courses/retirement-planning-101"
+                  href: "/courses"
                 }
               ].map((track, idx) => (
                 <div key={idx} className="card-surface rounded-2xl p-5 border border-white/10 hover:border-stockstrail-green-light/40 transition-all duration-300 flex flex-col justify-between space-y-4">

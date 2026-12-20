@@ -33,12 +33,84 @@ export function middleware(request: NextRequest) {
     }
   }
 
-  // 3. Check if current request is on the learning subdomain
+  // 2b. Single-hop 301 redirects for legacy paths & calculator query params (main domain)
   const isLearningSubdomain =
     host === "learning.stockstrail.in" ||
     host.startsWith("learning.");
 
+  if (!isLearningSubdomain) {
+    const LEGACY_301_MAP: Record<string, string> = {
+      "/loan": "/services/loan",
+      "/contact": "/lets-talk",
+      "/mutual-funds": "/services/mutual-funds",
+      "/services/others": "/services",
+    };
+
+    if (LEGACY_301_MAP[pathname]) {
+      const dest = new URL(LEGACY_301_MAP[pathname] + rawUrl.search, request.url);
+      return NextResponse.redirect(dest, { status: 301 });
+    }
+
+    if (pathname === "/calculators") {
+      const tabParam = (
+        rawUrl.searchParams.get("tab") ||
+        rawUrl.searchParams.get("type") ||
+        rawUrl.searchParams.get("calc") ||
+        rawUrl.searchParams.get("calculator") ||
+        rawUrl.searchParams.get("t") ||
+        ""
+      ).toLowerCase().trim();
+
+      const CALC_301_MAP: Record<string, string> = {
+        sip: "/calculators/sip",
+        fd: "/calculators/fd",
+        "fixed-deposit": "/calculators/fd",
+        lumpsum: "/calculators/lumpsum",
+        "lump-sum": "/calculators/lumpsum",
+        rd: "/calculators/rd",
+        "recurring-deposit": "/calculators/rd",
+        emi: "/calculators/emi",
+        loan: "/calculators/emi",
+        tax: "/calculators/tax",
+        "income-tax": "/calculators/tax",
+      };
+
+      if (tabParam && CALC_301_MAP[tabParam]) {
+        const dest = new URL(CALC_301_MAP[tabParam], request.url);
+        return NextResponse.redirect(dest, { status: 301 });
+      }
+    }
+  }
+
+  // 3. Check if current request is on the learning subdomain
+
   if (isLearningSubdomain) {
+    if (pathname === "/robots.txt") {
+      const robotsTxt = [
+        "User-Agent: *",
+        "Allow: /",
+        "Disallow: /admin",
+        "Disallow: /admin/*",
+        "Disallow: /api/*",
+        "",
+        "Host: https://learning.stockstrail.in",
+        "Sitemap: https://learning.stockstrail.in/sitemap.xml",
+        "",
+      ].join("\n");
+      return new NextResponse(robotsTxt, {
+        status: 200,
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cache-Control": "public, max-age=86400, s-maxage=86400",
+        },
+      });
+    }
+
+    if (pathname === "/sitemap.xml") {
+      rawUrl.pathname = "/api/learning/sitemap";
+      return NextResponse.rewrite(rawUrl);
+    }
+
     // If on learning subdomain and path doesn't start with /learning, /admin, or /api, rewrite internally to /learning
     if (
       !pathname.startsWith("/learning") &&
@@ -78,6 +150,8 @@ export const config = {
      * - _next/image (image optimization files)
      * - any static file with an extension (e.g. favicon.svg, .ico, .png)
      */
+    "/robots.txt",
+    "/sitemap.xml",
     "/((?!api|_next/static|_next/image|.*\\..*).*)",
   ],
 };
