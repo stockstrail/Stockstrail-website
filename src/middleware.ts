@@ -19,39 +19,36 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(destinationUrl, { status: 301 });
   }
 
-  // 2. Single-hop uppercase & trailing-slash normalization (preserves utm_* and gclid)
-  if (!pathname.startsWith("/api") && !pathname.startsWith("/auth") && !pathname.startsWith("/_next")) {
-    const lowerPath = pathname.toLowerCase();
-    const normalizedPath =
-      lowerPath.length > 1 && lowerPath.endsWith("/")
-        ? lowerPath.replace(/\/+$/, "") || "/"
-        : lowerPath;
-
-    if (normalizedPath !== pathname) {
-      const normalizedUrl = new URL(normalizedPath + rawUrl.search, request.url);
-      return NextResponse.redirect(normalizedUrl, { status: 301 });
-    }
-  }
-
-  // 2b. Single-hop 301 redirects for legacy paths & calculator query params (main domain)
+  // 2. Single-hop 301 redirects for legacy paths (checked on normalized path BEFORE case-redirect to avoid 2-hop chains)
   const isLearningSubdomain =
     host === "learning.stockstrail.in" ||
     host.startsWith("learning.");
 
+  const lowerPath = pathname.toLowerCase();
+  const normalizedPath =
+    lowerPath.length > 1 && lowerPath.endsWith("/")
+      ? lowerPath.replace(/\/+$/, "") || "/"
+      : lowerPath;
+
   if (!isLearningSubdomain) {
     const LEGACY_301_MAP: Record<string, string> = {
+      "/home.html": "/",
       "/loan": "/services/loan",
       "/contact": "/lets-talk",
       "/mutual-funds": "/services/mutual-funds",
+      "/insurance": "/services/insurance",
+      "/financial-protection": "/services/financial-protection",
+      "/fixed-deposit": "/services/fixed-deposit",
+      "/open-demat": "/services/open-demat",
       "/services/others": "/services",
     };
 
-    if (LEGACY_301_MAP[pathname]) {
-      const dest = new URL(LEGACY_301_MAP[pathname] + rawUrl.search, request.url);
+    if (LEGACY_301_MAP[normalizedPath]) {
+      const dest = new URL(LEGACY_301_MAP[normalizedPath] + rawUrl.search, request.url);
       return NextResponse.redirect(dest, { status: 301 });
     }
 
-    if (pathname === "/calculators") {
+    if (normalizedPath === "/calculators") {
       const tabParam = (
         rawUrl.searchParams.get("tab") ||
         rawUrl.searchParams.get("type") ||
@@ -79,6 +76,14 @@ export function middleware(request: NextRequest) {
         const dest = new URL(CALC_301_MAP[tabParam], request.url);
         return NextResponse.redirect(dest, { status: 301 });
       }
+    }
+  }
+
+  // 2b. Single-hop uppercase & trailing-slash normalization (preserves utm_* and gclid)
+  if (!pathname.startsWith("/api") && !pathname.startsWith("/auth") && !pathname.startsWith("/_next")) {
+    if (normalizedPath !== pathname) {
+      const normalizedUrl = new URL(normalizedPath + rawUrl.search, request.url);
+      return NextResponse.redirect(normalizedUrl, { status: 301 });
     }
   }
 
@@ -152,6 +157,8 @@ export const config = {
      */
     "/robots.txt",
     "/sitemap.xml",
+    "/Home.html",
+    "/home.html",
     "/((?!api|_next/static|_next/image|.*\\..*).*)",
   ],
 };
