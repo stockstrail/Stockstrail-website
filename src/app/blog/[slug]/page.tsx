@@ -98,7 +98,7 @@ export async function generateMetadata(
     .from("blogs")
     .select(`*, profiles:author_id(full_name)`)
     .eq("slug", slug)
-    .single();
+    .maybeSingle();
 
   if (!post && !blueprintMeta) {
     return {};
@@ -147,7 +147,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     .from("blogs")
     .select(`*, profiles:author_id(full_name)`)
     .eq("slug", slug)
-    .single();
+    .maybeSingle();
 
   let post = dbPost;
   if (!post) {

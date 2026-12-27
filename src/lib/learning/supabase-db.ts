@@ -30,7 +30,7 @@ export const getCategoryBySlug = cache(async (slug: string): Promise<Category | 
     .select("*")
     .eq("slug", slug)
     .eq("publish", true)
-    .single();
+    .maybeSingle();
 
   if (!data) return null;
 
@@ -141,7 +141,7 @@ export async function getCoursesByCategory(categorySlug: string): Promise<Course
     .from("learning_categories")
     .select("id, slug")
     .eq("slug", categorySlug)
-    .single();
+    .maybeSingle();
 
   if (!cat) return [];
 
@@ -188,7 +188,7 @@ export const getCourseBySlug = cache(async (slug: string): Promise<Course | null
     .select("*")
     .eq("slug", slug)
     .eq("publish", true)
-    .single();
+    .maybeSingle();
 
   if (!course) return null;
 
@@ -211,7 +211,7 @@ export const getCourseBySlug = cache(async (slug: string): Promise<Course | null
       .eq("course_id", course.id)
       .order("display_order", { ascending: true }),
     course.category_id
-      ? supabase.from("learning_categories").select("id, name, slug").eq("id", course.category_id).single()
+      ? supabase.from("learning_categories").select("id, name, slug").eq("id", course.category_id).maybeSingle()
       : Promise.resolve({ data: null }),
   ]);
 
@@ -300,7 +300,7 @@ export async function getRelatedCourses(course: Course): Promise<Course[]> {
     .from("learning_categories")
     .select("id, slug")
     .eq("slug", course.category)
-    .single();
+    .maybeSingle();
 
   if (!cat) return [];
 
