@@ -20,7 +20,7 @@ export interface HolidayEntry {
   id: string;
   name: string;
   date: string;
-  displayDate: string; // e.g., "26 Jan 2026"
+  displayDate: string; // e.g., "26 Jan 2027"
   day: string;
   month: string;
   monthIndex: number;
@@ -29,26 +29,26 @@ export interface HolidayEntry {
   description: string;
 }
 
-// 1. Official 15 Weekday Trading Holidays (NSE & BSE)
-export const WEEKDAY_TRADING_HOLIDAYS_2026: HolidayEntry[] = [
+// 1. Official 10 Weekday Trading Holidays (NSE & BSE)
+export const WEEKDAY_TRADING_HOLIDAYS_2027: HolidayEntry[] = [
   {
     id: 'h1',
     name: 'Republic Day',
-    date: '2026-01-26',
-    displayDate: '26 Jan 2026',
-    day: 'Monday',
+    date: '2027-01-26',
+    displayDate: '26 Jan 2027',
+    day: 'Tuesday',
     month: 'January',
     monthIndex: 1,
-    segments: 'Equities, F&O, Debt & Currency',
+    segments: 'All Segments (Equities, F&O, MCX Commodities)',
     clearing: 'Closed',
     description: 'National Holiday. All capital and derivative market operations remain closed.'
   },
   {
     id: 'h2',
-    name: 'Holi',
-    date: '2026-03-03',
-    displayDate: '03 Mar 2026',
-    day: 'Tuesday',
+    name: 'Id-Ul-Fitr (Ramadan Eid)',
+    date: '2027-03-10',
+    displayDate: '10 Mar 2027',
+    day: 'Wednesday',
     month: 'March',
     monthIndex: 3,
     segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
@@ -57,227 +57,201 @@ export const WEEKDAY_TRADING_HOLIDAYS_2026: HolidayEntry[] = [
   },
   {
     id: 'h3',
-    name: 'Shri Ram Navami',
-    date: '2026-03-26',
-    displayDate: '26 Mar 2026',
-    day: 'Thursday',
+    name: 'Holi',
+    date: '2027-03-22',
+    displayDate: '22 Mar 2027',
+    day: 'Monday',
     month: 'March',
     monthIndex: 3,
     segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
     clearing: 'Closed',
-    description: 'NSE and BSE equity segments closed. Commodity evening session open.'
+    description: 'Stock markets closed. MCX commodity evening session operates from 5:00 PM to 11:30 PM.'
   },
   {
     id: 'h4',
-    name: 'Shri Mahavir Jayanti',
-    date: '2026-03-31',
-    displayDate: '31 Mar 2026',
-    day: 'Tuesday',
+    name: 'Good Friday',
+    date: '2027-03-26',
+    displayDate: '26 Mar 2027',
+    day: 'Friday',
     month: 'March',
     monthIndex: 3,
-    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
-    clearing: 'Closed',
-    description: 'Financial year-end market closure. MCX evening trading active.'
-  },
-  {
-    id: 'h5',
-    name: 'Good Friday',
-    date: '2026-04-03',
-    displayDate: '03 Apr 2026',
-    day: 'Friday',
-    month: 'April',
-    monthIndex: 4,
     segments: 'All Segments (Equities, F&O, MCX Commodities)',
     clearing: 'Closed',
     description: 'Full day market holiday across all Indian exchanges.'
   },
   {
-    id: 'h6',
+    id: 'h5',
     name: 'Dr. Baba Saheb Ambedkar Jayanti',
-    date: '2026-04-14',
-    displayDate: '14 Apr 2026',
-    day: 'Tuesday',
+    date: '2027-04-14',
+    displayDate: '14 Apr 2027',
+    day: 'Wednesday',
     month: 'April',
     monthIndex: 4,
-    segments: 'Equities, F&O, Currency (MCX Evening Open)',
+    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
     clearing: 'Closed',
     description: 'Equity trading closed. MCX commodity trading active in evening (5 PM to 11:30 PM).'
   },
   {
-    id: 'h7',
-    name: 'Maharashtra Day / May Day',
-    date: '2026-05-01',
-    displayDate: '01 May 2026',
-    day: 'Friday',
-    month: 'May',
-    monthIndex: 5,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
+    id: 'h6',
+    name: 'Shri Ram Navami',
+    date: '2027-04-15',
+    displayDate: '15 Apr 2027',
+    day: 'Thursday',
+    month: 'April',
+    monthIndex: 4,
+    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
     clearing: 'Closed',
-    description: 'State exchange holiday in Mumbai. MCX evening session opens at 5:00 PM.'
+    description: 'NSE and BSE equity segments closed. Commodity evening session open.'
+  },
+  {
+    id: 'h7',
+    name: 'Shri Mahavir Jayanti',
+    date: '2027-04-19',
+    displayDate: '19 Apr 2027',
+    day: 'Monday',
+    month: 'April',
+    monthIndex: 4,
+    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
+    clearing: 'Closed',
+    description: 'Stock exchanges closed. MCX evening trading active.'
   },
   {
     id: 'h8',
-    name: 'Bakri Id / Eid-ul-Adha',
-    date: '2026-05-28',
-    displayDate: '28 May 2026',
-    day: 'Thursday',
+    name: 'Bakri Id',
+    date: '2027-05-17',
+    displayDate: '17 May 2027',
+    day: 'Monday',
     month: 'May',
     monthIndex: 5,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
+    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
     clearing: 'Closed',
     description: 'Stock exchanges closed. Commodity evening session open.'
   },
   {
     id: 'h9',
     name: 'Muharram',
-    date: '2026-06-26',
-    displayDate: '26 Jun 2026',
-    day: 'Friday',
+    date: '2027-06-16',
+    displayDate: '16 Jun 2027',
+    day: 'Wednesday',
     month: 'June',
     monthIndex: 6,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
+    segments: 'Equities, F&O, Debt (MCX Evening Open at 5 PM)',
     clearing: 'Closed',
     description: 'Equity and derivative markets closed. Commodity evening trading active.'
   },
   {
     id: 'h10',
-    name: 'Ganesh Chaturthi',
-    date: '2026-09-14',
-    displayDate: '14 Sep 2026',
-    day: 'Monday',
-    month: 'September',
-    monthIndex: 9,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
-    clearing: 'Closed',
-    description: 'Official September market closure. NSE & BSE closed; MCX opens at 5:00 PM.'
-  },
-  {
-    id: 'h11',
-    name: 'Mahatma Gandhi Jayanti',
-    date: '2026-10-02',
-    displayDate: '02 Oct 2026',
+    name: 'Diwali Laxmi Pujan*',
+    date: '2027-10-29',
+    displayDate: '29 Oct 2027',
     day: 'Friday',
     month: 'October',
     monthIndex: 10,
-    segments: 'All Segments (Equities, F&O, MCX Commodities)',
+    segments: 'Equities, F&O, Debt (Muhurat Trading)*',
     clearing: 'Closed',
-    description: 'National Holiday. Full market holiday morning and evening.'
-  },
-  {
-    id: 'h12',
-    name: 'Dussehra (Vijay Dashami)',
-    date: '2026-10-20',
-    displayDate: '20 Oct 2026',
-    day: 'Tuesday',
-    month: 'October',
-    monthIndex: 10,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
-    clearing: 'Closed',
-    description: 'Stock markets closed. MCX commodity evening session open.'
-  },
-  {
-    id: 'h13',
-    name: 'Diwali - Balipratipada',
-    date: '2026-11-10',
-    displayDate: '10 Nov 2026',
-    day: 'Tuesday',
-    month: 'November',
-    monthIndex: 11,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
-    clearing: 'Closed',
-    description: 'Post-Diwali market holiday. Regular trading closed; MCX evening session open.'
-  },
-  {
-    id: 'h14',
-    name: 'Prakash Gurpurb Sri Guru Nanak Dev Jayanti',
-    date: '2026-11-24',
-    displayDate: '24 Nov 2026',
-    day: 'Tuesday',
-    month: 'November',
-    monthIndex: 11,
-    segments: 'Equities, F&O, Debt (MCX Evening Open)',
-    clearing: 'Closed',
-    description: 'Stock exchanges closed. Commodity trading active in evening.'
-  },
-  {
-    id: 'h15',
-    name: 'Christmas',
-    date: '2026-12-25',
-    displayDate: '25 Dec 2026',
-    day: 'Friday',
-    month: 'December',
-    monthIndex: 12,
-    segments: 'All Segments (Equities, F&O, MCX Commodities)',
-    clearing: 'Closed',
-    description: 'Year-end public holiday. Full day closure across all exchanges.'
+    description: 'A special Muhurat Trading session will be held on Friday, 29 October 2027. Timings will be announced later.'
   },
 ];
 
+// Exchange-specific holiday display names
+function getExchangeHolidayName(name: string, primaryExchange: 'NSE' | 'BSE'): string {
+  if (primaryExchange === 'BSE') {
+    if (name === 'Id-Ul-Fitr (Ramadan Eid)') return 'Ramzan Id (Id-Ul-Fitr)';
+    if (name === 'Dr. Baba Saheb Ambedkar Jayanti') return 'Dr. Babasaheb Ambedkar Jayanti';
+  }
+  return name;
+}
+
 // 2. Holidays Falling on Weekends (Saturday & Sunday)
-export const WEEKEND_HOLIDAYS_2026 = [
+export const WEEKEND_HOLIDAYS_2027 = [
   {
     name: 'Mahashivratri',
-    date: '15 Feb 2026',
-    day: 'Sunday',
-    status: 'Standard Sunday Closure',
-    notes: 'Falls on Sunday. No additional compensatory weekday holiday is granted by exchanges.'
+    date: '06 Mar 2027',
+    day: 'Saturday',
+    status: 'Standard Saturday Closure',
+    notes: 'Falls on Saturday. No additional compensatory weekday holiday is granted by exchanges.'
   },
   {
-    name: 'Id-Ul-Fitr (Ramadan Eid)',
-    date: '21 Mar 2026',
+    name: 'Maharashtra Day',
+    date: '01 May 2027',
     day: 'Saturday',
     status: 'Standard Saturday Closure',
     notes: 'Falls on Saturday. Standard weekend market closure applies.'
   },
   {
     name: 'Independence Day',
-    date: '15 Aug 2026',
+    date: '15 Aug 2027',
+    day: 'Sunday',
+    status: 'National Holiday (Sunday)',
+    notes: 'National Holiday. Falls on Sunday.'
+  },
+  {
+    name: 'Ganesh Chaturthi',
+    date: '04 Sep 2027',
+    day: 'Saturday',
+    status: 'Standard Saturday Closure',
+    notes: 'Falls on Saturday. Standard weekend market closure applies.'
+  },
+  {
+    name: 'Mahatma Gandhi Jayanti',
+    date: '02 Oct 2027',
     day: 'Saturday',
     status: 'National Holiday (Saturday)',
     notes: 'National Holiday. Falls on Saturday.'
   },
   {
-    name: 'Diwali Laxmi Pujan (Muhurat Trading)*',
-    date: '08 Nov 2026',
+    name: 'Dussehra',
+    date: '09 Oct 2027',
+    day: 'Saturday',
+    status: 'Standard Saturday Closure',
+    notes: 'Falls on Saturday. Standard weekend market closure applies.'
+  },
+  {
+    name: 'Diwali-Balipratipada',
+    date: '30 Oct 2027',
+    day: 'Saturday',
+    status: 'Standard Saturday Closure',
+    notes: 'Falls on Saturday. Standard weekend market closure applies.'
+  },
+  {
+    name: 'Prakash Gurpurb Sri Guru Nanak Dev',
+    date: '14 Nov 2027',
     day: 'Sunday',
-    status: 'Special 1-Hour Session',
-    notes: 'Exchanges will conduct the auspicious 1-hour Muhurat Trading session in the evening (approx. 6:00 PM - 7:15 PM IST).'
+    status: 'Standard Sunday Closure',
+    notes: 'Falls on Sunday. No additional compensatory weekday holiday is granted by exchanges.'
+  },
+  {
+    name: 'Christmas',
+    date: '25 Dec 2027',
+    day: 'Saturday',
+    status: 'Standard Saturday Closure',
+    notes: 'Falls on Saturday. Standard weekend market closure applies.'
   },
 ];
 
 // 3. Commodity Split Sessions Guide (MCX / BSE Commodity)
-export const COMMODITY_SPLIT_SESSIONS_2026 = [
-  { date: '01 Jan 2026', day: 'Thursday', holiday: "New Year's Day", morning: 'Open (9 AM - 5 PM)', evening: 'Closed' },
-  { date: '26 Jan 2026', day: 'Monday', holiday: 'Republic Day', morning: 'Closed', evening: 'Closed' },
-  { date: '03 Mar 2026', day: 'Tuesday', holiday: 'Holi', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '26 Mar 2026', day: 'Thursday', holiday: 'Shri Ram Navami', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '31 Mar 2026', day: 'Tuesday', holiday: 'Shri Mahavir Jayanti', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '03 Apr 2026', day: 'Friday', holiday: 'Good Friday', morning: 'Closed', evening: 'Closed' },
-  { date: '14 Apr 2026', day: 'Tuesday', holiday: 'Dr. Baba Saheb Ambedkar Jayanti', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '01 May 2026', day: 'Friday', holiday: 'Maharashtra Day', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '28 May 2026', day: 'Thursday', holiday: 'Bakri Id', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '26 Jun 2026', day: 'Friday', holiday: 'Muharram', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '14 Sep 2026', day: 'Monday', holiday: 'Ganesh Chaturthi', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '02 Oct 2026', day: 'Friday', holiday: 'Mahatma Gandhi Jayanti', morning: 'Closed', evening: 'Closed' },
-  { date: '20 Oct 2026', day: 'Tuesday', holiday: 'Dussehra', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '10 Nov 2026', day: 'Tuesday', holiday: 'Diwali - Balipratipada', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '24 Nov 2026', day: 'Tuesday', holiday: 'Sri Guru Nanak Dev Jayanti', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
-  { date: '25 Dec 2026', day: 'Friday', holiday: 'Christmas', morning: 'Closed', evening: 'Closed' },
+export const COMMODITY_SPLIT_SESSIONS_2027 = [
+  { date: '01 Jan 2027', day: 'Friday', holiday: "New Year's Day", morning: 'Open (9 AM - 5 PM)', evening: 'Closed' },
+  { date: '26 Jan 2027', day: 'Tuesday', holiday: 'Republic Day', morning: 'Closed', evening: 'Closed' },
+  { date: '10 Mar 2027', day: 'Wednesday', holiday: 'Id-Ul-Fitr (Ramadan Eid)', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '22 Mar 2027', day: 'Monday', holiday: 'Holi', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '26 Mar 2027', day: 'Friday', holiday: 'Good Friday', morning: 'Closed', evening: 'Closed' },
+  { date: '14 Apr 2027', day: 'Wednesday', holiday: 'Dr. Baba Saheb Ambedkar Jayanti', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '15 Apr 2027', day: 'Thursday', holiday: 'Shri Ram Navami', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '19 Apr 2027', day: 'Monday', holiday: 'Shri Mahavir Jayanti', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '17 May 2027', day: 'Monday', holiday: 'Bakri Id', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '16 Jun 2027', day: 'Wednesday', holiday: 'Muharram', morning: 'Closed', evening: 'Open (5 PM - 11:30 PM)' },
+  { date: '29 Oct 2027', day: 'Friday', holiday: 'Diwali Laxmi Pujan*', morning: 'Closed', evening: 'Closed (Muhurat Trading)*' },
 ];
 
 const MONTH_FILTERS = [
   { label: 'All Months', value: 'ALL' },
   { label: 'Jan', value: '1' },
-  { label: 'Feb', value: '2' },
   { label: 'Mar', value: '3' },
   { label: 'Apr', value: '4' },
   { label: 'May', value: '5' },
   { label: 'Jun', value: '6' },
-  { label: 'Aug', value: '8' },
-  { label: 'Sep', value: '9' },
   { label: 'Oct', value: '10' },
-  { label: 'Nov', value: '11' },
-  { label: 'Dec', value: '12' },
 ];
 
 export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primaryExchange?: 'NSE' | 'BSE' }) {
@@ -317,6 +291,9 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
         day: 'numeric',
       });
 
+      const istDateKey = `${ist.getFullYear()}-${String(ist.getMonth() + 1).padStart(2, '0')}-${String(ist.getDate()).padStart(2, '0')}`;
+      const todayHoliday = WEEKDAY_TRADING_HOLIDAYS_2027.find((h) => h.date === istDateKey);
+
       if (day === 0 || day === 6) {
         setLiveMarket({
           timeStr: `${timeFormatted} IST`,
@@ -325,6 +302,16 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
           isOpen: false,
           subText: 'Standard Saturday & Sunday exchange closure.',
           answerSnippet: 'No, the Indian stock market (NSE & BSE) is closed today for the weekend. Trading resumes on Monday at 09:15 AM IST.'
+        });
+      } else if (todayHoliday) {
+        const displayName = getExchangeHolidayName(todayHoliday.name, primaryExchange);
+        setLiveMarket({
+          timeStr: `${timeFormatted} IST`,
+          dateStr: dateFormatted,
+          statusHeadline: `Market Closed (${displayName})`,
+          isOpen: false,
+          subText: todayHoliday.segments,
+          answerSnippet: `No, regular trading on NSE & BSE is closed today on account of ${displayName}. ${todayHoliday.description}`
         });
       } else if (mins >= 540 && mins < 555) {
         setLiveMarket({
@@ -359,27 +346,32 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
     updateMarketState();
     const interval = setInterval(updateMarketState, 1000);
     return () => clearInterval(interval);
-  }, []);
+  }, [primaryExchange]);
 
   // Filter weekday holidays
   const filteredWeekdayHolidays = useMemo(() => {
-    return WEEKDAY_TRADING_HOLIDAYS_2026.filter((item) => {
-      if (selectedMonth !== 'ALL' && item.monthIndex.toString() !== selectedMonth) {
-        return false;
-      }
-      if (searchQuery.trim()) {
-        const q = searchQuery.toLowerCase();
-        return (
-          item.name.toLowerCase().includes(q) ||
-          item.displayDate.toLowerCase().includes(q) ||
-          item.day.toLowerCase().includes(q) ||
-          item.segments.toLowerCase().includes(q) ||
-          item.description.toLowerCase().includes(q)
-        );
-      }
-      return true;
-    });
-  }, [selectedMonth, searchQuery]);
+    return WEEKDAY_TRADING_HOLIDAYS_2027
+      .map((item) => ({
+        ...item,
+        name: getExchangeHolidayName(item.name, primaryExchange),
+      }))
+      .filter((item) => {
+        if (selectedMonth !== 'ALL' && item.monthIndex.toString() !== selectedMonth) {
+          return false;
+        }
+        if (searchQuery.trim()) {
+          const q = searchQuery.toLowerCase();
+          return (
+            item.name.toLowerCase().includes(q) ||
+            item.displayDate.toLowerCase().includes(q) ||
+            item.day.toLowerCase().includes(q) ||
+            item.segments.toLowerCase().includes(q) ||
+            item.description.toLowerCase().includes(q)
+          );
+        }
+        return true;
+      });
+  }, [selectedMonth, searchQuery, primaryExchange]);
 
   const handlePrint = () => {
     if (typeof window !== 'undefined') {
@@ -421,7 +413,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
 
       {/* 2. EXECUTIVE SUMMARY METRICS */}
       <section aria-labelledby="calendar-metrics-heading">
-        <h2 id="calendar-metrics-heading" className="sr-only">2026 Trading Calendar Overview</h2>
+        <h2 id="calendar-metrics-heading" className="sr-only">2027 Trading Calendar Overview</h2>
         
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           
@@ -429,7 +421,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
             <span className="text-xs font-mono uppercase tracking-wider text-emerald-400 font-semibold block">
               Trading Holidays
             </span>
-            <div className="text-2xl sm:text-3xl font-extrabold text-white">15 Days</div>
+            <div className="text-2xl sm:text-3xl font-extrabold text-white">10 Days</div>
             <p className="text-xs text-slate-300">Official weekday exchange closures</p>
           </div>
 
@@ -437,7 +429,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
             <span className="text-xs font-mono uppercase tracking-wider text-amber-400 font-semibold block">
               Weekend Festivals
             </span>
-            <div className="text-2xl sm:text-3xl font-extrabold text-white">4 Days</div>
+            <div className="text-2xl sm:text-3xl font-extrabold text-white">9 Days</div>
             <p className="text-xs text-slate-300">Falling on Saturday &amp; Sunday</p>
           </div>
 
@@ -445,8 +437,8 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
             <span className="text-xs font-mono uppercase tracking-wider text-sky-400 font-semibold block">
               Muhurat Trading
             </span>
-            <div className="text-xl sm:text-2xl font-extrabold text-white">08 Nov 2026</div>
-            <p className="text-xs text-slate-300">Sunday evening auspicious session</p>
+            <div className="text-xl sm:text-2xl font-extrabold text-white">29 Oct 2027</div>
+            <p className="text-xs text-slate-300">Friday special session (timings TBA)</p>
           </div>
 
           <div className="p-5 rounded-2xl bg-[#03201d] border border-emerald-500/20 shadow-sm space-y-1">
@@ -466,7 +458,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-b border-white/10 pb-4">
           <div>
             <h2 id="main-table-heading" className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              NSE &amp; BSE Stock Market Holidays Calendar 2026
+              NSE &amp; BSE Stock Market Holidays Calendar 2027
             </h2>
             <p className="text-sm sm:text-base text-slate-300 pt-1">
               Official trading and clearing calendar for Indian stock exchanges across Equity, Derivatives, and SLB segments.
@@ -494,7 +486,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
                 : 'bg-white/5 text-slate-200 hover:bg-white/10 hover:text-white border border-white/5'
             }`}
           >
-            1. Official Weekday Holidays (15 Days)
+            1. Official Weekday Holidays (10 Days)
           </button>
 
           <button
@@ -602,9 +594,9 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
                 </table>
               </div>
 
-              <div className="p-4 bg-black/40 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
-                <span>Total Official Trading Holidays: <strong>15 Days</strong></span>
-                <span>Showing <strong>{filteredWeekdayHolidays.length}</strong> matching entries</span>
+              <div className="p-4 bg-black/40 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-slate-400">
+                <span>Total Official Trading Holidays: <strong>10 Days</strong> · <strong>*Muhurat Trading:</strong> Special session on Friday, 29 October 2027 ({primaryExchange} will announce timings later).</span>
+                <span className="shrink-0">Showing <strong>{filteredWeekdayHolidays.length}</strong> matching entries</span>
               </div>
             </div>
 
@@ -616,7 +608,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
           <div className="rounded-2xl border border-white/15 bg-[#021817] overflow-hidden shadow-xl">
             <div className="p-5 border-b border-white/10 bg-black/40">
               <h3 className="text-lg font-bold text-white">
-                Major National &amp; Festival Holidays Falling on Weekends (2026)
+                Major National &amp; Festival Holidays Falling on Weekends (2027)
               </h3>
               <p className="text-xs text-slate-300 pt-0.5">
                 These major holidays coincide with regular Saturday or Sunday closures.
@@ -635,7 +627,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/10 text-sm sm:text-base">
-                  {WEEKEND_HOLIDAYS_2026.map((item) => (
+                  {WEEKEND_HOLIDAYS_2027.map((item) => (
                     <tr key={item.name} className="hover:bg-white/[0.03] transition-colors">
                       <td className="py-4 px-6 font-bold text-white">
                         <div className="flex items-center gap-2">
@@ -670,7 +662,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
           <div className="rounded-2xl border border-white/15 bg-[#021817] overflow-hidden shadow-xl">
             <div className="p-5 border-b border-white/10 bg-black/40">
               <h3 className="text-lg font-bold text-white">
-                Multi Commodity Exchange (MCX) Trading Schedule 2026
+                Multi Commodity Exchange (MCX) Trading Schedule 2027
               </h3>
               <p className="text-xs text-slate-300 pt-0.5">
                 Breakdown of Morning Sessions (9:00 AM – 5:00 PM) and Evening Sessions (5:00 PM – 11:30 PM).
@@ -689,7 +681,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/10 text-sm sm:text-base">
-                  {COMMODITY_SPLIT_SESSIONS_2026.map((item) => (
+                  {COMMODITY_SPLIT_SESSIONS_2027.map((item) => (
                     <tr key={item.date} className="hover:bg-white/[0.03] transition-colors">
                       <td className="py-4 px-6 font-mono font-bold text-emerald-400 whitespace-nowrap">
                         {item.date}
@@ -698,7 +690,7 @@ export default function MarketHolidaysHub({ primaryExchange = 'NSE' }: { primary
                         {item.day}
                       </td>
                       <td className="py-4 px-6 font-bold text-white">
-                        {item.holiday}
+                        {getExchangeHolidayName(item.holiday, primaryExchange)}
                       </td>
                       <td className="py-4 px-6 text-sm font-semibold">
                         <span className={item.morning.includes('Closed') ? 'text-rose-400' : 'text-emerald-400'}>

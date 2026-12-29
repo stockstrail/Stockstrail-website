@@ -9,29 +9,29 @@ import { HOLIDAY_FAQS_DATA } from '@/lib/holidays/data';
 import { ChevronRight, Calendar, Sparkles, Building2, Layers } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'BSE Holidays 2026: Stock Market Holiday List | Stockstrail',
+  title: 'BSE Holidays 2027: Stock Market Holiday List | Stockstrail',
   description:
-    'Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.',
+    'Official BSE holiday list 2027: 10 weekday trading holidays for Equity and Equity Derivatives segments, 9 weekend holidays, and Diwali Muhurat Trading date.',
   keywords: [
-    'bse holiday calendar 2026',
-    'bse holiday list 2026',
+    'bse holiday calendar 2027',
+    'bse holiday list 2027',
     'bombay stock exchange holidays',
-    'bse holidays 2026',
+    'bse holidays 2027',
     'bse holidays list',
     'is bse open today',
     'bse holiday',
-    'bse trading holidays 2026',
-    'muhurat trading 2026 bse',
-    'mcx holiday list 2026',
+    'bse trading holidays 2027',
+    'muhurat trading 2027 bse',
+    'mcx holiday list 2027',
     'bse share market holiday'
   ],
   alternates: {
     canonical: 'https://www.stockstrail.in/bse-holidays',
   },
   openGraph: {
-    title: 'BSE Holidays 2026: Stock Market Holiday List | Stockstrail',
+    title: 'BSE Holidays 2027: Stock Market Holiday List | Stockstrail',
     description:
-      'Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.',
+      'Official BSE holiday list 2027: 10 weekday trading holidays for Equity and Equity Derivatives segments, 9 weekend holidays, and Diwali Muhurat Trading date.',
     url: 'https://www.stockstrail.in/bse-holidays',
     siteName: 'Stockstrail',
     locale: 'en_IN',
@@ -41,15 +41,15 @@ export const metadata: Metadata = {
         url: '/og-stockstrail.png',
         width: 1200,
         height: 630,
-        alt: 'BSE Holidays 2026: Stock Market Holiday List | Stockstrail',
+        alt: 'BSE Holidays 2027: Stock Market Holiday List | Stockstrail',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BSE Holidays 2026: Stock Market Holiday List | Stockstrail',
+    title: 'BSE Holidays 2027: Stock Market Holiday List | Stockstrail',
     description:
-      'Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.',
+      'Official BSE holiday list 2027: 10 weekday trading holidays for Equity and Equity Derivatives segments, 9 weekend holidays, and Diwali Muhurat Trading date.',
     images: ['/og-stockstrail.png'],
   },
 };
@@ -72,14 +72,14 @@ const faqJsonLd = {
 const datasetJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
-  name: 'BSE and NSE Trading Holidays Calendar 2026',
+  name: 'BSE and NSE Trading Holidays Calendar 2027',
   description:
-    'Official list of 15 trading holidays, 4 weekend festivals, and Muhurat Trading session schedule for Bombay Stock Exchange in 2026.',
+    'Official list of 10 trading holidays, 9 weekend festivals, and Muhurat Trading session schedule for Bombay Stock Exchange in 2027.',
   url: 'https://www.stockstrail.in/bse-holidays',
   keywords: [
-    'BSE holidays 2026',
-    'NSE holidays 2026',
-    'Stock market trading calendar 2026',
+    'BSE holidays 2027',
+    'NSE holidays 2027',
+    'Stock market trading calendar 2027',
     'Bombay Stock Exchange holidays',
   ],
   creator: {
@@ -87,7 +87,7 @@ const datasetJsonLd = {
     name: 'Stockstrail',
     url: 'https://www.stockstrail.in',
   },
-  temporalCoverage: '2026-01-01/2026-12-31',
+  temporalCoverage: '2027-01-01/2027-12-31',
   spatialCoverage: {
     '@type': 'Place',
     name: 'India',
@@ -114,7 +114,7 @@ const breadcrumbJsonLd = {
     {
       '@type': 'ListItem',
       position: 3,
-      name: 'BSE & NSE Holiday Calendar 2026',
+      name: 'BSE & NSE Holiday Calendar 2027',
       item: 'https://www.stockstrail.in/bse-holidays',
     },
   ],
@@ -136,23 +136,23 @@ export default function BseHolidays() {
             <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
             <Link href="/services" className="hover:text-white transition-colors">Market Resources</Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
-            <span className="text-emerald-400 font-semibold">BSE &amp; NSE Holiday Calendar 2026</span>
+            <span className="text-emerald-400 font-semibold">BSE &amp; NSE Holiday Calendar 2027</span>
           </nav>
 
           {/* H1 Main Page Title */}
           <header className="space-y-4 text-left border-b border-white/10 pb-6">
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-product-sans leading-tight">
-              BSE &amp; NSE Holiday Calendar 2026
+              BSE &amp; NSE Holiday Calendar 2027
             </h1>
             <p className="text-base sm:text-lg text-slate-200 max-w-4xl leading-relaxed">
-              Official schedule of trading, settlement, and clearing holidays observed by the <strong>Bombay Stock Exchange (BSE)</strong> and <strong>National Stock Exchange (NSE)</strong> across Equity, Derivatives, Commodity, and Electronic Gold Receipts (EGR) segments for 2026.
+              Official schedule of trading, settlement, and clearing holidays observed by the <strong>Bombay Stock Exchange (BSE)</strong> and <strong>National Stock Exchange (NSE)</strong> across Equity, Derivatives, Commodity, and Electronic Gold Receipts (EGR) segments for 2027.
             </p>
           </header>
 
           {/* Main Interactive Hub */}
           <MarketHolidaysHub primaryExchange="BSE" />
 
-          {/* Key Highlights & Trading Observations for 2026 (Attractive, Color-Accented Cards) */}
+          {/* Key Highlights & Trading Observations for 2027 (Attractive, Color-Accented Cards) */}
           <section aria-labelledby="bse-notes-heading" className="p-7 sm:p-9 rounded-2xl bg-[#021817] border border-white/15 space-y-6 text-left shadow-xl">
             <div className="border-b border-white/10 pb-3">
               <h2 id="bse-notes-heading" className="text-xl sm:text-2xl font-bold text-white tracking-tight">
@@ -178,7 +178,7 @@ export default function BseHolidays() {
                 </h3>
                 <div className="text-sm text-slate-200 space-y-2 leading-relaxed">
                   <p>
-                    On all 15 official trading holidays, BSE equity and derivative order matching is suspended. Normal trading resumes at 09:15 AM on the following business day.
+                    On all 10 official trading holidays, BSE equity and derivative order matching is suspended. Normal trading resumes at 09:15 AM on the following business day.
                   </p>
                 </div>
               </article>
@@ -196,12 +196,12 @@ export default function BseHolidays() {
                 </h3>
                 <div className="text-sm text-slate-200 space-y-2 leading-relaxed">
                   <p>
-                    For select holidays (such as Holi, Ram Navami, and Ganesh Chaturthi), the morning session (9 AM - 5 PM) remains closed, while the evening session (5 PM - 11:30 PM) is operational for commodities and electronic gold receipts.
+                    For select holidays (such as Holi, Ram Navami, and Mahavir Jayanti), the morning session (9 AM - 5 PM) remains closed, while the evening session (5 PM - 11:30 PM) is operational for commodities and electronic gold receipts.
                   </p>
                 </div>
               </article>
 
-              {/* Card 3: September 2026 (Sky / Cyan) */}
+              {/* Card 3: September 2027 (Sky / Cyan) */}
               <article className="p-6 rounded-2xl bg-gradient-to-br from-[#05232c] to-[#021817] border border-sky-500/30 hover:border-sky-400/50 transition-all space-y-3 shadow-lg">
                 <div className="flex items-center justify-between">
                   <span className="px-3 py-1 rounded-full bg-sky-500/15 border border-sky-500/30 text-sky-400 text-xs font-mono font-bold uppercase tracking-wider">
@@ -210,14 +210,14 @@ export default function BseHolidays() {
                   <Building2 className="w-4 h-4 text-sky-400" />
                 </div>
                 <h3 className="text-lg font-bold text-sky-400">
-                  3. September 2026 BSE Trading Status
+                  3. September 2027 BSE Trading Status
                 </h3>
                 <div className="text-sm text-slate-200 space-y-2 leading-relaxed">
                   <p>
-                    <strong>Ganesh Chaturthi (Sept 14, 2026):</strong> Full day closure for BSE equity and derivatives.
+                    <strong>Ganesh Chaturthi (Sept 04, 2027):</strong> Falls on Saturday (standard weekend closure).
                   </p>
                   <p>
-                    <strong>September 7, 2026:</strong> Regular trading day with standard hours (09:15 AM – 03:30 PM IST).
+                    <strong>All Weekdays in September 2027:</strong> Regular trading days with standard hours (09:15 AM – 03:30 PM IST).
                   </p>
                 </div>
               </article>
@@ -226,16 +226,16 @@ export default function BseHolidays() {
               <article className="p-6 rounded-2xl bg-gradient-to-br from-[#1e0e2d] to-[#021817] border border-purple-500/30 hover:border-purple-400/50 transition-all space-y-3 shadow-lg">
                 <div className="flex items-center justify-between">
                   <span className="px-3 py-1 rounded-full bg-purple-500/15 border border-purple-500/30 text-purple-400 text-xs font-mono font-bold uppercase tracking-wider">
-                    Diwali 2026
+                    Diwali 2027
                   </span>
                   <Sparkles className="w-4 h-4 text-purple-400" />
                 </div>
                 <h3 className="text-lg font-bold text-purple-400">
-                  4. BSE Muhurat Trading 2026
+                  4. BSE Muhurat Trading 2027
                 </h3>
                 <div className="text-sm text-slate-200 space-y-2 leading-relaxed">
                   <p>
-                    Special 1-hour Diwali Muhurat Trading session will be conducted on <strong>Sunday, November 08, 2026 (Diwali Laxmi Pujan)</strong> in the evening.
+                    A special <strong>Muhurat Trading</strong> session will be held on <strong>Friday, 29 October 2027 (Diwali Laxmi Pujan)</strong>. BSE will announce the timings later.
                   </p>
                 </div>
               </article>
@@ -249,7 +249,7 @@ export default function BseHolidays() {
           {/* Statutory Notice */}
           <footer className="p-6 rounded-2xl bg-black/50 border border-white/15 text-xs sm:text-sm text-slate-300 leading-relaxed text-left space-y-2">
             <p>
-              <strong>Official Notice:</strong> The trading holiday schedule on this page is compiled from notifications released by the Bombay Stock Exchange (BSE) and National Stock Exchange of India (NSE). Holiday schedules are subject to revision as notified on <a href="https://www.bseindia.com" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-semibold hover:underline">bseindia.com</a> and <a href="https://www.nseindia.com" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-semibold hover:underline">nseindia.com</a>.
+              <strong>Official Notice:</strong> Source: <a href="https://www.bseindia.com/downloads/UploadDocs/Notices/20261222-8/20261222-8.pdf" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-semibold hover:underline">BSE Notice 20261222-8</a> dated 22 December 2026. BSE may change holidays through a later notice on <a href="https://www.bseindia.com" target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-semibold hover:underline">bseindia.com</a>.
             </p>
             <p>
               Stockstrail is an AMFI-Registered Mutual Fund Distributor (ARN-284122) providing disciplined financial planning and advisory services.

@@ -110,14 +110,14 @@ export const MAIN_SITE_METADATA: Record<string, PageMetadataRecord> = {
     indexing: "index",
   },
   "/nse-holidays": {
-    title: "NSE Holidays 2026: Is Share Market Open Today? | Stockstrail",
-    description: "NSE and BSE holiday list 2026 with live market status: 15 trading holidays, Muhurat Trading on Sunday 8 Nov, MCX timings and upcoming market closures.",
+    title: "NSE Holidays 2027: Is Share Market Open Today? | Stockstrail",
+    description: "NSE and BSE holiday list 2027 with live market status: 10 trading holidays, 9 weekend holidays, Muhurat Trading on Friday 29 Oct, MCX timings and market closures.",
     canonical: "https://www.stockstrail.in/nse-holidays",
     indexing: "index",
   },
   "/bse-holidays": {
-    title: "BSE Holidays 2026: Stock Market Holiday List | Stockstrail",
-    description: "Full BSE holiday list 2026 for equity, derivatives and commodity sessions, plus settlement holidays, upcoming closures and the Diwali Muhurat Trading date.",
+    title: "BSE Holidays 2027: Stock Market Holiday List | Stockstrail",
+    description: "Official BSE holiday list 2027: 10 weekday trading holidays for Equity and Equity Derivatives segments, 9 weekend holidays, and Diwali Muhurat Trading date.",
     canonical: "https://www.stockstrail.in/bse-holidays",
     indexing: "index",
   },
